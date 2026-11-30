@@ -67,6 +67,7 @@
     .pedido h4,.tema h4{margin:0 0 .2rem;font-size:1rem}.pedido .numero{font-weight:800;font-size:1.1rem}.pedido p{margin:.2rem 0 .45rem}
     .estado{display:inline-block;font-size:.78rem;font-weight:700;line-height:1.3;padding:.12rem .55rem;border-radius:1rem;border:1px solid #e7c75a;background:#fff4d1;color:#5c4500}
     .estado-respondido{border-color:#9fcfc2;background:#e3f2ee;color:var(--teal)}.estado-sin_respuesta{border-color:#e3a58c;background:#fbe9e2;color:#813619}
+    .respuesta{margin:1rem 0;border-left:4px solid var(--teal)}.respuesta h3{margin:0 0 .2rem}.respuesta h4{margin:.9rem 0 .2rem}.respuesta ul{margin:.3rem 0;padding-left:1.1rem;font-size:.93rem}.respuesta .cards{margin:.7rem 0}.respuesta .card dd{font-size:clamp(1.15rem,2.2vw,1.6rem)}
     .temas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:.9rem 0}
     .tema{background:var(--paper);border:1px solid var(--line);border-radius:.7rem;padding:.9rem 1.15rem}
     .tema h4{display:flex;justify-content:space-between;align-items:start;gap:.5rem;flex-wrap:wrap}.tema ul{margin:.3rem 0;padding-left:1.1rem;font-size:.93rem}
@@ -270,6 +271,7 @@
         <p class="muted">El presupuesto muestra totales por programa, pero no cuánto gasta cada banca. Lo pedimos por la Ley 18.381 de acceso a la información pública. Cuando lleguen las respuestas, los datos se cargan acá.</p>
         <div class="cards" id="pedidos-estado"></div>
         <p class="muted" id="pedidos-nota"></p>
+        <div id="pedidos-respuestas"></div>
         <h3 id="gasto-banca">Gasto por banca</h3>
         <div class="table-wrap" tabindex="0" role="region" aria-labelledby="gasto-banca">
           <table>
@@ -542,6 +544,44 @@
       el("pedidos-estado").append(box);
     }
     el("pedidos-nota").textContent = requests.nota;
+    const percentOf = (part, whole) => number(Math.round(part / whole * 100)) + " %";
+    const millionsText = value => "$\u00a0" + millions(value) + "\u00a0millones";
+    for (const answer of requests.respuestas || []) {
+      const box = node("article", undefined, "panel respuesta");
+      box.append(node("h3", "Qué respondió la " + answer.unidad + " · pedido " + answer.pedido),
+        node("p", "Respuesta del " + shortDate(answer.fecha) + ". " + answer.documento, "muted"));
+      const b = answer.presupuesto_226, c = answer.presupuesto_227, staff = answer.personal;
+      const cards = node("dl", undefined, "cards");
+      cards.append(
+        card("Previsto para sueldos 2025 que no se usó", millionsText(b.sueldos_sin_usar_uyu) + " · " + percentOf(b.sueldos_sin_usar_uyu, b.sueldos_partida_uyu)),
+        card("Presupuesto 2025 sin usar (de " + millionsText(b.partida_uyu) + ")", millionsText(b.sin_usar_uyu) + " · " + percentOf(b.sin_usar_uyu, b.partida_uyu)),
+        card("Funcionarios al cierre de 2025", number(staff.funcionarios) + " + " + number(staff.becarios) + " becarios"));
+      box.append(cards);
+      box.append(node("p", "El Comisionado Parlamentario dejó sin usar el " + percentOf(c.sin_usar_uyu, c.partida_uyu) +
+        " de su partida (" + millionsText(c.sin_usar_uyu) + " de " + millionsText(c.partida_uyu).slice(2) + "). Otros " +
+        number(staff.pases_a_otros_organismos) + " funcionarios de la Comisión trabajaban en pase en otros organismos del Estado."));
+      const wrap = node("div", undefined, "table-wrap");
+      const table = node("table");
+      table.append(node("caption", "Contratos vigentes que informaron"));
+      const head = node("thead"), headRow = node("tr");
+      ["Servicio", "Empresa", "Costo"].forEach(text => { const th = node("th", text); th.scope = "col"; headRow.append(th); });
+      head.append(headRow);
+      const body = node("tbody");
+      answer.contratos.forEach(item => addRow(body, [item.servicio, item.empresa + " · " + item.adjudicacion, item.costo]));
+      table.append(head, body); wrap.append(table); box.append(wrap);
+      box.append(node("p", answer.nota, "muted"));
+      box.append(node("h4", "Lo que falta"));
+      const missing = node("ul");
+      answer.falta.forEach(item => missing.append(node("li", item)));
+      box.append(missing);
+      const files = node("p", undefined, "sources");
+      const labels = ["Respuesta: contratos", "Respuesta: presupuesto", "Respuesta: personal"];
+      answer.archivos.forEach((file, index) => {
+        const link = node("a", labels[index] || file); link.href = file; link.download = ""; files.append(link);
+      });
+      box.append(files);
+      el("pedidos-respuestas").append(box);
+    }
     const seatSources = requests.pedidos.filter(row => row.unidad.startsWith("Cámara")).map(row => row.id);
     el("gasto-banca-fuente").textContent = "Partidas por banca y concepto, 2025 · Fuente: pedidos " + seatSources.join(" y ");
     if (requests.gasto_por_banca.length) {
