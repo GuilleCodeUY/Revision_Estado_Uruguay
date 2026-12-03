@@ -434,7 +434,7 @@ def build_portada(public, data):
         "PARL_DIA": f"$ {millions_one(total / 365)} millones",
         "EJERCICIO": str(data["ejercicio"]),
         "GOLPES": golpes,
-        "ESTADO_PARLAMENTO": f"Esperando {waiting} pedidos" if waiting else "Publicado",
+        "ESTADO_PARLAMENTO": (f"Esperando {waiting} pedido" + ("s" if waiting > 1 else "")) if waiting else "Publicado",
         "ERRATAS_N": "1 objeción" if n_fix == 1 else f"{n_fix} objeciones",
         "ERRATAS_TABLA": erratas,
         "CASOS_N": "7",

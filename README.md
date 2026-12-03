@@ -29,6 +29,7 @@ Abrí `publico/index.html` en el navegador. Las páginas y sus filtros funcionan
 | `ejecucion_2025.csv` | 33 filas presupuestales de gasto, crédito y remuneraciones. |
 | `ingresos_presupuestales_2025.csv` | Recursos, impuestos, tasas y otros ingresos, con su cuadro de origen y peso en los recursos totales. |
 | `gasto_parlamento_2025.csv` | Remuneraciones, funcionamiento e inversiones de los ocho programas del Poder Legislativo. |
+| `respuesta_11483_senado.pdf` | Respuesta oficial de la Cámara de Senadores al pedido 11483 (sueldos 2025, partidas por sector, telefonía y enlace a misiones), tal como la envió por el SAIP: 5 de las 23 páginas del expediente. |
 | `respuesta_11485_*.pdf` | Respuesta oficial de la Comisión Administrativa al pedido 11485 (contratos, presupuesto 2025 y personal), tal como la envió por el SAIP. |
 | `pedidos_acceso_parlamento.csv` | Seguimiento de los pedidos de acceso a la información (Ley 18.381) al Senado, Diputados y la Comisión Administrativa: número, fechas y estado. |
 | `actividad_diputados_2025.csv` | Conteo mensual por tipo de registro en el balance legislativo de la 50.ª Legislatura. |

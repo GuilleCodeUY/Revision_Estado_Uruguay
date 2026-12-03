@@ -24,9 +24,10 @@
     {"mes":"2025-12","ordinarias":2,"extraordinarias":3,"solemnes_especiales":1,"proyectos_aprobados":20,"comisiones_permanentes":23,"comisiones_especiales":11,"comisiones_preinvestigadoras":0,"asuntos_informados":11,"llamados_a_sala":0}
   ],
   "partida_secretarias_senado": {
-    "monto_uyu":147255660,
-    "alcance":"Partidas para secretarios de legisladores y de sectores parlamentarios.",
-    "verificacion":"Importe atribuido al balance del Senado por Ámbito. Pendiente de cotejar con el estado original y con la nómina."
+    "monto_uyu":94637776,
+    "sectores_uyu":49288481,
+    "alcance":"Partida de Secretaría de Legislador del Senado en 2025, y aparte el total de las partidas de los 28 sectores parlamentarios.",
+    "verificacion":"Respuesta oficial del Senado al pedido 11483 (expediente VÍAS 322175, pág. 18). La planilla no aclara si el primer total incluye a los sectores, por eso no se suman. Reemplaza los $ 147.255.660 que había informado Ámbito."
   },
   "pases_en_comision": {
     "corte":"principios de setiembre de 2025",
@@ -58,19 +59,45 @@
   "pedidos_acceso": {
     "nota":"Pedidos presentados en el SAIP al amparo de la Ley 18.381. El plazo legal es de 20 días hábiles, prorrogable por otros 20.",
     "pedidos": [
-      {"id":11483,"unidad":"Cámara de Senadores","fecha_envio":"2026-11-12","vencimiento":"2026-12-10","estado":"esperando","fecha_respuesta":null},
+      {"id":11483,"unidad":"Cámara de Senadores","fecha_envio":"2026-11-12","vencimiento":"2026-12-10","estado":"parcial","fecha_respuesta":"2026-12-03"},
       {"id":11484,"unidad":"Cámara de Representantes","fecha_envio":"2026-11-12","vencimiento":"2026-12-10","estado":"esperando","fecha_respuesta":null},
       {"id":11485,"unidad":"Comisión Administrativa del Poder Legislativo","fecha_envio":"2026-11-12","vencimiento":"2026-12-10","estado":"parcial","fecha_respuesta":"2026-11-30"}
     ],
     "temas": [
-      {"tema":"Equipos por banca","pedidos":[11483,11484],"items":["Secretarios y asesores por banca y sector parlamentario","Costo anual del equipo por banca","Pases en comisión por despacho y organismo de origen"],"hoy":"Hoy solo hay el recuento de prensa de pases en comisión."},
-      {"tema":"Misiones oficiales","pedidos":[11483,11484],"items":["Pasajes, viáticos y seguros por misión","Destino y legislador","Viáticos devueltos"],"hoy":null},
-      {"tema":"Telefonía","pedidos":[11483,11484],"items":["Gasto fijo y móvil total","Gasto por despacho"],"hoy":null},
-      {"tema":"Sueldos","pedidos":[11483,11484],"items":["Escala de remuneraciones 2025 de legisladores y funcionarios por categoría"],"hoy":null},
+      {"tema":"Equipos por banca","pedidos":[11483,11484],"items":["Secretarios y asesores por banca y sector parlamentario","Costo anual del equipo por banca","Pases en comisión por despacho y organismo de origen"],"hoy":"Senado: llegó el monto anual por sector; no recibida la cantidad de secretarios por banca ni los pases en comisión. Diputados: esperando."},
+      {"tema":"Misiones oficiales","pedidos":[11483,11484],"items":["Pasajes, viáticos y seguros por misión","Destino y legislador","Viáticos devueltos"],"hoy":"Senado: respondió con el enlace a su tabla publicada (2025: 38 viajes, US$ 122.127). Diputados: esperando."},
+      {"tema":"Telefonía","pedidos":[11483,11484],"items":["Gasto fijo y móvil total","Gasto por despacho"],"hoy":"Senado: fija $ 1.705.687 en 2025, sin desglose; móvil no recibida (solo el tope mensual). Diputados: esperando."},
+      {"tema":"Sueldos","pedidos":[11483,11484],"items":["Escala de remuneraciones 2025 de legisladores y funcionarios por categoría"],"hoy":"Senado: respondido. Diputados: esperando."},
       {"tema":"Contratos del Palacio","pedidos":[11485],"items":["Cafetería y restaurante: empresa, canon, plazo y subsidios","Limpieza, vigilancia, telefonía y mantenimiento"],"hoy":"Respondido: cuatro contratos con su costo. No informaron mantenimiento."},
       {"tema":"Comisión Administrativa por dentro","pedidos":[11485],"items":["Programa 226 desglosado por objeto del gasto","Funcionarios por escalafón y pases en comisión"],"hoy":"Respondido en parte: llegó por rubro (sueldos, funcionamiento, suministros, inversiones), sin los anexos con el detalle."}
     ],
     "respuestas": [
+      {"pedido":11483,"tipo":"senado","unidad":"Cámara de Senadores","fecha":"2026-12-03",
+       "documento":"Expediente VÍAS 322175. Nos enviaron 5 de las 23 páginas del expediente.",
+       "partida_legislador_uyu":94637776,"sectores_uyu":49288481,"sectores_cantidad":28,
+       "telefonia_fija_uyu":1705687,"celular_tope_mensual_uyu":4627,
+       "misiones_2025":{"viajes":38,"total_usd":122127,"fuente":"Tabla Viáticos y Pasajes del Senado, Legislatura 2025-2030, actualizada al 03/11/2026"},
+       "puntos":[
+         {"punto":1,"pedido":"Partidas por banca y concepto (secretaría, prensa, celular, combustible)","estado":"parcial","respuesta":"Total anual y monto por sector. No recibida por banca ni por concepto."},
+         {"punto":2,"pedido":"Secretarios y asesores por banca y sector, con costo anual","estado":"no_recibida","respuesta":"No recibida."},
+         {"punto":3,"pedido":"Misiones oficiales: pasajes, viáticos, seguros y devoluciones","estado":"enlace","respuesta":"Respondido con un enlace a la tabla que publica el Senado."},
+         {"punto":4,"pedido":"Pases en comisión por despacho y organismo de origen","estado":"no_recibida","respuesta":"No recibida. El expediente volvió a Secretaría."},
+         {"punto":5,"pedido":"Telefonía fija y móvil, total y por despacho","estado":"parcial","respuesta":"Fija: total, sin desglose por despacho. Móvil: no recibida, solo el tope mensual."},
+         {"punto":6,"pedido":"Escala de remuneraciones 2025","estado":"respondido","respuesta":"Respondido."}],
+       "sueldos":[
+         {"cargo":"Vicepresidente","sueldo_uyu":545162,"representacion_uyu":218462,"total_uyu":763624},
+         {"cargo":"Senadores y secretarios","sueldo_uyu":327136,"representacion_uyu":55013,"total_uyu":382149},
+         {"cargo":"Prosecretarios","sueldo_uyu":278067,"representacion_uyu":46762,"total_uyu":324829}],
+       "partidas_mensuales":{"secretarios_por_senador_uyu":235893,"sector_hasta_3_uyu":178642,"sector_4_o_mas_por_senador_uyu":56859},
+       "sectores":[["Alianza Nacional",2321503],["Herrerismo",2321503],["Partido Socialista",297886],["Asamblea Uruguay",297886],["Presidencia",2321503],["Vamos Uruguay",2023617],["Aire Fresco",2321503],["Casa Grande",2023617],["Espacio 40",2321503],["Vertiente Artiguista (FA)",2321503],["La Amplia (FA)",2321503],["Mejor País (PN)",2321503],["Por la Patria (PN)",297886],["Todo por el Pueblo (PN)",148943],["Ciudadanos (PC)",297886],["Movimiento Social Artiguista (CA)",297886],["Movimiento de Participación Popular (FA)",5626753],["Fuerza Renovadora (FA)",2321503],["Batllistas (PC)",297886],["Partido Comunista · Democracia Avanzada (FA)",2321503],["Alianza Progresista (FA)",297886],["Bancada Socialista (PS)",2023617],["Compromiso Frenteamplista (FA)",2023617],["El Abrazo (FA)",2023617],["De Centro (PN)",2023617],["Crece (PC)",2023617],["Tercera Vía Justicia para Todos (PC)",2023617],["Agrup. Nacional Unir (PC)",2023617]],
+       "nota":"La planilla da por separado el total de la Partida de Secretaría de Legislador y el detalle por sector, y no aclara si el primero incluye al segundo, así que no los sumamos. Antes mostrábamos $ 147,3 millones, una cifra de Ámbito pendiente de cotejo: la reemplazan estos datos oficiales.",
+       "falta":["Partidas por banca y por concepto (prensa, celular, combustible): no recibidas.",
+                "Cantidad de secretarios y asesores por banca y sector: no recibida.",
+                "Pases en comisión por despacho y organismo de origen: no recibidos.",
+                "Gasto real en celulares y telefonía por despacho: no recibido. La UAIP considera pública esa información (Dictamen 12/013).",
+                "Las 18 páginas del expediente que no nos enviaron."],
+       "enlaces":[{"texto":"Senado · Misiones al exterior","url":"https://admin.parlamento.gub.uy/linkId?LinkId=521,522,523,575,585&Inline=CSS"}],
+       "archivos":["respuesta_11483_senado.pdf"]},
       {"pedido":11485,"unidad":"Comisión Administrativa del Poder Legislativo","fecha":"2026-11-30",
        "documento":"Expedientes VÍAS 322279 y 322637. Nos enviaron 7 de las 31 páginas del expediente.",
        "presupuesto_226":{"partida_uyu":4187105724,"afectado_uyu":2544935867,"sin_usar_uyu":1642169857,
@@ -103,7 +130,7 @@
     "actividad_diputados": {"nombre":"Cámara de Representantes · Balance legislativo","url":"https://documentos.diputados.gub.uy/docs/DAbalanceLegislativo.json","referencia":"Registros de 2025 de la 50.ª Legislatura, agrupados por mes y detalle."},
     "proyectos_parlamento": {"nombre":"Parlamento · Catálogo de proyectos ingresados","url":"https://catalogodatos.gub.uy/es/dataset/parlamento-del-uruguay-proyectos-entrados-al-parlamento/resource/18455c3e-7caa-4aa4-86f4-487def68c398","referencia":"Recurso de la 50.ª Legislatura para el cotejo de proyectos por origen."},
     "actividad_cepp": {"nombre":"CEPP · Resultados difundidos por Radio Sarandí","url":"https://www.sarandi690.com.uy/noticias/0i1hBgbRpQYToTzseWGH","referencia":"Corte de la 50.ª Legislatura hasta agosto de 2026."},
-    "secretarias_senado": {"nombre":"Ámbito · Partidas de secretarios del Senado","url":"https://www.ambito.com/uruguay/el-senado-gasto-el-96-todo-el-presupuesto-del-2025-sueldos-y-remuneraciones-politicas-n6301210","referencia":"Referencia secundaria. Pendiente de cotejo con el balance original."},
+    "secretarias_senado": {"nombre":"Senado · Respuesta al pedido 11483","url":"respuesta_11483_senado.pdf","referencia":"Expediente VÍAS 322175, págs. 16 a 18: sueldos, partidas y detalle por sector parlamentario 2025."},
     "pases_legislativos": {"nombre":"La Mañana · Pases en comisión","url":"https://www.xn--lamaana-7za.uy/actualidad/pases-en-comision-llegan-a-428-en-el-poder-legislativo-y-hay-161-en-tramite/","referencia":"Recuento publicado el 1 de octubre de 2025 sobre el corte de comienzos de setiembre."},
     "asistencia_camaras": {"nombre":"Constitución · Inasistencias","url":"https://www.impo.com.uy/bases/constitucion/1967-1967/117","referencia":"Descuentos por faltas injustificadas de acuerdo con el reglamento de cada cámara."},
     "control_gasto": {"nombre":"Constitución · Tribunal de Cuentas","url":"https://www.impo.com.uy/bases/constitucion/1967-1967/211","referencia":"Control financiero y observaciones de legalidad."},

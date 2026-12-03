@@ -67,7 +67,7 @@
     .pedido h4,.tema h4{margin:0 0 .2rem;font-size:1rem}.pedido .numero{font-weight:800;font-size:1.1rem}.pedido p{margin:.2rem 0 .45rem}
     .estado{display:inline-block;font-size:.78rem;font-weight:700;line-height:1.3;padding:.12rem .55rem;border-radius:1rem;border:1px solid #e7c75a;background:#fff4d1;color:#5c4500}
     .estado-respondido{border-color:#9fcfc2;background:#e3f2ee;color:var(--teal)}.estado-sin_respuesta{border-color:#e3a58c;background:#fbe9e2;color:#813619}
-    .respuesta{margin:1rem 0;border-left:4px solid var(--teal)}.respuesta h3{margin:0 0 .2rem}.respuesta h4{margin:.9rem 0 .2rem}.respuesta ul{margin:.3rem 0;padding-left:1.1rem;font-size:.93rem}.respuesta .cards{margin:.7rem 0}.respuesta .card dd{font-size:clamp(1.15rem,2.2vw,1.6rem)}
+    .respuesta{margin:1rem 0;border-left:4px solid var(--teal)}.respuesta h3{margin:0 0 .2rem}.respuesta h4{margin:.9rem 0 .2rem}.respuesta ul{margin:.3rem 0;padding-left:1.1rem;font-size:.93rem}.respuesta .cards{margin:.7rem 0}.respuesta .card dd{font-size:clamp(1.15rem,2.2vw,1.6rem)}.respuesta details{margin:.8rem 0}.respuesta summary{cursor:pointer;font-weight:700}.respuesta .table-wrap{margin:.4rem 0}
     .temas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:.9rem 0}
     .tema{background:var(--paper);border:1px solid var(--line);border-radius:.7rem;padding:.9rem 1.15rem}
     .tema h4{display:flex;justify-content:space-between;align-items:start;gap:.5rem;flex-wrap:wrap}.tema ul{margin:.3rem 0;padding-left:1.1rem;font-size:.93rem}
@@ -520,9 +520,9 @@
     const congressAdministration = parliament.programas.find(row => row.programa === "226");
     el("partidas-parlamento").textContent = "La CGN registra " + pesos(senateStaff.total_uyu) +
       " en remuneraciones de Secretaría, Prosecretaría y funcionarios del Senado, y " +
-      pesos(congressAdministration.total_uyu) + " en sueldos y gastos de la Comisión Administrativa. Ámbito informó " +
-      pesos(parliament.partida_secretarias_senado.monto_uyu) +
-      " en partidas para secretarios de senadores y sectores. El último importe queda pendiente de cotejo con el balance original.";
+      pesos(congressAdministration.total_uyu) + " en sueldos y gastos de la Comisión Administrativa. Según el propio Senado (pedido 11483), la Partida de Secretaría de Legislador sumó " +
+      pesos(parliament.partida_secretarias_senado.monto_uyu) + " en 2025 y las partidas de los sectores parlamentarios, " +
+      pesos(parliament.partida_secretarias_senado.sectores_uyu) + ". La planilla no aclara si el primer total incluye al segundo.";
     const passes = parliament.pases_en_comision;
     el("pases-parlamento").textContent = "A comienzos de setiembre de 2025, La Mañana reportó " +
       number(passes.diputados_vigentes) + " pases en Diputados y " + number(passes.senado_vigentes) +
@@ -546,7 +546,60 @@
     el("pedidos-nota").textContent = requests.nota;
     const percentOf = (part, whole) => number(Math.round(part / whole * 100)) + " %";
     const millionsText = value => "$\u00a0" + millions(value) + "\u00a0millones";
-    for (const answer of requests.respuestas || []) {
+    const millionsOneDecimal = value => "$\u00a0" + (value / 1_000_000).toLocaleString("es-UY", {minimumFractionDigits: 1, maximumFractionDigits: 1}) + "\u00a0millones";
+    const pointStates = {respondido: "Respondido", enlace: "Respondido con un enlace", parcial: "En parte", no_recibida: "No recibida"};
+    for (const answer of (requests.respuestas || []).filter(row => row.tipo === "senado")) {
+      const box = node("article", undefined, "panel respuesta");
+      box.append(node("h3", "Qué respondió la " + answer.unidad + " · pedido " + answer.pedido),
+        node("p", "Respuesta del " + shortDate(answer.fecha) + ". " + answer.documento, "muted"));
+      const cards = node("dl", undefined, "cards");
+      cards.append(
+        card("Partida de Secretaría de Legislador, 2025", millionsOneDecimal(answer.partida_legislador_uyu)),
+        card("Partidas de " + answer.sectores_cantidad + " sectores parlamentarios, 2025", millionsOneDecimal(answer.sectores_uyu)),
+        card("Misiones oficiales al exterior, 2025", "US$\u00a0" + number(answer.misiones_2025.total_usd) + " · " + answer.misiones_2025.viajes + " viajes"));
+      box.append(cards);
+      box.append(node("p", "La telefonía fija del Senado costó " + pesos(answer.telefonia_fija_uyu) +
+        " en 2025. El Senado dice que no puede separarla por despacho porque las llamadas salen por las líneas troncales de la central. " +
+        "El gasto en celulares no lo recibimos: solo el tope de " + pesos(answer.celular_tope_mensual_uyu) + " por mes por senador, que se paga en especie. " +
+        "Las misiones salen de la tabla que publica el Senado (" + answer.misiones_2025.fuente + ")."));
+      const simpleTable = (caption, headers, rows, numeric) => {
+        const wrap = node("div", undefined, "table-wrap"), table = node("table");
+        if (caption) table.append(node("caption", caption));
+        const head = node("thead"), headRow = node("tr");
+        headers.forEach((text, i) => { const th = node("th", text); th.scope = "col"; if (numeric.includes(i)) th.className = "number"; headRow.append(th); });
+        head.append(headRow);
+        const body = node("tbody");
+        rows.forEach(cells => { const row = addRow(body, cells); numeric.forEach(i => { row.cells[i].className = "number"; }); });
+        table.append(head, body); wrap.append(table); return wrap;
+      };
+      box.append(node("h4", "Punto por punto"));
+      box.append(simpleTable(undefined, ["Lo que pedimos", "Estado", "Qué respondieron"],
+        answer.puntos.map(item => [item.punto + ". " + item.pedido, pointStates[item.estado], item.respuesta]), []));
+      box.append(node("h4", "Sueldos del Senado desde enero de 2025 (nominales, por mes)"));
+      box.append(simpleTable(undefined, ["Cargo", "Sueldo", "Gastos de representación", "Total"],
+        answer.sueldos.map(item => [item.cargo, pesos(item.sueldo_uyu), pesos(item.representacion_uyu), pesos(item.total_uyu)]), [1, 2, 3]));
+      const monthly = answer.partidas_mensuales;
+      box.append(node("p", "Gravados por Montepío, IRPF y FONASA. Aparte, por mes: " + pesos(monthly.secretarios_por_senador_uyu) +
+        " por senador para pagar secretarios, " + pesos(monthly.sector_hasta_3_uyu) + " por sector de hasta 3 integrantes y " +
+        pesos(monthly.sector_4_o_mas_por_senador_uyu) + " por senador en sectores de 4 o más. La escala de los funcionarios, por escalafón y con sus primas, está en el PDF.", "muted"));
+      const details = node("details");
+      details.append(node("summary", "Partidas 2025 por sector parlamentario"));
+      const sectorRows = [...answer.sectores].sort((a, b) => b[1] - a[1]).map(([name, value]) => [name, pesos(value)]);
+      sectorRows.push(["Suma de los " + answer.sectores_cantidad + " sectores", pesos(answer.sectores_uyu)]);
+      details.append(simpleTable(undefined, ["Sector", "Total 2025"], sectorRows, [1]));
+      box.append(details);
+      box.append(node("p", answer.nota, "muted"));
+      box.append(node("h4", "Lo que falta"));
+      const missing = node("ul");
+      answer.falta.forEach(item => missing.append(node("li", item)));
+      box.append(missing);
+      const files = node("p", undefined, "sources");
+      answer.archivos.forEach(file => { const link = node("a", "Respuesta: Senado"); link.href = file; link.download = ""; files.append(link); });
+      answer.enlaces.forEach(item => { const link = node("a", item.texto); link.href = item.url; link.rel = "noopener"; files.append(link); });
+      box.append(files);
+      el("pedidos-respuestas").append(box);
+    }
+    for (const answer of (requests.respuestas || []).filter(row => row.tipo !== "senado")) {
       const box = node("article", undefined, "panel respuesta");
       box.append(node("h3", "Qué respondió la " + answer.unidad + " · pedido " + answer.pedido),
         node("p", "Respuesta del " + shortDate(answer.fecha) + ". " + answer.documento, "muted"));
