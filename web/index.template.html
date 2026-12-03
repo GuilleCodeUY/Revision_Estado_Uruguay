@@ -63,6 +63,15 @@
     .tabla-empleo td:last-child{padding-inline:.3rem}
     .tabla-empleo td:last-child button{padding:.32rem .35rem;max-inline-size:100%;overflow-wrap:anywhere}
     .ayuda-tabla-empleo{display:none;margin:.45rem 0}
+    .misiones{margin:1.4rem 0;border-left:4px solid #ffd23f}.misiones h3{margin:0 0 .3rem}.misiones h4{margin:1.2rem 0 .3rem}.m-lead{font-size:1.05rem;max-width:70ch}
+    .misiones .cards{margin:.7rem 0}.misiones .card dd{font-size:clamp(1.15rem,2.2vw,1.6rem)}.misiones .card p{margin:.2rem 0 0;font-size:.86rem;color:var(--muted)}
+    .m-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}.m-split .card p{margin:.2rem 0}.m-big{font-size:clamp(1.3rem,3vw,1.8rem);font-weight:850;letter-spacing:-.03em}
+    .m-filtro{display:flex;gap:.4rem;flex-wrap:wrap;margin:.4rem 0 .8rem}.m-filtro button{min-height:2.5rem;padding:0 .9rem;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:inherit;font:inherit;font-weight:650;cursor:pointer}.m-filtro button[aria-pressed=true]{background:#1d3557;color:#fff;border-color:#1d3557}
+    .m-barras{display:grid;gap:.35rem;margin:.4rem 0 .8rem}.m-fila{display:grid;grid-template-columns:minmax(9rem,15rem) minmax(0,1fr) 6.5rem;gap:.6rem;align-items:center;font-size:.92rem}.m-fila small{display:block;color:var(--muted);font-size:.78rem}
+    .m-bar{height:1.15rem;background:#eee6d3;border-radius:.2rem;overflow:hidden}.m-bar i{display:block;height:100%;background:#1d3557}.m-fila.fun .m-bar i{background:#c9a227}.m-fila .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+    .m-controles{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:end;margin:.4rem 0 .6rem}.m-controles select{min-height:2.5rem;font:inherit;font-size:16px;padding:0 .5rem}
+    .m-tabla td.number,.m-tabla th.number{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.m-tabla td{font-size:.88rem;vertical-align:top}.misiones ul{margin:.3rem 0;padding-left:1.1rem;font-size:.93rem}.m-notas{margin-top:1rem}.m-notas summary{cursor:pointer;font-weight:700}
+    @media(max-width:640px){.m-split{grid-template-columns:1fr}.m-fila{grid-template-columns:minmax(0,1fr) 5.5rem}.m-fila .m-bar{grid-column:1/-1;grid-row:2}}
     .pedidos{margin-top:1.4rem;border-left:4px solid var(--blue);padding-left:1rem}
     .pedido h4,.tema h4{margin:0 0 .2rem;font-size:1rem}.pedido .numero{font-weight:800;font-size:1.1rem}.pedido p{margin:.2rem 0 .45rem}
     .estado{display:inline-block;font-size:.78rem;font-weight:700;line-height:1.3;padding:.12rem .55rem;border-radius:1rem;border:1px solid #e7c75a;background:#fff4d1;color:#5c4500}
@@ -131,7 +140,7 @@
   </header>
   <div class="indice">
     <nav class="wrap" aria-label="Desglose y fuentes">
-      <a href="#gasto">Gasto</a><a href="#ahorro">Ahorro</a><a href="#ingresos">Impuestos</a><a href="#empleo">Empleo y cargos</a><a href="#territorio">Territorio</a><a href="#parlamento">Parlamento</a><a href="#montevideo">Montevideo</a><a href="#inisa">Caso INISA</a><a href="#control">Tribunal</a><a href="#balance">Escenarios</a><a href="#aportes">Aportes</a><a href="#metodo">Método</a>
+      <a href="#gasto">Gasto</a><a href="#ahorro">Ahorro</a><a href="#ingresos">Impuestos</a><a href="#empleo">Empleo y cargos</a><a href="#territorio">Territorio</a><a href="#parlamento">Parlamento</a><a href="#misiones">Viajes del Senado</a><a href="#montevideo">Montevideo</a><a href="#inisa">Caso INISA</a><a href="#control">Tribunal</a><a href="#balance">Escenarios</a><a href="#aportes">Aportes</a><a href="#metodo">Método</a>
     </nav>
   </div>
   <main class="wrap">
@@ -284,6 +293,36 @@
         <p id="fuentes-pedidos" class="sources"></p>
         <p><a href="pedidos_acceso_parlamento.csv" download>Descargar seguimiento de pedidos</a></p>
       </div>
+      <article class="panel misiones" id="misiones" aria-labelledby="misiones-titulo">
+        <h3 id="misiones-titulo">Viajes oficiales del Senado</h3>
+        <p class="m-lead" id="m-lead"></p>
+        <dl class="cards" id="m-cards"></dl>
+        <div class="m-split" id="m-grupos"></div>
+        <h4>Cuánto costó cada persona</h4>
+        <p class="muted" id="m-nota-org"></p>
+        <div class="m-filtro" role="group" aria-label="Mostrar">
+          <button type="button" data-g="todos" aria-pressed="true">Todos</button><button type="button" data-g="Legisladores" aria-pressed="false">Legisladores</button><button type="button" data-g="Funcionarios" aria-pressed="false">Funcionarios</button>
+        </div>
+        <div id="m-barras" class="m-barras"></div>
+        <h4>A qué fueron</h4>
+        <div id="m-cat" class="m-barras"></div>
+        <h4>Para mirar con lupa</h4>
+        <ul id="m-obs"></ul>
+        <h4>Los viajes, uno por uno</h4>
+        <div class="m-controles">
+          <label>Persona <select id="m-persona"><option value="">Todas</option></select></label>
+          <label>Año <select id="m-anio"><option value="">Todos</option></select></label>
+          <span id="m-cuenta" class="muted" aria-live="polite"></span>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Viajes oficiales del Senado">
+          <table class="m-tabla">
+            <thead><tr><th scope="col">Inicio</th><th scope="col">Persona</th><th scope="col">Evento</th><th scope="col">Lugar</th><th scope="col" class="number">Días</th><th scope="col" class="number">Pasaje</th><th scope="col" class="number">Viático neto</th><th scope="col" class="number">Total US$</th></tr></thead>
+            <tbody id="m-filas"></tbody>
+          </table>
+        </div>
+        <p class="sources" id="m-fuentes"></p>
+        <details class="m-notas"><summary>Cómo se armó</summary><ul id="m-notas"></ul></details>
+      </article>
       <article class="panel" aria-labelledby="actividad-legislativa">
         <h3 id="actividad-legislativa">Actividad y control</h3>
         <p id="actividad-parlamento"></p>
@@ -531,6 +570,87 @@
     el("fuentes-parlamento").append(source("gasto_legislativo", "CGN · Gasto por programa", 640),
       source("bancas_senado"), source("bancas_diputados"), source("onsc_pdf", "ONSC · Vínculos por unidad", 122),
       source("secretarias_senado"), source("pases_legislativos"));
+    {
+      const trips = parliament.misiones_senado, rows = trips.filas;
+      const usd = value => "US$\u00a0" + Math.round(value).toLocaleString("es-UY");
+      const usdExact = value => value.toLocaleString("es-UY", {maximumFractionDigits: 2});
+      const add = (list, key) => list.reduce((total, row) => total + row[key], 0);
+      const updated = trips.actualizado.split("-").reverse().join("/");
+      const years = [...new Set(rows.map(row => row.anio))].sort();
+      const months = rows.map(row => row.inicio.split("/")).filter(p => p[2] === String(years[0]).slice(2)).map(p => Number(p[1]));
+      const monthNames = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","setiembre","octubre","noviembre","diciembre"];
+      el("m-lead").textContent = "Desde " + monthNames[Math.min(...months) - 1] + " de " + years[0] + " el Senado pagó " + rows.length +
+        " viajes al exterior por " + usd(add(rows, "total")) + " en pasajes, seguros y viáticos, descontado lo que se devolvió. Son datos de la tabla que publica el propio Senado, actualizada al " + updated + ".";
+      const cards = el("m-cards");
+      years.forEach((year, index) => {
+        const list = rows.filter(row => row.anio === year);
+        const box = card(year + (index === years.length - 1 ? " (al " + updated + ")" : ""), usd(add(list, "total")));
+        box.append(node("p", list.length + " viajes · " + add(list, "dias") + " días afuera"));
+        cards.append(box);
+      });
+      const returned = card("Viáticos devueltos", usd(add(rows, "devolucion")));
+      returned.append(node("p", Math.round(add(rows, "devolucion") / add(rows, "viatico") * 100) + " % de los " + usd(add(rows, "viatico")) + " adelantados"));
+      cards.append(returned);
+      const people = {};
+      rows.forEach(row => {
+        const person = people[row.persona] || (people[row.persona] = {persona: row.persona, cargo: row.cargo, partido: row.partido, grupo: row.grupo, viajes: 0, dias: 0, total: 0});
+        person.viajes++; person.dias += row.dias; person.total += row.total;
+      });
+      const ranking = Object.values(people).sort((a, b) => b.total - a.total);
+      for (const group of ["Legisladores", "Funcionarios"]) {
+        const list = rows.filter(row => row.grupo === group), who = ranking.filter(row => row.grupo === group);
+        const box = node("div", undefined, "card");
+        box.append(node("h4", group), node("p", usd(add(list, "total")), "m-big"));
+        const absent = trips.integrantes_senado - who.length;
+        box.append(node("p", group === "Legisladores"
+          ? list.length + " viajes de " + who.length + " personas: " + who.filter(p => p.cargo === "Sen").length + " senadores y la presidenta del Senado. Los otros " + absent + " integrantes del Senado no figuran en la tabla."
+          : list.length + " viajes de " + who.length + " funcionarios del Senado."));
+        el("m-grupos").append(box);
+      }
+      el("m-nota-org").textContent = "Pasaje, seguro y viático neto, sumados. En " + rows.filter(row => row.observaciones).length +
+        " viajes el pasaje lo pagó quien invitó: por eso alguien puede viajar mucho y costar poco.";
+      const barRow = (target, name, detail, total, max, isStaff) => {
+        const row = node("div", undefined, "m-fila" + (isStaff ? " fun" : ""));
+        const label = node("div", name); label.append(node("small", detail));
+        const bar = node("div", undefined, "m-bar"), fill = node("i"); fill.style.width = (total / max * 100).toFixed(1) + "%"; bar.append(fill);
+        row.append(label, bar, node("div", usd(total), "v")); target.append(row);
+      };
+      const drawBars = group => {
+        const list = ranking.filter(row => group === "todos" || row.grupo === group), target = el("m-barras");
+        target.replaceChildren();
+        list.forEach(p => barRow(target, p.persona, p.cargo + (p.partido ? " · " + p.partido : "") + " · " + p.viajes + (p.viajes > 1 ? " viajes" : " viaje") + " · " + p.dias + " días", p.total, list[0].total, p.grupo === "Funcionarios"));
+      };
+      document.querySelectorAll(".m-filtro button").forEach(button => button.addEventListener("click", () => {
+        document.querySelectorAll(".m-filtro button").forEach(other => other.setAttribute("aria-pressed", String(other === button)));
+        drawBars(button.dataset.g);
+      }));
+      drawBars("todos");
+      const categories = {};
+      rows.forEach(row => { const c = categories[row.categoria] || (categories[row.categoria] = {n: 0, total: 0}); c.n++; c.total += row.total; });
+      const sortedCategories = Object.entries(categories).sort((a, b) => b[1].total - a[1].total);
+      sortedCategories.forEach(([name, c]) => barRow(el("m-cat"), name, c.n + " viajes", c.total, sortedCategories[0][1].total, false));
+      trips.observaciones.forEach(text => el("m-obs").append(node("li", text)));
+      trips.notas.forEach(text => el("m-notas").append(node("li", text)));
+      Object.keys(people).sort((a, b) => a.localeCompare(b)).forEach(name => el("m-persona").append(node("option", name)));
+      years.forEach(year => el("m-anio").append(node("option", String(year))));
+      const drawTable = () => {
+        const person = el("m-persona").value, year = el("m-anio").value, body = el("m-filas");
+        const list = rows.filter(row => (!person || row.persona === person) && (!year || String(row.anio) === year));
+        body.replaceChildren();
+        list.forEach(row => {
+          const tr = node("tr"), event = node("td", row.evento);
+          if (row.observaciones) { event.append(node("br"), node("small", row.observaciones, "muted")); }
+          tr.append(node("td", row.inicio), node("td", row.persona), event, node("td", row.lugar));
+          [String(row.dias), usdExact(row.pasaje), usdExact(row.viatico_neto), usdExact(row.total)].forEach(text => tr.append(node("td", text, "number")));
+          body.append(tr);
+        });
+        el("m-cuenta").textContent = list.length + " viajes · " + usd(add(list, "total"));
+      };
+      el("m-persona").addEventListener("change", drawTable); el("m-anio").addEventListener("change", drawTable); drawTable();
+      const csvLink = node("a", "Descargar los viajes (CSV)"); csvLink.href = "misiones_senado_2025_2026.csv"; csvLink.download = "";
+      const sourceLink = node("a", "Fuente: " + trips.nombre); sourceLink.href = trips.url; sourceLink.rel = "noopener";
+      el("m-fuentes").append(csvLink, sourceLink);
+    }
     const requests = parliament.pedidos_acceso;
     const requestStates = {esperando: "Esperando respuesta", prorroga: "Prórroga de 20 días hábiles",
       respondido: "Respondido", parcial: "Respuesta parcial", sin_respuesta: "Sin respuesta · reclamo a la UAIP"};

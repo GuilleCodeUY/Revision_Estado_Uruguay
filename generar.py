@@ -159,6 +159,14 @@ def build_parliament(data):
         raise ValueError("Los pedidos de acceso deben tener número único y un estado válido.")
     if any(not set(topic["pedidos"]) <= request_ids for topic in requests["temas"]):
         raise ValueError("Cada tema debe referir a pedidos de acceso registrados.")
+    trips = load_data("misiones_senado.json")
+    for key, expected in trips["totales_documento"].items():
+        if round(sum(row[key] for row in trips["filas"]), 2) != expected:
+            raise ValueError(f"Las misiones del Senado no suman el total del documento en {key}.")
+    for row in trips["filas"]:
+        if round(row["pasaje"] + row["seguro"] + row["viatico_neto"], 2) != row["total"]:
+            raise ValueError(f"La misión {row['n']} no cierra: pasaje + seguro + viático neto.")
+    parliament["misiones_senado"] = trips
     parliament["empleo_montevideo"] = [
         row for row in data["empleo"]["organismos"] if row["id"] in ("98-intendencia", "98-junta")
     ]
@@ -1209,6 +1217,7 @@ def main():
     write_csv(public, "gasto_parlamento_2025.csv", data["parlamento"]["programas"])
     write_csv(public, "actividad_diputados_2025.csv", data["parlamento"]["actividad_diputados"])
     write_csv(public, "pedidos_acceso_parlamento.csv", data["parlamento"]["pedidos_acceso"]["pedidos"])
+    write_csv(public, "misiones_senado_2025_2026.csv", data["parlamento"]["misiones_senado"]["filas"])
     if data["parlamento"]["pedidos_acceso"]["gasto_por_banca"]:
         write_csv(public, "gasto_por_banca_2025.csv", data["parlamento"]["pedidos_acceso"]["gasto_por_banca"])
     for key in ("unidades", "territorios", "municipios", "entidades_relacionadas"):

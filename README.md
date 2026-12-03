@@ -32,6 +32,7 @@ Abrí `publico/index.html` en el navegador. Las páginas y sus filtros funcionan
 | `respuesta_11483_senado.pdf` | Respuesta oficial de la Cámara de Senadores al pedido 11483 (sueldos 2025, partidas por sector, telefonía y enlace a misiones), tal como la envió por el SAIP: 5 de las 23 páginas del expediente. |
 | `respuesta_11485_*.pdf` | Respuesta oficial de la Comisión Administrativa al pedido 11485 (contratos, presupuesto 2025 y personal), tal como la envió por el SAIP. |
 | `pedidos_acceso_parlamento.csv` | Seguimiento de los pedidos de acceso a la información (Ley 18.381) al Senado, Diputados y la Comisión Administrativa: número, fechas y estado. |
+| `misiones_senado_2025_2026.csv` | Los 84 viajes oficiales del Senado de la Legislatura 2025-2030 (tabla del Senado al 03/11/2026): persona, cargo, evento, lugar, días, pasaje, seguro, viático, devolución y total. Se genera desde `datos/misiones_senado.json`, que `generar.py` valida contra los totales del documento. |
 | `actividad_diputados_2025.csv` | Conteo mensual por tipo de registro en el balance legislativo de la 50.ª Legislatura. |
 | `dotacion_por_organismo_2025.csv` | 84 organismos y dependencias, personas, vínculos, escalafones y gasto donde corresponde. |
 | `empleo_y_poblacion_departamental_2025.csv` | Población, superficie terrestre, densidad y vínculos laborales por departamento de trabajo. |
