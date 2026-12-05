@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boceto · Caso 8 · OSE y las cooperativas sociales</title>
+<style>
+  :root{
+    --azul:#16325c; --azul2:#22467a; --crema:#f6f0e1; --crema2:#ece3cc;
+    --celeste:#7db9e3; --tinta:#1d2430; --gris:#5b6472;
+    --doc:#2e7d4f; --prensa:#b7791f; --nf:#9b2c2c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--crema);color:var(--tinta);
+    font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+  .cond{font-family:"Oswald","Arial Narrow","Roboto Condensed",Impact,sans-serif;letter-spacing:.02em}
+  header{background:var(--azul);color:var(--crema);padding:28px 20px 34px;border-bottom:6px solid var(--celeste)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  .kicker{color:var(--celeste);font-size:14px;text-transform:uppercase}
+  h1{font-size:44px;margin:6px 0 8px;line-height:1.05;text-transform:uppercase}
+  header p{margin:0;max-width:720px;opacity:.9}
+  h2{font-size:26px;text-transform:uppercase;color:var(--azul);margin:44px 0 12px;
+     border-bottom:3px solid var(--celeste);padding-bottom:4px}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:24px}
+  .tile{background:#fff;border-left:6px solid var(--azul);padding:14px 16px}
+  .tile .n{font-size:38px;color:var(--azul);line-height:1}
+  .tile .l{font-size:14px;color:var(--gris);margin-top:6px}
+  table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
+  th{background:var(--azul2);color:var(--crema);text-align:left;padding:8px 10px;font-weight:normal}
+  td{padding:8px 10px;border-bottom:1px solid var(--crema2);vertical-align:top}
+  td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .badge{display:inline-block;font-size:11px;padding:2px 7px;border-radius:3px;color:#fff;
+    text-transform:uppercase;vertical-align:middle;white-space:nowrap}
+  .b-doc{background:var(--doc)} .b-prensa{background:var(--prensa)} .b-nf{background:var(--nf)}
+  .chart{background:#fff;padding:16px 16px 8px}
+  .row{display:grid;grid-template-columns:48px 1fr;gap:10px;align-items:center;margin:6px 0}
+  .bars{display:flex;flex-direction:column;gap:3px}
+  .bar{height:14px;font-size:11px;color:#fff;padding-left:6px;line-height:14px;white-space:nowrap}
+  .bf{background:var(--azul)} .bc{background:var(--celeste);color:var(--azul)}
+  .legend{font-size:13px;color:var(--gris);margin-top:8px}
+  .legend span{display:inline-block;width:12px;height:12px;vertical-align:middle;margin:0 4px 0 12px}
+  .box{background:#fff;padding:16px 18px;margin:12px 0;border-left:6px solid var(--celeste)}
+  .box h3{margin:0 0 8px;font-size:20px;color:var(--azul);text-transform:uppercase}
+  .box ul{margin:6px 0 0;padding-left:20px}
+  .box li{margin:6px 0}
+  .note{font-size:14px;color:var(--gris)}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:700px){.cols{grid-template-columns:1fr} h1{font-size:32px}}
+  footer{background:var(--azul);color:var(--crema);margin-top:50px;padding:20px;font-size:14px}
+  footer a{color:var(--celeste)}
+  a{color:var(--azul2)}
+  .boceto{background:#fff3c4;border:2px dashed var(--prensa);padding:10px 14px;margin:18px 0;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker cond">Caso 8 · Empresas públicas</div>
+    <h1 class="cond">OSE y las cooperativas sociales</h1>
+    <p>OSE contrata cooperativas sociales sin licitación para trabajos en asentamientos y zonas vulnerables. Acá van cuántas son, cuánto cuestan, quién controla y qué se denunció con los gobiernos de antes y de ahora.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="boceto"><b>BOCETO</b> para revisión. Cada dato lleva su etiqueta:
+    <span class="badge b-doc">Documento</span> resolución u otro documento oficial ·
+    <span class="badge b-prensa">Prensa</span> solo una nota periodística ·
+    <span class="badge b-nf">No encontrado</span> sin fuente pública.</div>
+
+  <!-- CIFRAS CLAVE -->
+  <div class="tiles">
+    <div class="tile"><div class="n cond">447</div><div class="l">cooperativistas trabajando para OSE (dic. 2025) <span class="badge b-doc">Documento</span></div></div>
+    <div class="tile"><div class="n cond">3.200</div><div class="l">funcionarios propios de OSE (dic. 2025) <span class="badge b-doc">Documento</span></div></div>
+    <div class="tile"><div class="n cond">−21 %</div><div class="l">funcionarios propios, 2018 → 2025</div></div>
+    <div class="tile"><div class="n cond">+77 %</div><div class="l">cooperativistas, 2018 → 2025</div></div>
+  </div>
+
+  <!-- SERIE -->
+  <h2 class="cond">Menos funcionarios, más cooperativistas</h2>
+  <div class="chart">
+    <div class="row"><b class="cond">2018</b><div class="bars"><div class="bar bf" style="width:100%">4.064</div><div class="bar bc" style="width:6.2%">252</div></div></div>
+    <div class="row"><b class="cond">2019</b><div class="bars"><div class="bar bf" style="width:98.7%">4.012</div><div class="bar bc" style="width:5.8%">237</div></div></div>
+    <div class="row"><b class="cond">2020</b><div class="bars"><div class="bar bf" style="width:93.9%">3.815</div><div class="bar bc" style="width:6.7%">273</div></div></div>
+    <div class="row"><b class="cond">2021</b><div class="bars"><div class="bar bf" style="width:88.9%">3.611</div><div class="bar bc" style="width:6.8%">278</div></div></div>
+    <div class="row"><b class="cond">2022</b><div class="bars"><div class="bar bf" style="width:84.3%">3.426</div><div class="bar bc" style="width:8.1%">331</div></div></div>
+    <div class="row"><b class="cond">2023</b><div class="bars"><div class="bar bf" style="width:80.5%">3.273</div><div class="bar bc" style="width:10.2%">413</div></div></div>
+    <div class="row"><b class="cond">2024</b><div class="bars"><div class="bar bf" style="width:82.1%">3.335</div><div class="bar bc" style="width:11.1%">453</div></div></div>
+    <div class="row"><b class="cond">2025</b><div class="bars"><div class="bar bf" style="width:78.7%">3.200</div><div class="bar bc" style="width:11%">447</div></div></div>
+    <div class="legend"><span class="bf"></span>Funcionarios propios (presupuestados y contratados) <span class="bc"></span>Cooperativistas sociales</div>
+  </div>
+  <p class="note">Fuente: Informes de Gestión de OSE, 2023 a 2025 <span class="badge b-doc">Documento</span>. En 2025, los cooperativistas equivalen al 14 % de los funcionarios propios. No hay datos públicos del monto pagado por año, salvo en 2019 ($ 232.248.689, según Búsqueda) <span class="badge b-prensa">Prensa</span>. Otras cifras públicas no coinciden con esta serie: Presidencia informó 42 cooperativas y 461 personas en febrero de 2018, y Diario La R habló de "cerca de 500" trabajadores en junio de 2025.</p>
+
+  <!-- CÓMO SE CONTRATA -->
+  <h2 class="cond">Cómo se contrata</h2>
+  <div class="box">
+    <ul>
+      <li><b>Sin licitación.</b> La ley permite contratar cooperativas sociales en forma directa (artículo 33 del TOCAF, literal D, numeral 32; Leyes 17.978 y 18.407). <span class="badge b-doc">Documento</span></li>
+      <li><b>Quién aprueba.</b> El Directorio de OSE, con el aval de la Comisión de Seguimiento Social de OSE. <span class="badge b-doc">Documento</span></li>
+      <li><b>Quién elige a los trabajadores.</b> No hay un procedimiento público que diga cómo se elige a cada cooperativista. <span class="badge b-nf">No encontrado</span></li>
+    </ul>
+  </div>
+
+  <!-- CONTRATOS 2026 -->
+  <h2 class="cond">Tres contratos vigentes</h2>
+  <table>
+    <tr><th>Cooperativa</th><th>Resolución</th><th>Operarios</th><th>Plazo</th><th class="num">Monto</th></tr>
+    <tr><td>Coupa (Unidos para Avanzar)</td><td><a href="https://acuerdos.ose.com.uy/igdoc/publicaciones.nsf/c2ec08410b28233a83257ca6006b7eed/83257e580045e7af03258dab005c5b12?OpenDocument">R/D 276/26</a></td><td>30 + 1 vehículo</td><td>hasta 15/2/2027</td><td class="num">$ 54.265.744,82</td></tr>
+    <tr><td>Abbe Pierre</td><td><a href="https://acuerdos.ose.com.uy/igdoc/publicaciones.nsf/c2ec08410b28233a83257ca6006b7eed/83257e580045e7af03258dab005c6ccd?OpenDocument">R/D 277/26</a></td><td>30 + 2 vehículos</td><td>hasta 15/2/2027</td><td class="num">$ 54.163.721,79</td></tr>
+    <tr><td>Avanzando Juntos</td><td><a href="https://acuerdos.ose.com.uy/igdoc/publicaciones.nsf/c2ec08410b28233a83257ca6006b7eed/83257e580045e7af03258e60006d462b?OpenDocument">R/D 1023/26</a></td><td>11</td><td>hasta 15/9/2027</td><td class="num">$ 17.908.505,97</td></tr>
+  </table>
+  <p class="note">Todas las cifras salen de resoluciones del Directorio de OSE <span class="badge b-doc">Documento</span>. OSE tiene más contratos con cooperativas: son solo los tres que aparecen en este caso.</p>
+
+  <!-- TRIBUNAL DE CUENTAS -->
+  <h2 class="cond">Observados y pagados igual</h2>
+  <p>Cuando no hay crédito en el presupuesto, la Contadora Delegada del Tribunal de Cuentas en OSE observa el gasto. OSE puede <b>reiterarlo</b>, es decir, pagarlo de todos modos. Pasó con todos estos:</p>
+  <table>
+    <tr><th>Fecha</th><th>Cooperativa</th><th>Resolución de OSE</th><th class="num">Gasto observado y reiterado</th></tr>
+    <tr><td>12/3/2025</td><td>Costrapay</td><td>R/D 266/25</td><td class="num">$ 23.087.655</td></tr>
+    <tr><td>19/3/2025</td><td>Coupa</td><td>R/D 300/25</td><td class="num">$ 47.961.736,51</td></tr>
+    <tr><td>19/3/2025</td><td>Abbe Pierre</td><td>R/D 301/25</td><td class="num">$ 47.071.342,48</td></tr>
+    <tr><td>1/10/2026</td><td>Avanzando Juntos</td><td><a href="https://acuerdos.ose.com.uy/igdoc/publicaciones.nsf/c2ec08410b28233a83257ca6006b7eed/83257e580045e7af03258e80005b2d97?OpenDocument">R/D 1172/26</a></td><td class="num">$ 17.908.505,97</td></tr>
+  </table>
+  <p class="note">Motivo de las cuatro observaciones: falta de disponibilidad presupuestaria <span class="badge b-doc">Documento</span>. En 2025 hubo al menos otras 8 reiteraciones de cooperativas, que se conocen solo por el título de la resolución. Si el Cuerpo de Ministros del Tribunal de Cuentas mantuvo o levantó estas observaciones: <span class="badge b-nf">No encontrado</span></p>
+
+  <!-- DENUNCIAS -->
+  <h2 class="cond">Las denuncias, con la misma vara</h2>
+  <div class="cols">
+    <div class="box">
+      <h3 class="cond">2020–2023 · Gobierno de Lacalle Pou</h3>
+      <ul>
+        <li>En setiembre de 2020, la Presidencia de OSE amplió en <b>15 operarios</b> a Coupa y en 15 a Abbe Pierre, por urgencia (R/P 13 y 14/2020, ratificadas por las R/D 1015/20 y 1016/20). <span class="badge b-doc">Documento</span></li>
+        <li>Según el periodista Eduardo Preve, por esas plazas entraron unas <b>30 personas</b> de listas del Partido Nacional, y cada ampliación costó <b>$ 4.610.977</b>. <span class="badge b-prensa">Prensa</span></li>
+        <li>En 2023, el Directorio archivó por mayoría la denuncia por el ingreso de militantes. <span class="badge b-prensa">Prensa</span></li>
+        <li>El 24/8/2023, el sindicato Ffose denunció el caso ante la Jutep. <span class="badge b-prensa">Prensa</span> Qué resolvió la Jutep: <span class="badge b-nf">No encontrado</span></li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3 class="cond">2026 · Gobierno de Orsi</h3>
+      <ul>
+        <li>OSE contrató a Avanzando Juntos por $ 17,9 millones hasta setiembre de 2027. <span class="badge b-doc">Documento</span></li>
+        <li>El domicilio fiscal de la cooperativa ante la DGI está en la calle Capitán Pedro de Mesa y Castro, en Pajas Blancas, y coincide con el del RUPE. <span class="badge b-doc">Documento</span></li>
+        <li>Según Todo Se Sabe, esa dirección es la casa de la exministra Cecilia Cairo. <span class="badge b-prensa">Prensa</span></li>
+        <li>Según Todo Se Sabe, entró a la cooperativa un familiar de Cairo, con la intervención de un asesor de la presidencia de OSE. <span class="badge b-prensa">Prensa</span></li>
+        <li>Según Todo Se Sabe, más de 30 cooperativistas tuvieron carnés de salud sin examen médico, y OSE hizo una denuncia penal. <span class="badge b-prensa">Prensa</span> Fecha, fiscalía y estado de la denuncia: <span class="badge b-nf">No encontrado</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">Al 5/12/2026, la única cobertura del informe de Todo Se Sabe es la de Uruguay Al Día. No hay declaraciones públicas de OSE ni de Cairo.</p>
+
+  <!-- PARLAMENTO -->
+  <h2 class="cond">Lo que preguntó el Parlamento</h2>
+  <table>
+    <tr><th>Fecha</th><th>Legislador (partido)</th><th>Tema</th><th>Respuesta</th></tr>
+    <tr><td>9/2/2018</td><td>Adrián Peña (PC)</td><td>Requisitos para contratar cooperativas del Mides (a MVOT)</td><td>Sí (16/8/2018)</td></tr>
+    <tr><td>9/2/2018</td><td>Adrián Peña (PC)</td><td>Ídem (al Mides)</td><td>No; archivado</td></tr>
+    <tr><td>3/8/2021</td><td>Amanda Della Ventura (FA)</td><td>OSE, cooperativas sociales</td><td>Solo acuse de recibo</td></tr>
+    <tr><td>8/11/2021</td><td>Cecilia Cairo y Sebastián Valdomir (FA)</td><td>Convenio Mides-OSE 2020-2021</td><td>Sí (7/5/2024)</td></tr>
+    <tr><td>8/12/2021</td><td>Carlos Rodríguez Gálvez (FA)</td><td>Cooperativas sociales en Florida 2018-2021</td><td>No; archivado</td></tr>
+    <tr><td>20/6/2023</td><td>Charles Carrera (FA)</td><td>Contrataciones y renovaciones</td><td>Solo acuse de recibo</td></tr>
+    <tr><td>5/6/2024</td><td>Carlos Rodríguez Gálvez (FA)</td><td>Cooperativas sociales en Florida</td><td>Sí (5/8/2025)</td></tr>
+    <tr><td>24/4/2025</td><td>Carlos Rodríguez Gálvez (FA)</td><td>Cooperativas y empresas en Florida</td><td>Sí (5/8/2025)</td></tr>
+  </table>
+  <p class="note">8 pedidos de informes, todos en fichas de parlamento.gub.uy <span class="badge b-doc">Documento</span>. No hubo interpelación sobre este tema.</p>
+
+  <!-- LO QUE FALTA -->
+  <h2 class="cond">Lo que no se pudo saber</h2>
+  <div class="box">
+    <ul>
+      <li>Cuánto paga OSE por año al total de las cooperativas (solo hay datos de 2019 y del primer semestre de 2021).</li>
+      <li>Cómo se elige a cada cooperativista y quién controla que sea de una zona vulnerable.</li>
+      <li>La resolución de la Jutep sobre la denuncia de 2023.</li>
+      <li>La denuncia penal por los carnés de salud: fecha, fiscalía y estado.</li>
+      <li>Si el Tribunal de Cuentas mantuvo las observaciones.</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <b class="cond">Fuentes</b>: resoluciones del Directorio de OSE (acuerdos.ose.com.uy) · Informes de Gestión de OSE 2023–2025 · padrón del RUPE (catalogodatos.gub.uy) · fichas de parlamento.gub.uy · Montevideo Portal y Subrayado (24/8/2023) · Caras y Caretas (30/5/2025) · Búsqueda (18/8/2021) · Diario La R (11/6/2025) · Uruguay Al Día (3/12/2026), sobre el informe de Todo Se Sabe.<br>
+    Corte de datos: 5/12/2026 · Hecho por un ciudadano.
+  </div>
+</footer>
+</body>
+</html>
