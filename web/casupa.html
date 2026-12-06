@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Represa de Casupá: costos, impacto en productores y alternativas · La verdad de la milanesa</title>
+  <meta name="description" content="Informe especial: qué es la represa de Casupá, cuánto cuesta de verdad, qué pierden los productores y el monte nativo, en qué está el trámite ambiental y qué alternativas hay. Con fuente en cada número.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://verdadmilanesa.uy/casupa">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_UY">
+  <meta property="og:site_name" content="La verdad de la milanesa">
+  <meta property="og:title" content="Casupá: ¿la mejor solución para el agua de Montevideo?">
+  <meta property="og:description" content="118 millones de m³ de reserva, 426 hectáreas de monte nativo bajo agua y un trámite ambiental en la etapa 4 de 8. Qué gana la ciudad, qué pierde el campo y qué alternativas hay.">
+  <meta property="og:url" content="https://verdadmilanesa.uy/casupa">
+  <meta property="og:image" content="https://verdadmilanesa.uy/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0c2a1f">
+  <style>
+    :root{--ink:#111;--paper:#f6fbf8;--yellow:#ffd23f;--red:#e63946;--dark:#121212;--muted:#56605b;--line:#d3e6dc;--hero:#0c2a1f;--hero2:#163d2e;--acc:#86efac;--acc2:#166534;--green:#2e9e6a}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 Inter,system-ui,sans-serif}
+    a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+    .wrap{width:min(1100px,calc(100% - 2rem));margin:auto}
+    header.site{background:var(--hero);color:#fff;box-shadow:inset 0 -8px 0 var(--acc)}
+    .top{display:flex;justify-content:space-between;align-items:center;padding:.8rem 0;gap:.6rem 1rem;flex-wrap:wrap}
+    .logo{font-weight:900;font-size:1.35rem;letter-spacing:-.03em;text-decoration:none;line-height:1.15}.logo span{color:var(--yellow)}
+    .logo small{display:block;font-size:.72rem;font-weight:600;letter-spacing:0;opacity:.7}
+    .top nav{display:flex;gap:.2rem 1rem;font-size:.9rem;font-weight:600;flex-wrap:wrap}.top nav a{text-decoration:none;opacity:.85;min-height:2.2rem;display:inline-flex;align-items:center}
+    .top nav a:hover{opacity:1;text-decoration:underline}
+    .hero{padding:2.2rem 0 3rem}
+    .kicker{display:inline-block;background:var(--acc);color:#111;font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:.25rem .6rem;border-radius:.2rem}
+    .hero h1{font-size:clamp(2.1rem,5.2vw,4.2rem);line-height:.95;letter-spacing:-.05em;margin:.8rem 0 .6rem;font-weight:900;max-width:16ch}
+    .hero p.sub{font-size:clamp(1.05rem,2.4vw,1.3rem);max-width:60ch;color:#d9efe3;margin:.9rem 0 1.2rem}
+    .btns{display:flex;gap:.6rem;flex-wrap:wrap}
+    .btn{display:inline-block;padding:.7rem 1.1rem;border-radius:.35rem;text-decoration:none;border:2px solid var(--acc);cursor:pointer;font:inherit;font-weight:800}
+    .btn.y{background:var(--acc);color:#111}.btn.o{background:transparent;color:var(--acc)}
+    .golpes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:2rem}
+    .golpe{background:var(--hero2);border-left:6px solid var(--acc);padding:1rem;display:flex;flex-direction:column;gap:.3rem}
+    .golpe b{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:900;line-height:1.05;letter-spacing:-.03em}
+    .golpe span{font-size:.92rem;color:#d9efe3}
+    .golpe .acc{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.45rem}
+    main{padding:2rem 0 3rem}main section{margin-bottom:3rem;scroll-margin-top:4rem}
+    h2{font-size:clamp(1.6rem,4vw,2.2rem);letter-spacing:-.04em;margin:0 0 .4rem;font-weight:900}.lead{color:var(--muted);margin:0 0 1.2rem;max-width:72ch}
+    h3{margin:1.4rem 0 .5rem;font-size:1.15rem}
+    p{max-width:76ch}
+    .num{color:var(--acc2);font-weight:900;font-size:.85rem;letter-spacing:.1em}
+    .tag{display:inline-block;font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:.12rem .42rem;border-radius:.2rem;vertical-align:middle;text-decoration:none}
+    .t-oficial{background:#dff1e7;color:#1d6b46}.t-prensa{background:#e6eef7;color:#1e4b7a}.t-terceros{background:#efe4f7;color:#5b2a86}.t-propio{background:#fff1cf;color:#7a5200}.t-parte{background:#fde6e7;color:#9b1c25}
+    .nota{font-size:.84rem;color:var(--muted);margin-top:.7rem;max-width:80ch}
+    .tabla{overflow-x:auto;border:2px solid var(--hero);border-radius:.5rem}
+    table{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem}th,td{padding:.5rem .6rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+    th{background:var(--hero);color:#fff;font-size:.76rem;text-transform:uppercase;letter-spacing:.04em}
+    td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+    tr.total td{font-weight:800;background:#e9f7ef}
+    .obras{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+    .obra{background:#fff;border:1px solid var(--line);border-top:6px solid var(--hero);border-radius:.5rem;padding:1rem;display:flex;flex-direction:column;gap:.35rem}
+    .obra h3{margin:0;font-size:1.05rem}.obra .m{font-size:1.6rem;font-weight:900;letter-spacing:-.03em}.obra p{font-size:.9rem;margin:0}
+    .obra .acc{margin-top:auto;display:flex;gap:.35rem;flex-wrap:wrap;padding-top:.4rem}
+    .voces{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+    .voz{background:#fff;border:2px solid var(--hero);border-radius:.5rem;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem}
+    .voz .quien{font-size:.75rem;font-weight:900;text-transform:uppercase;letter-spacing:.06em;color:var(--acc2)}
+    .voz blockquote{margin:0;font-size:1.25rem;font-weight:900;letter-spacing:-.02em;line-height:1.15}
+    .voz p{margin:0;font-size:.92rem}.voz .acc{margin-top:auto;display:flex;gap:.35rem;flex-wrap:wrap}
+    .barras{background:#fff;border:2px solid var(--hero);border-radius:.5rem;padding:1rem 1.2rem}
+    .barra{display:grid;grid-template-columns:4rem 1fr 4.5rem;gap:.6rem;align-items:center;font-size:.9rem;margin:.32rem 0}
+    .barra .b{height:20px;border-radius:2px;background:#e3f1ea}.barra .b i{display:block;height:100%;border-radius:2px;background:var(--hero)}
+    .barra.cero .b i{background:var(--red)}.barra.cero .v{color:var(--red)}
+    .barra .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:800}
+    .pasos{counter-reset:p;list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+    .pasos li{background:#fff;border:1px solid var(--line);border-left:6px solid var(--acc2);border-radius:.4rem;padding:.8rem 1rem .8rem 3.2rem;position:relative}
+    .pasos li:before{counter-increment:p;content:counter(p);position:absolute;left:.9rem;top:.75rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--hero);color:var(--acc);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+    .pasos b{display:block}
+    .alerta{background:var(--hero);color:#fff;padding:1.6rem;border-left:8px solid var(--acc);border-radius:.5rem}
+    .alerta h2{color:#fff}.alerta p,.alerta li{color:#d9efe3;max-width:76ch}.alerta li{margin:.4rem 0}.alerta strong{color:var(--acc)}
+    .choque{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:center;background:#fff;border:2px dashed var(--red);border-radius:.5rem;padding:1rem 1.2rem;margin-top:1rem}
+    .choque .c{text-align:center}.choque .c b{display:block;font-size:clamp(1.6rem,4vw,2.3rem);font-weight:900;letter-spacing:-.03em}.choque .c span{font-size:.86rem;color:var(--muted)}
+    .choque .vs{font-weight:900;color:var(--red);font-size:1.2rem}
+    .fuentes{columns:2 320px;padding-left:1.1rem}.fuentes li{font-size:.88rem;margin:.3rem 0;break-inside:avoid}
+    .pend{background:#fff;border-left:6px solid var(--yellow);padding:1rem 1.2rem;font-size:.92rem}.pend ul{margin:.4rem 0 0;padding-left:1.2rem}
+    a.obj{font-size:.72rem;font-weight:700;text-decoration:none;padding:.2rem .45rem;border-radius:.25rem;background:#fde6e7;color:#9b1c25;white-space:nowrap}
+    .golpe a.obj{background:rgba(230,57,70,.25);color:#ffd9dc}
+    .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+    .lista{background:#fff;border:2px solid var(--hero);border-radius:.5rem;padding:1rem 1.2rem}.lista h3{margin:0 0 .4rem}.lista ul{margin:0;padding-left:1.1rem}.lista li{margin:.35rem 0;font-size:.93rem}
+    footer{background:var(--dark);color:#bbb;padding:1.5rem 0;font-size:.85rem}
+    .toast{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);background:#111;color:#fff;padding:.6rem 1rem;border-radius:.4rem;font-size:.9rem}
+    @media(max-width:760px){.golpes{grid-template-columns:1fr}.choque{grid-template-columns:1fr}.barra{grid-template-columns:3.4rem 1fr 3.8rem}}
+    .barra{grid-template-columns:11rem 1fr 6rem}@media(max-width:760px){.barra{grid-template-columns:6.5rem 1fr 4.6rem}}
+    .barra.agua .b i{background:#38bdf8}
+    .pasos li.hecho{border-left-color:var(--green)}.pasos li.ahora{border-left-color:var(--yellow);background:#fffbea}.pasos li.falta{opacity:.75}
+  </style>
+</head>
+<body>
+<!-- BARRA -->
+<header class="site"><div class="wrap top"><a class="logo" href="./">La verdad de la <span>milanesa</span><small>verdadmilanesa.uy</small></a><nav aria-label="Secciones"><a href="#numeros">En números</a><a href="#voces">Quién dice qué</a><a href="#costo">Costo</a><a href="#ambiente">Ambiente</a><a href="#productores">Productores</a><a href="#area">Área protegida</a><a href="#alternativas">Alternativas</a><a href="#tramite">Trámite</a><a href="#fuentes">Fuentes</a></nav></div><div class="wrap hero">
+<span class="kicker">Informe especial 8 · Agua</span>
+<h1>Casupá: ¿la mejor solución para el agua?</h1>
+<p class="sub">El gobierno quiere duplicar la reserva de agua dulce de Montevideo con una represa en Florida. Cuánto cuesta de verdad, qué pierden los productores y el monte nativo, en qué está el trámite y qué otras opciones hay.</p>
+<div class="btns"><a class="btn y" href="#alternativas">¿Ahí o en otro lado?</a><button class="btn o" id="compartir" type="button">Compartir</button></div>
+<div class="golpes">
+<div class="golpe"><b>118 millones de m³</b><span>de agua bruta guardaría el embalse: casi el doble que Paso Severino, que en 2023 bajó al 1,7 %.</span><div class="acc"><a class="tag t-oficial" href="https://www.gub.uy/presidencia/comunicacion/noticias/ose-represa-casupa-financiamiento-caf" target="_blank" rel="noopener">Presidencia</a> <a class="obj" href="/informe?aporte=casupa&amp;tipo=correccion#aportes">⚑ Objetar</a></div></div>
+<div class="golpe"><b>426 ha</b><span>de monte nativo se talarían, más 787 ha de campo natural. Quedan afectados hábitats de 26 especies protegidas.</span><div class="acc"><a class="tag t-prensa" href="https://dialogue.earth/es/agua/el-intrincado-camino-uruguay-para-garantizar-abastecimiento-agua-potable/" target="_blank" rel="noopener">estudio de OSE</a> <a class="obj" href="/informe?aporte=casupa&amp;tipo=correccion#aportes">⚑ Objetar</a></div></div>
+<div class="golpe"><b>Etapa 4 de 8</b><span>del trámite ambiental. Todavía faltan la audiencia pública y la resolución, pero ya hay préstamo, expropiaciones y ofertas abiertas.</span><div class="acc"><a class="tag t-oficial" href="https://www.ambiente.gub.uy/oan/proyectos/presa-del-arroyo-casupa/" target="_blank" rel="noopener">Ambiente</a> <a class="obj" href="/informe?aporte=casupa&amp;tipo=correccion#aportes">⚑ Objetar</a></div></div>
+</div></div></header>
+<main class="wrap">
+
+<section id="numeros"><div class="num">01</div><h2>Casupá, en números</h2>
+<p class="lead">Una presa de hormigón sobre el arroyo Casupá, entre Florida y Lavalleja, que guarda agua y la suelta por el río Santa Lucía hasta la usina de Aguas Corrientes.</p>
+<div class="tabla"><table><thead><tr><th>Dato</th><th class="n">Cifra</th><th>Fuente</th></tr></thead><tbody>
+<tr class="total"><td>Volumen del embalse</td><td class="n">118 hm³</td><td>La ficha del Observatorio Ambiental dice unos 100 hm³; nadie explicó la diferencia <a class="tag t-oficial" href="https://www.gub.uy/presidencia/comunicacion/noticias/ose-represa-casupa-financiamiento-caf" target="_blank" rel="noopener">Presidencia</a> <a class="tag t-oficial" href="https://www.ambiente.gub.uy/oan/proyectos/presa-del-arroyo-casupa/" target="_blank" rel="noopener">Ambiente</a></td></tr>
+<tr><td>Reserva del sistema metropolitano</td><td class="n">80 → 200 millones de m³</td><td>Hoy: Paso Severino y Canelón Grande <a class="tag t-oficial" href="https://www.gub.uy/presidencia/comunicacion/noticias/ose-represa-casupa-financiamiento-caf" target="_blank" rel="noopener">Presidencia</a></td></tr>
+<tr><td>Presa</td><td class="n">750 m × 30 m</td><td>Largo y altura máxima <a class="tag t-oficial" href="https://www.ambiente.gub.uy/oan/proyectos/presa-del-arroyo-casupa/" target="_blank" rel="noopener">Ambiente</a></td></tr>
+<tr><td>Superficie inundada</td><td class="n">2.126 ha</td><td>Con una cuenca de aporte de 685 km² <a class="tag t-oficial" href="https://www.ambiente.gub.uy/oan/proyectos/presa-del-arroyo-casupa/" target="_blank" rel="noopener">Ambiente</a></td></tr>
+<tr><td>Expropiaciones</td><td class="n">3.467 ha</td><td>Unos 110 padrones de 47 propietarios <a class="tag t-prensa" href="https://www.elobservador.com.uy/represa-casupa-ose-adjudicara-la-licitacion-luego-que-la-obra-reciba-la-autorizacion-ambiental-n6048851" target="_blank" rel="noopener">El Observador</a> <a class="tag t-prensa" href="https://www.cronista.com/uruguay/politica-uy/dirigentes-de-la-oposicion-productores-rurales-y-vecinos-se-unen-para-frenar-la-represa-de-casupa/" target="_blank" rel="noopener">Cronista</a></td></tr>
+<tr><td>Personas que dependen del sistema</td><td class="n">1.600.000</td><td>Montevideo y área metropolitana <a class="tag t-oficial" href="https://www.gub.uy/presidencia/comunicacion/noticias/represa-casupa-ocho-consorcios-se-presentaron-para-participar-etapa" target="_blank" rel="noopener">Presidencia</a></td></tr>
+<tr><td>Ofertas para construirla</td><td class="n">4</td><td>Abiertas el 23/11/2026; no se adjudica sin autorización ambiental <a class="tag t-prensa" href="https://www.codigopublico.uy/nota/8bd28e0ec9001e26" target="_blank" rel="noopener">Código Público</a></td></tr>
+<tr><td>Calendario oficial</td><td class="n">2027 → 2029</td><td>Obras desde el primer trimestre de 2027, fin en el tercero de 2029 <a class="tag t-oficial" href="https://media.ose.com.uy/agua-y-saneamiento/agua/proyecto-casupa" target="_blank" rel="noopener">OSE</a> <a class="tag t-prensa" href="https://www.cronista.com/uruguay/actualidad-uy/la-represa-de-casupa-duplicara-la-capacidad-de-reserva-de-agua-dulce/" target="_blank" rel="noopener">Cronista</a></td></tr>
+</tbody></table></div>
+<p class="nota">Casupá no es una fuente nueva: guarda agua del mismo río Santa Lucía y la potabiliza la misma planta de Aguas Corrientes, que se amplía con otra de 200.000 m³ por día. <a class="obj" href="/informe?aporte=casupa&amp;tipo=correccion#aportes">⚑ Objetar</a></p></section>
+
+<section id="voces"><div class="num">02</div><h2>Quién dice qué</h2>
+<p class="lead">El gobierno dice que es la opción más segura ante una sequía. Los productores dicen que se decidió antes de estudiar las alternativas.</p>
+<div class="voces">
+<div class="voz"><span class="quien">OSE · Pablo Ferreri</span><blockquote>"No es un capricho"</blockquote><p>Defiende que los estudios técnicos avalan la obra. Un informe financiado por el BID concluyó que ante una sequía extrema Casupá rinde más que una toma en el Río de la Plata.</p><div class="acc"><a class="tag t-prensa" href="https://www.ambito.com/uruguay/ose-avanza-la-represa-casupa-y-le-pone-fecha-la-licitacion-n6258479/amp" target="_blank" rel="noopener">Ámbito</a> <a class="tag t-oficial" href="https://www.gub.uy/ministerio-ambiente/comunicacion/noticias/presa-casupa-es-solucion-robusta-para-enfrentar-futuras-sequias" target="_blank" rel="noopener">BID vía Ambiente</a></div></div>
+<div class="voz"><span class="quien">Ministro de Ambiente · Edgardo Ortuño</span><blockquote>"Impactos negativos"</blockquote><p>Reconoció que la obra los tendrá, y promete compensaciones y mitigación. Dice que el área protegida es un requisito jurídico para poder habilitar la represa.</p><div class="acc"><a class="tag t-prensa" href="https://www.ambito.com/uruguay/el-gobierno-reconocio-que-el-embalse-casupa-tendra-impactos-negativos-n6190034/amp" target="_blank" rel="noopener">Ámbito</a> <a class="tag t-prensa" href="https://www.ambito.com/uruguay/el-gobierno-relativiza-el-impacto-casupa-el-agro-la-previa-la-cita-los-vecinos-la-zona-n6351491" target="_blank" rel="noopener">Ámbito</a></div></div>
+<div class="voz"><span class="quien">Vecinos de Casupá · Álvaro Rivadavia</span><blockquote>"Decisión política"</blockquote><p>Acusa a OSE de no publicar el costo final y estima unos US$ 6 a 8 millones por año extra en cánones y costos que no figuran en el presupuesto.</p><div class="acc"><a class="tag t-parte" href="https://www.ambito.com/c6348338" target="_blank" rel="noopener">parte</a></div></div>
+<div class="voz"><span class="quien">Asociación Rural · Rafael Ferber</span><blockquote>"No se puede hacer"</blockquote><p>La gremial ya no cuestiona solo el área protegida: rechaza la obra. Federación Rural, Cooperativas Agrarias Federadas y Ganaderos del Pastizal también piden frenarla o revisarla.</p><div class="acc"><a class="tag t-parte" href="https://enperspectiva.uy/en-perspectiva-programa/represa-casupa-no-puede-hacer-porque-gente-ministerio-ambiente-complicar-produccion-siempre-rafael-ferber-presidente-asociacion-rural-pese-gobierno-acepta-reducir-area-protegida/" target="_blank" rel="noopener">En Perspectiva</a></div></div>
+</div>
+<p class="nota"><b>En la Justicia:</b> productores y dirigentes opositores demandaron a OSE en julio de 2026, y el Partido Independiente presentó otra demanda en diciembre. <a class="tag t-prensa" href="https://www.ambito.com/uruguay/dirigentes-opositores-y-productores-rurales-demandan-ose-la-justicia-frenar-la-represa-casupa-n6304643" target="_blank" rel="noopener">Ámbito</a> <a class="tag t-prensa" href="https://telenoche.com.uy/nacionales/diputados-del-partido-nacional-cuestionan-declaracion-area-protegida-casupa-capricho-del-ministro-n5408191" target="_blank" rel="noopener">Telenoche</a></p></section>
+
+<section id="costo"><div class="num">03</div><h2>Cuánto cuesta de verdad</h2>
+<p class="lead">La cifra que se repite es US$ 130 millones. Es lo que presta la CAF, no el costo final.</p>
+<div class="choque"><div class="c"><b>US$ 130 M</b><span>préstamo de la CAF: unos 110 para la obra y 20 para expropiaciones</span></div><div class="vs">vs</div><div class="c"><b>US$ 345 M</b><span>lo que el gobierno compara con Neptuno: el paquete de obras del sistema, no solo la represa</span></div></div>
+<div class="obras" style="margin-top:1rem">
+<div class="obra"><h3>El préstamo</h3><div class="m">18 años</div><p>66 meses de gracia y 26 cuotas semestrales. Tasa variable: SOFR más 1,95 %, con 1,15 puntos subsidiados por la CAF los primeros 8 años. Si OSE no paga, paga el Estado: la República es garante.</p><div class="acc"><a class="tag t-oficial" href="https://impo.com.uy/bases/resoluciones-originales/43-2026" target="_blank" rel="noopener">Resolución 43/026</a></div></div>
+<div class="obra"><h3>Lo que el estudio ya preveía</h3><div class="m">US$ 45 M</div><p>Para costos ambientales, compensaciones sociales, supervisión e imprevistos, según el estudio de costos hecho para la CAF entre 2017 y 2019.</p><div class="acc"><a class="tag t-prensa" href="https://prensamercosur.org/2025/09/03/casupa-dudas-de-los-vecinos-y-us-22-millones-que-no-se-sabe-si-daran-para-las-expropiaciones/" target="_blank" rel="noopener">Prensa Mercosur</a></div></div>
+<div class="obra"><h3>Lo que denuncian los vecinos</h3><div class="m">US$ 6-8 M / año</div><p>En cánones y costos por alterar el ambiente, durante toda la vida de la represa. Es una estimación de parte: OSE no la confirmó ni la desmintió.</p><div class="acc"><a class="tag t-parte" href="https://www.ambito.com/c6348338" target="_blank" rel="noopener">parte</a></div></div>
+<div class="obra"><h3>Lo que nadie sumó</h3><div class="m">¿?</div><p>Caminería, aguadas nuevas para el ganado, intereses, mantenimiento, seguridad de la presa y lo que deja de producir el área protegida. Ningún documento público los reúne en un costo total.</p></div>
+</div>
+<p class="nota">La CAF clasificó el proyecto como de <b>alto riesgo ambiental y social</b>. <a class="tag t-prensa" href="https://www.codigopublico.uy/nota/8bd28e0ec9001e26" target="_blank" rel="noopener">Código Público</a> <a class="obj" href="/informe?aporte=casupa&amp;tipo=correccion#aportes">⚑ Objetar</a></p></section>
+
+<section id="ambiente"><div class="num">04</div><h2>El agua y el monte</h2>
+<p class="lead">Los impactos están reconocidos en los propios estudios de OSE. La gran duda es la calidad del agua que va a guardar.</p>
+<div class="dos">
+<div class="lista"><h3>Lo que se pierde</h3><ul>
+<li>426 ha de monte nativo, el 20 % de lo que se inunda, y 787 ha de campo natural.</li>
+<li>Hábitats de 26 especies de las listas de conservación del SNAP.</li>
+<li>El arroyo queda cortado y cambia el caudal aguas abajo.</li>
+<li>Como compensación: una franja de unas 800 ha alrededor del embalse para restaurar ecosistemas.</li></ul></div>
+<div class="lista"><h3>La duda del agua</h3><ul>
+<li>La cuenca del Santa Lucía ya tiene exceso de fósforo por la actividad agropecuaria.</li>
+<li>Agua quieta con fósforo puede dar floraciones de cianobacterias, como en los embalses del río Negro.</li>
+<li>La Facultad de Ingeniería no ve problemas de caudal, pero advirtió ese riesgo.</li>
+<li>Ambiente le pidió a OSE más datos de calidad del agua y mejores modelos hidrológicos.</li></ul></div>
+</div>
+<p class="nota"><b>Aguas abajo:</b> los vecinos de Bolívar (Canelones, menos de 200 habitantes) dijeron en el Parlamento que ante una falla grave tendrían unos 30 minutos para evacuar. <a class="tag t-prensa" href="https://dialogue.earth/es/agua/el-intrincado-camino-uruguay-para-garantizar-abastecimiento-agua-potable/" target="_blank" rel="noopener">Dialogue Earth</a> <a class="tag t-prensa" href="https://www.elobservador.com.uy/nacional/mejorar-la-informacion-la-calidad-del-agua-y-los-modelos-hidrologicos-los-pedidos-ambiente-ose-avanzar-la-represa-casupa-n6025275" target="_blank" rel="noopener">El Observador</a> <a class="tag t-terceros" href="https://redes.org.uy/wp-content/uploads/2024/05/Luis-Aubriot.pdf" target="_blank" rel="noopener">Udelar</a> <a class="tag t-prensa" href="https://www.elobservador.com.uy/nacional/el-pueblo-tendria-30-minutos-ser-evacuado-el-miedo-los-vecinos-bolivar-canelones-la-represa-casupa-n6047904" target="_blank" rel="noopener">Bolívar</a> <a class="obj" href="/informe?aporte=casupa&amp;tipo=correccion#aportes">⚑ Objetar</a></p></section>
+
+<section id="productores"><div class="num">05</div><h2>Los productores: lo que se inunda y lo que no</h2>
+<p class="lead">Son en su mayoría predios chicos y medianos de ganadería de carne y leche. El daño no termina donde llega el agua.</p>
+<div class="voces">
+<div class="voz"><span class="quien">Un productor de la zona</span><blockquote>"Me tapan 24 hectáreas"</blockquote><p>Y además se queda sin aguada: el embalse va alambrado y su ganado ya no puede llegar al arroyo. Tampoco sabe cuánto le van a pagar por hectárea.</p><div class="acc"><a class="tag t-prensa" href="https://www.ambito.com/uruguay/la-represa-casupa-genera-preocupacion-los-productores-locales-que-reclaman-una-alternativa-n6183592" target="_blank" rel="noopener">Ámbito</a></div></div>
+</div>
+<h3>Ni el número de afectados coincide</h3>
+<div class="tabla"><table><thead><tr><th>Qué se cuenta</th><th class="n">Cifra</th><th>Quién lo dice</th></tr></thead><tbody>
+<tr><td>Propietarios a expropiar</td><td class="n">47</td><td>OSE <a class="tag t-prensa" href="https://www.cronista.com/uruguay/politica-uy/dirigentes-de-la-oposicion-productores-rurales-y-vecinos-se-unen-para-frenar-la-represa-de-casupa/" target="_blank" rel="noopener">Cronista</a></td></tr>
+<tr><td>Unidades productivas afectadas</td><td class="n">37 a 46</td><td>Estudio social del proyecto y Dialogue Earth; <i>el 37 está pendiente de verificar</i> <a class="tag t-prensa" href="https://dialogue.earth/es/agua/el-intrincado-camino-uruguay-para-garantizar-abastecimiento-agua-potable/" target="_blank" rel="noopener">Dialogue Earth</a></td></tr>
+<tr><td>Explotaciones en la zona</td><td class="n">≈ 70</td><td>Relevamiento de los vecinos: solo el 10 % pasa de 200 ha <a class="tag t-parte" href="https://prensamercosur.org/2025/09/03/casupa-dudas-de-los-vecinos-y-us-22-millones-que-no-se-sabe-si-daran-para-las-expropiaciones/" target="_blank" rel="noopener">parte</a></td></tr>
+<tr><td>Familias afectadas en Lavalleja</td><td class="n">≈ 100</td><td>Diputada Adriana Peña (PN) <a class="tag t-parte" href="https://prensamercosur.org/2025/10/15/diputada-adriana-pena-por-hacer-la-represa-de-casupa-vamos-a-pagar-mas-intereses-por-la-deuda/" target="_blank" rel="noopener">parte</a></td></tr>
+</tbody></table></div>
+<p class="nota">Miden cosas distintas: propietarios, unidades que producen y familias de toda la zona. Hay además tres escuelas rurales. <a class="obj" href="/informe?aporte=casupa&amp;tipo=correccion#aportes">⚑ Objetar</a></p></section>
+
+<section id="area"><div class="num">06</div><h2>El área protegida: lo que más asusta al campo</h2>
+<p class="lead">Para cuidar el agua del embalse, el gobierno quiere proteger la cuenca alta. Tras el rechazo de los productores, la recortó un tercio el 4 de diciembre.</p>
+<div class="barras">
+<div class="barra"><span>Propuesta de octubre</span><span class="b"><i style="width:100%"></i></span><span class="v">67.000 ha</span></div>
+<div class="barra"><span>Propuesta del 4/12</span><span class="b"><i style="width:67.2%"></i></span><span class="v">45.000 ha</span></div>
+<div class="barra agua"><span>Expropiado</span><span class="b"><i style="width:5.2%"></i></span><span class="v">3.467 ha</span></div>
+<div class="barra agua"><span>Bajo agua</span><span class="b"><i style="width:3.2%"></i></span><span class="v">2.126 ha</span></div>
+</div>
+<div class="dos" style="margin-top:1rem">
+<div class="lista"><h3>Qué se propone</h3><ul>
+<li>Categoría "con recursos manejados": se puede seguir produciendo.</li>
+<li>La forestación puede crecer hasta un 50 % más, sin pinos. Quedan fuera los montes de abrigo y sombra.</li>
+<li>Se prohíbe la minería, salvo la ya autorizada para uso en el predio o en caminos.</li>
+<li>Programas de apoyo técnico y financiero para productores, sin montos ni requisitos publicados.</li></ul></div>
+<div class="lista"><h3>Qué dicen los productores</h3><ul>
+<li>Vecinos de Casupá: el área protegida les hace perder productividad aunque sus campos no se inunden.</li>
+<li>Diputados del Partido Nacional (Casaretto y Peña): no se consultó a vecinos ni productores.</li>
+<li>Asociación Rural: no la acepta aunque se reduzca.</li></ul></div>
+</div>
+<p class="nota"><b>Lunes 7 de diciembre, 17 h, Club Social Casupá:</b> Ambiente y Ganadería presentan la propuesta a los productores. Este informe se actualiza con lo que salga de esa reunión. <a class="tag t-oficial" href="https://www.gub.uy/presidencia/comunicacion/noticias/propuesta-ingreso-area-protegida-casupa" target="_blank" rel="noopener">Presidencia</a> <a class="tag t-prensa" href="https://carasycaretas.com.uy/politica/gobierno-reduce-22000-hectareas-al-proyecto-area-protegida-casupa-n101689" target="_blank" rel="noopener">Caras y Caretas</a></p></section>
+
+<section id="alternativas"><div class="num">07</div><h2>¿Ahí o en otro lado?</h2>
+<p class="lead">Que Montevideo necesita más reserva de agua casi nadie lo discute. Lo que se discute es si Casupá es el mejor lugar.</p>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué propone</th><th>A favor</th><th>En contra</th></tr></thead><tbody>
+<tr><td><b>Casupá</b><br><small>gobierno</small></td><td>Embalse de 118 hm³ en la cuenca del Santa Lucía</td><td>La más estudiada desde 1970; un estudio del BID la ve más robusta ante sequías</td><td>Misma cuenca y misma planta; inunda campo y monte; riesgo de cianobacterias</td></tr>
+<tr><td><b>Arazatí (Neptuno)</b><br><small>gobierno anterior, cancelado</small></td><td>Toma y planta en el Río de la Plata, en San José</td><td>Una fuente distinta del Santa Lucía</td><td>Agua salobre en ciertas épocas; según el BID no habría alcanzado en 2023</td></tr>
+<tr><td><b>Trasvase desde el río Negro</b><br><small>ingenieros Siqueira y Ríos, Un Solo Uruguay</small></td><td>Llevar agua desde Rincón del Bonete hasta Paso Severino</td><td>Sus autores hablan de US$ 50-60 millones y seis meses, sin inundar campos</td><td>Sin estudio técnico publicado ni costo de bombeo; el río Negro también tiene cianobacterias</td></tr>
+<tr><td><b>Toma en Juan Lacaze</b><br><small>Junta de Colonia, informe de Castagnino</small></td><td>200.000 m³/día por 82 km de tubería hasta Paso Valdés</td><td>Río de la Plata sin salinidad en esa zona, según el informe</td><td>Ortuño la rechazó por sobrecosto y porque no resuelve el problema de fondo</td></tr>
+<tr><td><b>Recrecer Paso Severino</b></td><td>Elevar la represa que ya existe</td><td>Sin un embalse nuevo</td><td>Descartado en estudios anteriores por motivos técnicos</td></tr>
+<tr><td><b>Perder menos agua</b></td><td>Bajar las pérdidas de la red de OSE</td><td>Barato y sin obra grande</td><td>Por sí solo no da reserva para una sequía larga</td></tr>
+</tbody></table></div>
+<p class="nota">Ninguna alternativa tiene un estudio publicado que la compare con Casupá en igualdad de condiciones. El del BID comparó solo Casupá con Arazatí. <a class="tag t-oficial" href="https://www.gub.uy/ministerio-ambiente/sites/ministerio-ambiente/files/documentos/publicaciones/1_Protocolo_resumen_para_publicacion_v04%20%281%29.pdf" target="_blank" rel="noopener">protocolo BID</a> <a class="tag t-prensa" href="https://p1.enperspectiva.uy/en-perspectiva-programa/documento-proyecto-alternativo-a-casupa-trasvase-desde-el-rio-negro-hacia-el-rio-santa-lucia/" target="_blank" rel="noopener">río Negro</a> <a class="tag t-prensa" href="https://www.ambito.com/uruguay/un-edil-frentista-presento-una-alternativa-casupa-pero-edgardo-ortuno-lo-rechaza-tener-sobrecosto-n6191677" target="_blank" rel="noopener">Juan Lacaze</a> <a class="obj" href="/informe?aporte=casupa&amp;tipo=correccion#aportes">⚑ Objetar</a></p></section>
+
+<section id="tramite"><div class="num">08</div><h2>En qué está el trámite</h2>
+<p class="lead">La evaluación ambiental va por la mitad. El préstamo, las expropiaciones y la licitación ya arrancaron.</p>
+<ol class="pasos">
+<li class="hecho"><b>Clasificación ambiental</b> Hecha por DINACEA.</li>
+<li class="hecho"><b>Estudio de impacto ambiental recibido</b> Presentado por OSE.</li>
+<li class="hecho"><b>Evaluación suspendida</b> A pedido de OSE.</li>
+<li class="ahora"><b>Ahora: actualización del estudio</b> Ambiente pidió actualizarlo porque los estudios técnicos ya tienen años.</li>
+<li class="falta"><b>Puesta de manifiesto</b> El estudio se hace público para consulta.</li>
+<li class="falta"><b>Audiencia pública</b> Cualquier persona puede opinar.</li>
+<li class="falta"><b>Informe final de DINACEA</b></li>
+<li class="falta"><b>Resolución del Ministerio</b> Sin ella no se puede adjudicar la obra.</li>
+</ol>
+<p class="nota">Mientras tanto: préstamo aprobado (abril 2026), primera expropiación (mayo 2026) y cuatro ofertas abiertas (noviembre 2026). <a class="tag t-oficial" href="https://www.ambiente.gub.uy/oan/proyectos/presa-del-arroyo-casupa/" target="_blank" rel="noopener">Ambiente</a> <a class="obj" href="/informe?aporte=casupa&amp;tipo=correccion#aportes">⚑ Objetar</a></p></section>
+
+<section id="ver"><div class="alerta"><h2>¿La mejor solución?</h2><ul>
+<li><strong>Tiene fundamento técnico.</strong> Es la opción más estudiada y la que mejor resiste una sequía como la de 2023.</li>
+<li><strong>Pero no está demostrado que sea la mejor.</strong> Las alternativas nunca se compararon en igualdad de condiciones, y el costo total no está publicado.</li>
+<li><strong>Y el costo no se reparte parejo.</strong> El agua es para 1,6 millones de personas; lo que se pierde lo pagan unas decenas de familias de productores y un monte que no vuelve.</li></ul></div></section>
+
+<section id="metodo"><div class="num">09</div><h2>Cómo se hizo</h2>
+<p class="lead">Se hizo con investigación y ayuda de la tecnología.</p></section>
+
+<section id="pendiente"><div class="pend"><strong>Lo que todavía estamos buscando</strong><ul>
+<li>Por qué Ambiente dice 100 hm³ y el resto del gobierno 118.</li>
+<li>El costo total de la represa, con intereses, compensaciones, caminos y mantenimiento.</li>
+<li>Las ofertas de los cuatro consorcios.</li>
+<li>El estudio social completo, con los predios divididos y los que pierden aguadas.</li>
+<li>Un estudio técnico del trasvase desde el río Negro.</li>
+<li>Lo que se decida en la reunión del 7 de diciembre.</li></ul></div></section>
+
+<section id="fuentes"><h2>De dónde sale cada número</h2>
+<p class="lead">Consultado el 06/12/2026.</p>
+<ul class="fuentes">
+<li><a href="https://www.ambiente.gub.uy/oan/proyectos/presa-del-arroyo-casupa/" target="_blank" rel="noopener">Observatorio Ambiental Nacional: ficha de la presa del arroyo Casupá</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://impo.com.uy/bases/resoluciones-originales/43-2026" target="_blank" rel="noopener">IMPO: Resolución 43/026, préstamo CAF</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://media.ose.com.uy/agua-y-saneamiento/agua/proyecto-casupa" target="_blank" rel="noopener">OSE: proyecto Casupá</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/ose-represa-casupa-financiamiento-caf" target="_blank" rel="noopener">Presidencia: de 80 a 200 millones de m³</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/propuesta-ingreso-area-protegida-casupa" target="_blank" rel="noopener">Presidencia: propuesta de área protegida (12/2026)</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/represa-casupa-ocho-consorcios-se-presentaron-para-participar-etapa" target="_blank" rel="noopener">Presidencia: precalificación de consorcios</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/ministerio-ambiente/comunicacion/noticias/presa-casupa-es-solucion-robusta-para-enfrentar-futuras-sequias" target="_blank" rel="noopener">Ministerio de Ambiente: informe BID</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/ministerio-ambiente/sites/ministerio-ambiente/files/documentos/publicaciones/1_Protocolo_resumen_para_publicacion_v04%20%281%29.pdf" target="_blank" rel="noopener">Ministerio de Ambiente: protocolo Casupá y Arazatí</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.codigopublico.uy/nota/8bd28e0ec9001e26" target="_blank" rel="noopener">Código Público, 05/12/2026: cifras y posiciones</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://carasycaretas.com.uy/politica/gobierno-reduce-22000-hectareas-al-proyecto-area-protegida-casupa-n101689" target="_blank" rel="noopener">Caras y Caretas, 05/12/2026: área protegida reducida</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.ambito.com/uruguay/el-gobierno-relativiza-el-impacto-casupa-el-agro-la-previa-la-cita-los-vecinos-la-zona-n6351491" target="_blank" rel="noopener">Ámbito, 01/12/2026: el gobierno y la reunión del 7</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://telenoche.com.uy/nacionales/diputados-del-partido-nacional-cuestionan-declaracion-area-protegida-casupa-capricho-del-ministro-n5408191" target="_blank" rel="noopener">Telenoche, 05/12/2026: oposición y demanda del PI</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://enperspectiva.uy/en-perspectiva-programa/represa-casupa-no-puede-hacer-porque-gente-ministerio-ambiente-complicar-produccion-siempre-rafael-ferber-presidente-asociacion-rural-pese-gobierno-acepta-reducir-area-protegida/" target="_blank" rel="noopener">En Perspectiva, 02/12/2026: entrevista a Rafael Ferber</a> <span class="tag t-parte">parte</span></li>
+<li><a href="https://www.ambito.com/c6348338" target="_blank" rel="noopener">Ámbito, 23/11/2026: Vecinos de Casupá y los costos</a> <span class="tag t-parte">parte</span></li>
+<li><a href="https://www.elobservador.com.uy/represa-casupa-ose-adjudicara-la-licitacion-luego-que-la-obra-reciba-la-autorizacion-ambiental-n6048851" target="_blank" rel="noopener">El Observador, 27/06/2026: licitación y estudio ambiental</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.elobservador.com.uy/nacional/el-pueblo-tendria-30-minutos-ser-evacuado-el-miedo-los-vecinos-bolivar-canelones-la-represa-casupa-n6047904" target="_blank" rel="noopener">El Observador, 18/06/2026: vecinos de Bolívar</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.elobservador.com.uy/nacional/mejorar-la-informacion-la-calidad-del-agua-y-los-modelos-hidrologicos-los-pedidos-ambiente-ose-avanzar-la-represa-casupa-n6025275" target="_blank" rel="noopener">El Observador, 20/11/2025: pedidos de Ambiente a OSE</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.cronista.com/uruguay/politica-uy/dirigentes-de-la-oposicion-productores-rurales-y-vecinos-se-unen-para-frenar-la-represa-de-casupa/" target="_blank" rel="noopener">Cronista, 29/07/2026: demanda y padrones</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.ambito.com/uruguay/dirigentes-opositores-y-productores-rurales-demandan-ose-la-justicia-frenar-la-represa-casupa-n6304643" target="_blank" rel="noopener">Ámbito, 29/07/2026: demanda contra OSE</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.ambito.com/uruguay/la-represa-casupa-genera-preocupacion-los-productores-locales-que-reclaman-una-alternativa-n6183592" target="_blank" rel="noopener">Ámbito, 28/08/2025: productores en el Parlamento</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.ambito.com/uruguay/el-gobierno-reconocio-que-el-embalse-casupa-tendra-impactos-negativos-n6190034/amp" target="_blank" rel="noopener">Ámbito, 13/09/2025: Ortuño reconoce impactos</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.ambito.com/uruguay/ose-avanza-la-represa-casupa-y-le-pone-fecha-la-licitacion-n6258479/amp" target="_blank" rel="noopener">Ámbito, 21/03/2026: Ferreri, "no es un capricho"</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.ambito.com/uruguay/un-edil-frentista-presento-una-alternativa-casupa-pero-edgardo-ortuno-lo-rechaza-tener-sobrecosto-n6191677" target="_blank" rel="noopener">Ámbito, 17/09/2025: propuesta de Juan Lacaze</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://p1.enperspectiva.uy/en-perspectiva-programa/documento-proyecto-alternativo-a-casupa-trasvase-desde-el-rio-negro-hacia-el-rio-santa-lucia/" target="_blank" rel="noopener">En Perspectiva: proyecto de trasvase desde el río Negro</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.cronista.com/uruguay/actualidad-uy/la-represa-de-casupa-duplicara-la-capacidad-de-reserva-de-agua-dulce/" target="_blank" rel="noopener">Cronista, 23/05/2026: calendario de obras</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://dialogue.earth/es/agua/el-intrincado-camino-uruguay-para-garantizar-abastecimiento-agua-potable/" target="_blank" rel="noopener">Dialogue Earth: impactos ambientales y productores</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://prensamercosur.org/2025/09/03/casupa-dudas-de-los-vecinos-y-us-22-millones-que-no-se-sabe-si-daran-para-las-expropiaciones/" target="_blank" rel="noopener">Prensa Mercosur, 03/09/2025: costos y explotaciones</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://prensamercosur.org/2025/10/15/diputada-adriana-pena-por-hacer-la-represa-de-casupa-vamos-a-pagar-mas-intereses-por-la-deuda/" target="_blank" rel="noopener">Prensa Mercosur, 15/10/2025: diputada Adriana Peña</a> <span class="tag t-parte">parte</span></li>
+<li><a href="https://redes.org.uy/wp-content/uploads/2024/05/Luis-Aubriot.pdf" target="_blank" rel="noopener">Luis Aubriot (Udelar): debilidades de Casupá y Arazatí</a> <span class="tag t-terceros">terceros</span></li>
+</ul></section>
+
+</main>
+<footer><div class="wrap">La verdad de la milanesa · verdadmilanesa.uy · Análisis independiente con información pública · <a href="./">Portada</a> · <a href="/informe#metodo">Método y fuentes</a></div></footer>
+  <script>
+    "use strict";
+    document.getElementById("compartir").addEventListener("click", async () => {
+      const share = { title: document.title, text: "118 millones de m³ de reserva, 426 hectáreas de monte nativo bajo agua y un trámite ambiental a mitad de camino. La represa de Casupá, con fuente en cada número.", url: location.href };
+      try {
+        if (navigator.share) { await navigator.share(share); return; }
+        await navigator.clipboard.writeText(share.text + " " + share.url);
+        const toast = document.createElement("div");
+        toast.className = "toast";
+        toast.textContent = "Enlace copiado";
+        toast.setAttribute("role", "status");
+        document.body.append(toast);
+        setTimeout(() => toast.remove(), 2200);
+      } catch (error) { /* el usuario canceló */ }
+    });
+  </script>
+</body></html>
