@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://verdadmilanesa.uy"
-STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html")
+STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html")
 COPY_FILES = ("404.html", "favicon.svg")
 
 
@@ -255,6 +255,7 @@ ESPECIALES = (
     ("patente.html", "Informe especial 6", "La patente: ¿por qué no baja?", "#fdba74"),
     ("basura.html", "Informe especial 7", "La ciudad que no se limpia", "#d4e157"),
     ("casupa.html", "Informe especial 8", "Casupá: ¿la mejor solución?", "#86efac"),
+    ("mercosur.html", "Informe especial 9", "Mercosur: ¿vale la pena seguir?", "#fca5a5"),
 )
 # Tarjetas de la portada: tema, título, dato y bajada. El estado solo va cuando suma contexto.
 ESPECIALES_PORTADA = {
@@ -274,9 +275,11 @@ ESPECIALES_PORTADA = {
                     "Quién es responsable por acción u omisión, por qué empeora, las multas que casi no existen y qué funciona en Canelones, Maldonado y afuera.", "Noviembre 2026"),
     "casupa.html": ("c16", "Agua", "118 millones de m³", "de reserva, con 426 ha de monte nativo bajo agua",
                     "Cuánto cuesta de verdad, qué pierden los productores, en qué está el trámite ambiental y qué alternativas hay.", "En debate"),
+    "mercosur.html": ("c17", "Economía y comercio", "27 % → 20 %", "de lo que exporta Uruguay va al Mercosur",
+                      "Qué nos da, qué nos cuesta, qué pasaría con los precios y las exportaciones si saliéramos y qué dicen los números sobre quedarse.", "En debate"),
 }
 # El informe que va destacado arriba de la grilla de Especiales.
-ESPECIAL_DESTACADO = "casupa.html"
+ESPECIAL_DESTACADO = "mercosur.html"
 NUMEROS = {1: "Un", 2: "Dos", 3: "Tres", 4: "Cuatro", 5: "Cinco", 6: "Seis", 7: "Siete", 8: "Ocho",
            9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce"}
 
@@ -1122,6 +1125,7 @@ PAGINAS_SEO = {
     "bps.html": ("web/bps.html",),
     "ose.html": ("web/ose.html",),
     "casupa.html": ("web/casupa.html",),
+    "mercosur.html": ("web/mercosur.html",),
 }
 
 
@@ -1256,7 +1260,7 @@ def main():
     build_patente(public)
     for name in COPY_FILES:
         (public / name).write_text((ROOT / "web" / name).read_text(encoding="utf-8"), encoding="utf-8")
-    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html"):
+    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html"):
         poner_barra(public, page)
     (public / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     fechas = {page: fechas_git(fuentes, data["consultado"]) for page, fuentes in PAGINAS_SEO.items()}
@@ -1268,7 +1272,7 @@ def main():
     (public / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                         f"{urls}</urlset>\n", encoding="utf-8")
-    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo y la represa de Casupá, y los CSV.")
+    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá y el Mercosur, y los CSV.")
 
 
 if __name__ == "__main__":
