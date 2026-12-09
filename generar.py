@@ -8,7 +8,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://verdadmilanesa.uy"
+<<<<<<< HEAD
 STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html")
+=======
+STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "ia.html")
+>>>>>>> 3358c4942b7e3f8be85c91a990fb47043d4b973e
 COPY_FILES = ("404.html", "favicon.svg")
 
 
@@ -228,12 +232,12 @@ BARRA_CSS = """
     .vm-menu{align-items:center;gap:.3rem;padding:.35rem 0}
     html{scroll-padding-top:4rem}
     /* Computadoras y tablets: si los botones no entran en una fila, pasan a una segunda en vez de quedar escondidos */
-    @media(min-width:761px){.vm-menu{flex-wrap:wrap;justify-content:flex-end;overflow:visible;row-gap:.35rem}.vm-esp{position:static;box-shadow:none}}
+    @media(min-width:761px){.vm-menu{flex-wrap:wrap;justify-content:flex-end;overflow:visible;row-gap:.35rem}}
     @media(min-width:761px) and (max-width:1340px){.vm-menu a{font-size:.8rem;padding:.35rem .55rem;min-height:2.2rem}.vm-menu a.vm-sec{padding:.35rem .25rem}.vm-esp summary{font-size:.8rem;min-height:2.2rem}.vm-logo{font-size:1.45rem}}
     /* Celulares: la fila se desliza; una sombra a la derecha avisa que hay más */
     @media(max-width:760px){.vm-barra{background:linear-gradient(to left,rgba(79,180,245,.18),transparent 2.5rem) #010c44}}
     header .top .logo,header .cabecera>a{display:none}header .top{justify-content:flex-start}
-    @media(max-width:760px){.vm-barra .vm-wrap{flex-wrap:wrap;gap:0;min-height:0;padding:.45rem 0 0}.vm-menu{margin:0 -1rem;padding:0 1rem .3rem;width:calc(100% + 2rem)}}
+    @media(max-width:760px){.vm-barra .vm-wrap{flex-wrap:wrap;gap:0;min-height:0;padding:.45rem 0 0}.vm-menu{margin:0 -1rem;padding:0 1rem .3rem;width:calc(100% + 2rem)}.vm-barra .vm-wrap{position:relative}.vm-esp{position:absolute;top:.35rem;right:0;z-index:2}.vm-logo{font-size:1.4rem;max-width:calc(100% - 7rem);overflow:hidden;text-overflow:ellipsis;padding:.4rem 0 .5rem}.vm-esp summary{min-height:2.1rem;padding:.25rem .7rem;font-size:.82rem}}
 """
 BARRA_LINKS = (
     ("informe.html#parlamento", "/informe#parlamento", "Parlamento", "#ffd23f"),
@@ -261,6 +265,7 @@ ESPECIALES = (
     ("basura.html", "Informe especial 7", "La ciudad que no se limpia", "#d4e157"),
     ("casupa.html", "Informe especial 8", "Casupá: ¿la mejor solución?", "#86efac"),
     ("mercosur.html", "Informe especial 9", "Mercosur: ¿vale la pena seguir?", "#fca5a5"),
+    ("ia.html", "Informe especial 10", "La IA: ¿cuánto ahorra?", "#a5b4fc"),
 )
 # Tarjetas de la portada: tema, título, dato y bajada. El estado solo va cuando suma contexto.
 ESPECIALES_PORTADA = {
@@ -282,9 +287,11 @@ ESPECIALES_PORTADA = {
                     "Cuánto cuesta de verdad, qué pierden los productores, en qué está el trámite ambiental y qué alternativas hay.", "En debate"),
     "mercosur.html": ("c17", "Economía y comercio", "27 % → 20 %", "de lo que exporta Uruguay va al Mercosur",
                       "Qué nos da, qué nos cuesta, qué pasaría con los precios y las exportaciones si saliéramos y qué dicen los números sobre quedarse.", "En debate"),
+    "ia.html": ("c18", "Tecnología y trabajo", "49,8 %", "de las grandes empresas uruguayas ya usa IA",
+                "Qué hace y qué no, cuánto ahorraría una empresa, qué empleos están expuestos y qué pasa con el Estado y el BPS.", None),
 }
 # El informe que va destacado arriba de la grilla de Especiales.
-ESPECIAL_DESTACADO = "mercosur.html"
+ESPECIAL_DESTACADO = "ia.html"
 NUMEROS = {1: "Un", 2: "Dos", 3: "Tres", 4: "Cuatro", 5: "Cinco", 6: "Seis", 7: "Siete", 8: "Ocho",
            9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce"}
 
@@ -317,7 +324,7 @@ def grilla_especiales():
 
 
 ESPECIALES_CSS = """
-    .vm-esp{flex:none;position:sticky;left:0;right:0;z-index:1;background:#010c44;box-shadow:-10px 0 8px -2px #010c44,10px 0 8px -2px #010c44;border-radius:999px}
+    .vm-esp{flex:none}
     .vm-esp-panel a.vm-todos{border-left-color:#ffd23f;background:#2a2a2a}.vm-esp-panel a.vm-todos small{color:#ffd23f}
     .vm-esp summary{list-style:none;cursor:pointer;color:#111;background:#fff;font-size:.86rem;font-weight:800;padding:.4rem .8rem;border-radius:999px;min-height:2.4rem;box-sizing:border-box;display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap}
     .vm-esp summary::-webkit-details-marker{display:none}
@@ -373,12 +380,10 @@ def poner_barra(public, page):
             links.append(f'<a class="vm-sec" href="{href}"{current}>{text}</a>')
     html = (f'<header class="vm-barra"><div class="vm-wrap"><a class="vm-logo" href="./">La verdad de la <span>milanesa</span></a>'
             f'<nav class="vm-menu" aria-label="Casos">{"".join(links)}</nav></div></header>'
-            '<script>(function(){var a=document.querySelector(".vm-menu [aria-current]");'
-            'if(a){var m=a.closest(".vm-menu");var t=a.closest(".vm-esp")||a;'
-            # Especiales queda fijo (sticky), así que su posición natural se toma del elemento anterior.
-            'var r=m.getBoundingClientRect().left,p=t.previousElementSibling,'
-            'x=(p?p.getBoundingClientRect().right+6:t.getBoundingClientRect().left)-r+m.scrollLeft;'
-            'm.scrollLeft=x-(m.clientWidth-t.offsetWidth)/2;}})();</script>'
+            # En celulares, la fila de casos se desliza hasta dejar centrado el caso abierto.
+            '<script>(function(){var a=document.querySelector(".vm-menu > a[aria-current]");'
+            'if(a){var m=a.parentNode;'
+            'm.scrollLeft=a.offsetLeft-m.offsetLeft-(m.clientWidth-a.offsetWidth)/2;}})();</script>'
             + ESPECIALES_JS)
     path = public / page
     text = path.read_text(encoding="utf-8")
@@ -1141,7 +1146,11 @@ PAGINAS_SEO = {
     "ose.html": ("web/ose.html",),
     "casupa.html": ("web/casupa.html",),
     "mercosur.html": ("web/mercosur.html",),
+<<<<<<< HEAD
     "cerrolargo.html": ("web/cerrolargo.html",),
+=======
+    "ia.html": ("web/ia.html",),
+>>>>>>> 3358c4942b7e3f8be85c91a990fb47043d4b973e
 }
 
 
@@ -1276,7 +1285,11 @@ def main():
     build_patente(public)
     for name in COPY_FILES:
         (public / name).write_text((ROOT / "web" / name).read_text(encoding="utf-8"), encoding="utf-8")
+<<<<<<< HEAD
     for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html"):
+=======
+    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "ia.html"):
+>>>>>>> 3358c4942b7e3f8be85c91a990fb47043d4b973e
         poner_barra(public, page)
     (public / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     fechas = {page: fechas_git(fuentes, data["consultado"]) for page, fuentes in PAGINAS_SEO.items()}
@@ -1288,7 +1301,11 @@ def main():
     (public / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                         f"{urls}</urlset>\n", encoding="utf-8")
+<<<<<<< HEAD
     print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá y el Mercosur, el caso Cerro Largo y los CSV.")
+=======
+    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá, el Mercosur y la IA, y los CSV.")
+>>>>>>> 3358c4942b7e3f8be85c91a990fb47043d4b973e
 
 
 if __name__ == "__main__":
