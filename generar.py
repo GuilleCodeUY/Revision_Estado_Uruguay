@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://verdadmilanesa.uy"
-STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html")
+STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html")
 COPY_FILES = ("404.html", "favicon.svg")
 
 
@@ -345,11 +345,16 @@ ESPECIALES_JS = ('<script>document.querySelectorAll(".vm-esp").forEach(function(
                  '});</script>')
 
 
+# Páginas de un caso que cuelgan de una sección de la barra (se marca esa sección).
+SECCION_DE = {"cerrolargo.html": "intendencias.html"}
+
+
 def poner_barra(public, page):
     """Agrega la barra común a una página ya generada."""
     links = []
+    seccion = SECCION_DE.get(page, page)
     for key, href, text, color in BARRA_LINKS:
-        current = ' aria-current="page"' if key == page else ""
+        current = ' aria-current="page"' if key == seccion else ""
         if key == "especiales":
             marca = ' aria-current="page"'
             dentro = marca if any(p == page for p, *_ in ESPECIALES) else ""
@@ -529,7 +534,9 @@ def build_intendencias(public):
             f'<div class="mini"><div><b>$ {mill(d["gasto_ejecutado_2022_miles_uyu"])} M</b><span>gasto 2022</span></div>'
             f'<div><b>{pct(d["pct_remuneraciones"])} %</b><span>en sueldos</span></div>'
             f'<div><b>{pct(d["pct_ingreso_nacional"])} %</b><span>plata nacional</span></div></div>{transp_line}<ul>{items}</ul>'
-            f'<div class="acciones"><a class="obj" href="/informe?aporte=intendencia-{sid}&amp;tipo=correccion#aportes">⚑ Objetar un dato</a>'
+            f'<div class="acciones">'
+            + (f'<a class="caso" href="{escape(d["caso"])}">Ver el caso completo →</a>' if d.get("caso") else "")
+            + f'<a class="obj" href="/informe?aporte=intendencia-{sid}&amp;tipo=correccion#aportes">⚑ Objetar un dato</a>'
             f'<a href="/informe?aporte=intendencia-{sid}&amp;tipo=opinion#aportes">Aportar información</a></div></article>')
     pedidos = data["pedidos_acceso"]
     # Transparencia: índice de la UAIP y denuncias resueltas contra cada intendencia.
@@ -596,7 +603,7 @@ def build_intendencias(public):
         raise ValueError("Quedó un marcador sin completar en intendencias.template.html.")
     (public / "intendencias.html").write_text(page, encoding="utf-8")
     write_csv(public, "intendencias_2022.csv",
-              [{k: v for k, v in d.items() if k not in ("hallazgos",)} for d in deps])
+              [{k: v for k, v in d.items() if k not in ("hallazgos", "caso")} for d in deps])
     write_csv(public, "intendencias_hallazgos.csv",
               [{"departamento": d["departamento"], **h} for d in deps for h in d["hallazgos"]])
     write_csv(public, "pedidos_acceso_intendencias.csv", pedidos["pedidos"])
@@ -1134,6 +1141,7 @@ PAGINAS_SEO = {
     "ose.html": ("web/ose.html",),
     "casupa.html": ("web/casupa.html",),
     "mercosur.html": ("web/mercosur.html",),
+    "cerrolargo.html": ("web/cerrolargo.html",),
 }
 
 
@@ -1268,7 +1276,7 @@ def main():
     build_patente(public)
     for name in COPY_FILES:
         (public / name).write_text((ROOT / "web" / name).read_text(encoding="utf-8"), encoding="utf-8")
-    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html"):
+    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html"):
         poner_barra(public, page)
     (public / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     fechas = {page: fechas_git(fuentes, data["consultado"]) for page, fuentes in PAGINAS_SEO.items()}
@@ -1280,7 +1288,7 @@ def main():
     (public / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                         f"{urls}</urlset>\n", encoding="utf-8")
-    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá y el Mercosur, y los CSV.")
+    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá y el Mercosur, el caso Cerro Largo y los CSV.")
 
 
 if __name__ == "__main__":
