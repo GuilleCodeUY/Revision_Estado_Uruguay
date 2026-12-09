@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La IA en Uruguay: ¿cuánto ahorra y a quién le cuesta? · La verdad de la milanesa</title>
+  <meta name="description" content="Informe especial: cuánto se usa la inteligencia artificial en Uruguay, qué hace y qué no, cuánto ahorraría una pyme y una gran empresa, qué empleos están expuestos, los 38.000 puestos públicos de CERES, la nueva regla de datos personales y el efecto en el BPS. Con fuente en cada número.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://verdadmilanesa.uy/ia">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_UY">
+  <meta property="og:site_name" content="La verdad de la milanesa">
+  <meta property="og:title" content="La IA en Uruguay: ¿cuánto ahorra y a quién le cuesta?">
+  <meta property="og:description" content="Casi la mitad de las grandes empresas ya usa IA, pero solo el 6 % gana más con ella. Cuánto ahorraría una empresa, qué empleos están expuestos y qué pasa con el Estado y el BPS.">
+  <meta property="og:url" content="https://verdadmilanesa.uy/ia">
+  <meta property="og:image" content="https://verdadmilanesa.uy/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#141a3a">
+  <style>
+    :root{--ink:#111;--paper:#f8f7fc;--yellow:#ffd23f;--red:#e63946;--dark:#121212;--muted:#5a5868;--line:#e0dcef;--hero:#141a3a;--hero2:#232b5c;--acc:#a5b4fc;--acc2:#3730a3;--green:#2e9e6a}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 Inter,system-ui,sans-serif}
+    a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+    .wrap{width:min(1100px,calc(100% - 2rem));margin:auto}
+    header.site{background:var(--hero);color:#fff;box-shadow:inset 0 -8px 0 var(--acc)}
+    .top{display:flex;justify-content:space-between;align-items:center;padding:.8rem 0;gap:.6rem 1rem;flex-wrap:wrap}
+    .logo{font-weight:900;font-size:1.35rem;letter-spacing:-.03em;text-decoration:none;line-height:1.15}.logo span{color:var(--yellow)}
+    .logo small{display:block;font-size:.72rem;font-weight:600;letter-spacing:0;opacity:.7}
+    .top nav{display:flex;gap:.2rem 1rem;font-size:.9rem;font-weight:600;flex-wrap:wrap}.top nav a{text-decoration:none;opacity:.85;min-height:2.2rem;display:inline-flex;align-items:center}
+    .top nav a:hover{opacity:1;text-decoration:underline}
+    .hero{padding:2.2rem 0 3rem}
+    .kicker{display:inline-block;background:var(--acc);color:#111;font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:.25rem .6rem;border-radius:.2rem}
+    .hero h1{font-size:clamp(2.1rem,5.2vw,4.2rem);line-height:.95;letter-spacing:-.05em;margin:.8rem 0 .6rem;font-weight:900;max-width:16ch}
+    .hero p.sub{font-size:clamp(1.05rem,2.4vw,1.3rem);max-width:60ch;color:#e6e3f5;margin:.9rem 0 1.2rem}
+    .btns{display:flex;gap:.6rem;flex-wrap:wrap}
+    .btn{display:inline-block;padding:.7rem 1.1rem;border-radius:.35rem;text-decoration:none;border:2px solid var(--acc);cursor:pointer;font:inherit;font-weight:800}
+    .btn.y{background:var(--acc);color:#111}.btn.o{background:transparent;color:var(--acc)}
+    .golpes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:2rem}
+    .golpe{background:var(--hero2);border-left:6px solid var(--acc);padding:1rem;display:flex;flex-direction:column;gap:.3rem}
+    .golpe b{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:900;line-height:1.05;letter-spacing:-.03em}
+    .golpe span{font-size:.92rem;color:#e6e3f5}
+    .golpe .acc{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.45rem}
+    main{padding:2rem 0 3rem}main section{margin-bottom:3rem;scroll-margin-top:4rem}
+    h2{font-size:clamp(1.6rem,4vw,2.2rem);letter-spacing:-.04em;margin:0 0 .4rem;font-weight:900}.lead{color:var(--muted);margin:0 0 1.2rem;max-width:72ch}
+    h3{margin:1.4rem 0 .5rem;font-size:1.15rem}
+    p{max-width:76ch}
+    .num{color:var(--acc2);font-weight:900;font-size:.85rem;letter-spacing:.1em}
+    .tag{display:inline-block;font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:.12rem .42rem;border-radius:.2rem;vertical-align:middle;text-decoration:none}
+    .t-oficial{background:#dff1e7;color:#1d6b46}.t-prensa{background:#e6eef7;color:#1e4b7a}.t-terceros{background:#efe4f7;color:#5b2a86}.t-propio{background:#fff1cf;color:#7a5200}.t-parte{background:#fde6e7;color:#9b1c25}
+    .nota{font-size:.84rem;color:var(--muted);margin-top:.7rem;max-width:80ch}
+    .tabla{overflow-x:auto;border:2px solid var(--hero);border-radius:.5rem}
+    table{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem}th,td{padding:.5rem .6rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+    th{background:var(--hero);color:#fff;font-size:.76rem;text-transform:uppercase;letter-spacing:.04em}
+    td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+    tr.total td{font-weight:800;background:#f3f0fb}
+    .obras{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+    .obra{background:#fff;border:1px solid var(--line);border-top:6px solid var(--hero);border-radius:.5rem;padding:1rem;display:flex;flex-direction:column;gap:.35rem}
+    .obra h3{margin:0;font-size:1.05rem}.obra .m{font-size:1.6rem;font-weight:900;letter-spacing:-.03em}.obra p{font-size:.9rem;margin:0}
+    .obra .acc{margin-top:auto;display:flex;gap:.35rem;flex-wrap:wrap;padding-top:.4rem}
+    .voces{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+    .voz{background:#fff;border:2px solid var(--hero);border-radius:.5rem;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem}
+    .voz .quien{font-size:.75rem;font-weight:900;text-transform:uppercase;letter-spacing:.06em;color:var(--acc2)}
+    .voz blockquote{margin:0;font-size:1.25rem;font-weight:900;letter-spacing:-.02em;line-height:1.15}
+    .voz p{margin:0;font-size:.92rem}.voz .acc{margin-top:auto;display:flex;gap:.35rem;flex-wrap:wrap}
+    .barras{background:#fff;border:2px solid var(--hero);border-radius:.5rem;padding:1rem 1.2rem}
+    .barra{display:grid;grid-template-columns:4rem 1fr 4.5rem;gap:.6rem;align-items:center;font-size:.9rem;margin:.32rem 0}
+    .barra .b{height:20px;border-radius:2px;background:#ece9f7}.barra .b i{display:block;height:100%;border-radius:2px;background:var(--hero)}
+    .barra.cero .b i{background:var(--red)}.barra.cero .v{color:var(--red)}
+    .barra .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:800}
+    .pasos{counter-reset:p;list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+    .pasos li{background:#fff;border:1px solid var(--line);border-left:6px solid var(--acc2);border-radius:.4rem;padding:.8rem 1rem .8rem 3.2rem;position:relative}
+    .pasos li:before{counter-increment:p;content:counter(p);position:absolute;left:.9rem;top:.75rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--hero);color:var(--acc);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+    .pasos b{display:block}
+    .alerta{background:var(--hero);color:#fff;padding:1.6rem;border-left:8px solid var(--acc);border-radius:.5rem}
+    .alerta h2{color:#fff}.alerta p,.alerta li{color:#e6e3f5;max-width:76ch}.alerta li{margin:.4rem 0}.alerta strong{color:var(--acc)}
+    .choque{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:center;background:#fff;border:2px dashed var(--red);border-radius:.5rem;padding:1rem 1.2rem;margin-top:1rem}
+    .choque .c{text-align:center}.choque .c b{display:block;font-size:clamp(1.6rem,4vw,2.3rem);font-weight:900;letter-spacing:-.03em}.choque .c span{font-size:.86rem;color:var(--muted)}
+    .choque .vs{font-weight:900;color:var(--red);font-size:1.2rem}
+    .fuentes{columns:2 320px;padding-left:1.1rem}.fuentes li{font-size:.88rem;margin:.3rem 0;break-inside:avoid}
+    .pend{background:#fff;border-left:6px solid var(--yellow);padding:1rem 1.2rem;font-size:.92rem}.pend ul{margin:.4rem 0 0;padding-left:1.2rem}
+    a.obj{font-size:.72rem;font-weight:700;text-decoration:none;padding:.2rem .45rem;border-radius:.25rem;background:#fde6e7;color:#9b1c25;white-space:nowrap}
+    .golpe a.obj{background:rgba(230,57,70,.25);color:#ffd9dc}
+    .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+    .lista{background:#fff;border:2px solid var(--hero);border-radius:.5rem;padding:1rem 1.2rem}.lista h3{margin:0 0 .4rem}.lista ul{margin:0;padding-left:1.1rem}.lista li{margin:.35rem 0;font-size:.93rem}
+    footer{background:var(--dark);color:#bbb;padding:1.5rem 0;font-size:.85rem}
+    .toast{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);background:#111;color:#fff;padding:.6rem 1rem;border-radius:.4rem;font-size:.9rem}
+    @media(max-width:760px){.golpes{grid-template-columns:1fr}.choque{grid-template-columns:1fr}.barra{grid-template-columns:3.4rem 1fr 3.8rem}}
+    .barra{grid-template-columns:11rem 1fr 6rem}@media(max-width:760px){.barra{grid-template-columns:6.5rem 1fr 4.6rem}}
+    .barra.agua .b i{background:#38bdf8}
+    .pasos li.hecho{border-left-color:var(--green)}.pasos li.ahora{border-left-color:var(--yellow);background:#fffbea}.pasos li.falta{opacity:.75}
+      .barra.uy .b i{background:#4338ca}.barra.re .b i{background:#94a3b8}
+    .esc td:first-child{font-weight:800;white-space:nowrap}.esc th.n,.tabla th.n{white-space:normal}
+    .ver-b{display:inline-block;background:var(--acc);color:#111;font-weight:900;padding:.15rem .5rem;border-radius:.2rem}
+  
+    @font-face{font-family:"Bebas Neue";src:url(/bebas-neue.woff2) format("woff2");font-display:swap}
+    .vm-barra{position:sticky;top:0;z-index:50;background:#010c44;color:#fff;border-bottom:1px solid #1b2a6b;font-family:Inter,system-ui,sans-serif}
+    .vm-barra .vm-wrap{width:min(1440px,calc(100% - 2rem));margin:auto;display:flex;align-items:center;gap:1rem;min-height:3.5rem}
+    .vm-logo{font-family:"Bebas Neue",Inter,system-ui,sans-serif;font-weight:400;font-size:1.65rem;letter-spacing:.02em;line-height:1;text-decoration:none;white-space:nowrap;color:#f8ecd2}.vm-logo span{color:#4fb4f5}
+    /* Identidad del canal de YouTube: títulos en Bebas Neue */
+    h1,main h2{font-family:"Bebas Neue",Inter,system-ui,sans-serif;font-weight:400!important;letter-spacing:.01em!important}
+    .hero h1{font-size:clamp(3rem,7.5vw,5.6rem)!important;line-height:.92!important;max-width:18ch}
+    main h2{font-size:clamp(2.2rem,5vw,3rem)!important;line-height:1}
+    .vm-menu{display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none;margin-left:auto}.vm-menu::-webkit-scrollbar{display:none}
+    .vm-menu a{flex:none;color:#fff;text-decoration:none;font-size:.86rem;font-weight:800;padding:.4rem .7rem;border-radius:999px;min-height:2.4rem;box-sizing:border-box;display:inline-flex;align-items:center;white-space:nowrap;border:2px solid var(--c);background:var(--cs)}
+    .vm-menu a:hover{background:var(--ch)}.vm-menu a[aria-current]{background:var(--c);color:#111}
+    .vm-menu a.vm-sec{border:0;background:none;color:#bbb;font-weight:700;font-size:.8rem;padding:.4rem .35rem}
+    .vm-menu a.vm-sec:hover{color:#fff;background:none}.vm-menu a.vm-sec[aria-current]{color:#fff;background:#2a2a2a;border-radius:.3rem}
+    .vm-menu{align-items:center;gap:.3rem;padding:.35rem 0}
+    html{scroll-padding-top:4rem}
+    /* Computadoras y tablets: si los botones no entran en una fila, pasan a una segunda en vez de quedar escondidos */
+    @media(min-width:761px){.vm-menu{flex-wrap:wrap;justify-content:flex-end;overflow:visible;row-gap:.35rem}.vm-esp{position:static;box-shadow:none}}
+    @media(min-width:761px) and (max-width:1340px){.vm-menu a{font-size:.8rem;padding:.35rem .55rem;min-height:2.2rem}.vm-menu a.vm-sec{padding:.35rem .25rem}.vm-esp summary{font-size:.8rem;min-height:2.2rem}.vm-logo{font-size:1.45rem}}
+    /* Celulares: la fila se desliza; una sombra a la derecha avisa que hay más */
+    @media(max-width:760px){.vm-barra{background:linear-gradient(to left,rgba(79,180,245,.18),transparent 2.5rem) #010c44}}
+    header .top .logo,header .cabecera>a{display:none}header .top{justify-content:flex-start}
+    @media(max-width:760px){.vm-barra .vm-wrap{flex-wrap:wrap;gap:0;min-height:0;padding:.45rem 0 0}.vm-menu{margin:0 -1rem;padding:0 1rem .3rem;width:calc(100% + 2rem)}}
+
+    .vm-esp{flex:none;position:sticky;left:0;right:0;z-index:1;background:#010c44;box-shadow:-10px 0 8px -2px #010c44,10px 0 8px -2px #010c44;border-radius:999px}
+    .vm-esp-panel a.vm-todos{border-left-color:#ffd23f;background:#2a2a2a}.vm-esp-panel a.vm-todos small{color:#ffd23f}
+    .vm-esp summary{list-style:none;cursor:pointer;color:#111;background:#fff;font-size:.86rem;font-weight:800;padding:.4rem .8rem;border-radius:999px;min-height:2.4rem;box-sizing:border-box;display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap}
+    .vm-esp summary::-webkit-details-marker{display:none}
+    .vm-esp[open] summary,.vm-esp summary[aria-current]{background:#ffd23f}
+    .vm-esp-panel{position:fixed;top:3.6rem;right:1rem;width:min(320px,calc(100vw - 2rem));max-height:calc(100vh - 5rem);overflow-y:auto;overscroll-behavior:contain;background:#1b1b1b;border:1px solid #333;border-radius:.6rem;padding:.4rem;box-shadow:0 12px 30px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:.3rem;z-index:60}
+    .vm-menu .vm-esp-panel a{display:block;flex:none;min-height:0;white-space:normal;color:#fff;text-decoration:none;padding:.45rem .7rem;border:0;border-left:5px solid var(--c);border-radius:.45rem;font-weight:800;font-size:.88rem;line-height:1.25;background:#242424}
+    .vm-menu .vm-esp-panel a:hover{background:#2e2e2e}.vm-menu .vm-esp-panel a[aria-current]{background:#2e2e2e;color:#fff}.vm-esp-panel small{display:block;color:var(--c);font-size:.68rem;text-transform:uppercase;letter-spacing:.06em}
+    .vm-menu .vm-esp-panel a.vm-todos{border-left-color:#ffd23f;background:#2a2a2a}
+    /* Con pantalla ancha, dos columnas para que entren todos sin desplazarse */
+    @media(min-width:761px){.vm-esp-panel{display:grid;grid-template-columns:1fr 1fr;width:min(600px,calc(100vw - 2rem))}.vm-esp-panel a.vm-todos{grid-column:1/-1}}
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"La IA en Uruguay: ¿cuánto ahorra y a quién le cuesta?","description":"Informe especial: cuánto se usa la inteligencia artificial en Uruguay, qué hace y qué no, cuánto ahorraría una pyme y una gran empresa, qué empleos están expuestos, los 38.000 puestos públicos de CERES, la nueva regla de datos personales y el efecto en el BPS. Con fuente en cada número.","image":"https://verdadmilanesa.uy/og.png","datePublished":"2026-12-09T00:00:00-03:00","dateModified":"2026-12-09T00:00:00-03:00","inLanguage":"es-UY","mainEntityOfPage":"https://verdadmilanesa.uy/ia","author":{"@type":"Organization","name":"La verdad de la milanesa","url":"https://verdadmilanesa.uy/"},"publisher":{"@type":"Organization","name":"La verdad de la milanesa","url":"https://verdadmilanesa.uy/","logo":{"@type":"ImageObject","url":"https://verdadmilanesa.uy/favicon.svg"}}}</script>
+</head>
+<body>
+<header class="vm-barra"><div class="vm-wrap"><a class="vm-logo" href="./">La verdad de la <span>milanesa</span></a><nav class="vm-menu" aria-label="Casos"><a href="/informe#parlamento" style="--c:#ffd23f;--cs:rgba(255,210,63,.16);--ch:rgba(255,210,63,.32)">Parlamento</a><a href="/intendencias" style="--c:#3ddc97;--cs:rgba(61,220,151,.16);--ch:rgba(61,220,151,.32)">Intendencias</a><a href="/solaria" style="--c:#ff8fa0;--cs:rgba(255,143,160,.16);--ch:rgba(255,143,160,.32)">Solaria</a><a href="/puerto" style="--c:#ff7a1a;--cs:rgba(255,122,26,.16);--ch:rgba(255,122,26,.32)">Puerto</a><a href="/ute" style="--c:#5ce1e6;--cs:rgba(92,225,230,.16);--ch:rgba(92,225,230,.32)">UTE</a><a href="/ancap" style="--c:#ff4b2b;--cs:rgba(255,75,43,.16);--ch:rgba(255,75,43,.32)">ANCAP</a><a href="/bps" style="--c:#f5b942;--cs:rgba(245,185,66,.16);--ch:rgba(245,185,66,.32)">BPS</a><a href="/ose" style="--c:#38bdf8;--cs:rgba(56,189,248,.16);--ch:rgba(56,189,248,.32)">OSE</a><details class="vm-esp"><summary aria-current="page">Especiales <span aria-hidden="true">▾</span></summary><div class="vm-esp-panel"><a class="vm-todos" href="/#especiales" style="--c:#fff"><small>Portada</small>Todos los especiales</a><a href="/movilidad" style="--c:#a78bfa"><small>Informe especial 1</small>Auto eléctrico: ¿sí o no?</a><a href="/transporte" style="--c:#a3e635"><small>Informe especial 2</small>La reforma del transporte</a><a href="/justicia" style="--c:#60a5fa"><small>Informe especial 3</small>Justicia penal y seguridad</a><a href="/estado" style="--c:#2dd4bf"><small>Informe especial 4</small>Un Estado que rinde</a><a href="/hif" style="--c:#f0abfc"><small>Informe especial 5</small>HIF: la luz a mitad de precio</a><a href="/patente" style="--c:#fdba74"><small>Informe especial 6</small>La patente: ¿por qué no baja?</a><a href="/basura" style="--c:#d4e157"><small>Informe especial 7</small>La ciudad que no se limpia</a><a href="/casupa" style="--c:#86efac"><small>Informe especial 8</small>Casupá: ¿la mejor solución?</a><a href="/mercosur" style="--c:#fca5a5"><small>Informe especial 9</small>Mercosur: ¿vale la pena seguir?</a><a href="/ia" style="--c:#a5b4fc" aria-current="page"><small>Informe especial 10</small>La IA: ¿cuánto ahorra?</a></div></details><a class="vm-sec" href="/informe">Informe 2025</a><a class="vm-sec" href="./#correcciones">Correcciones</a><a class="vm-sec" href="mailto:contacto@verdadmilanesa.uy">Contacto</a></nav></div></header><script>(function(){var a=document.querySelector(".vm-menu [aria-current]");if(a){var m=a.closest(".vm-menu");var t=a.closest(".vm-esp")||a;var r=m.getBoundingClientRect().left,p=t.previousElementSibling,x=(p?p.getBoundingClientRect().right+6:t.getBoundingClientRect().left)-r+m.scrollLeft;m.scrollLeft=x-(m.clientWidth-t.offsetWidth)/2;}})();</script><script>document.querySelectorAll(".vm-esp").forEach(function(d){function pos(){var p=d.querySelector(".vm-esp-panel"),h=d.closest(".vm-barra").getBoundingClientRect(),s=d.querySelector("summary").getBoundingClientRect();p.style.top=(h.bottom+6)+"px";p.style.maxHeight=(innerHeight-h.bottom-18)+"px";var w=p.offsetWidth,l=Math.min(Math.max(8,s.right-w),innerWidth-w-8);p.style.left=l+"px";p.style.right="auto";}d.addEventListener("toggle",function(){if(d.open)pos();});addEventListener("resize",function(){if(d.open)pos();});document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});document.addEventListener("keydown",function(e){if(e.key==="Escape")d.open=false;});if(matchMedia("(hover:hover) and (pointer:fine)").matches){var t;d.addEventListener("mouseenter",function(){clearTimeout(t);d.open=true;});d.addEventListener("mouseleave",function(){clearTimeout(t);t=setTimeout(function(){d.open=false;},300);});d.querySelector("summary").addEventListener("click",function(e){if(e.detail>0){e.preventDefault();d.open=true;}});}});</script>
+<header class="site"><div class="wrap top"><a class="logo" href="./">La verdad de la <span>milanesa</span><small>verdadmilanesa.uy</small></a><nav aria-label="Secciones"><a href="#numeros">Cuánto se usa</a><a href="#que-hace">Qué hace y qué no</a><a href="#empleo">Empleo</a><a href="#ventajas">Ventajas</a><a href="#caso-x">Caso pyme</a><a href="#caso-y">Gran empresa</a><a href="#estado">Estado</a><a href="#datos">Datos personales</a><a href="#bps">BPS</a><a href="#fuentes">Fuentes</a></nav></div><div class="wrap hero">
+<span class="kicker">Informe especial 10 · Tecnología y trabajo</span>
+<h1>La IA en Uruguay: ¿cuánto ahorra y a quién le cuesta?</h1>
+<p class="sub">Qué hace la inteligencia artificial y qué no, cuánto ahorraría una empresa si la usa en serio, qué empleos están más expuestos y qué pasa con el Estado y el BPS.</p>
+<div class="btns"><a class="btn y" href="#ver">¿Conviene?</a><button class="btn o" id="compartir" type="button">Compartir</button></div>
+<div class="golpes">
+<div class="golpe"><b>49,8 %</b><span>de las grandes empresas uruguayas ya usa IA, el porcentaje más alto de América Latina. El promedio de la región es 27,6 %.</span><div class="acc"><a class="tag t-terceros" href="https://www.eljaya.com/274506/adopcion-ia-empresas-america-latina-ilia-2026/" target="_blank" rel="noopener">CEPAL-CENIA</a> <a class="obj" href="/informe?aporte=ia&amp;tipo=correccion#aportes">⚑ Objetar</a></div></div>
+<div class="golpe"><b>6 %</b><span>de los gerentes generales uruguayos dice haber ganado más con la IA. En el mundo, el 30 %.</span><div class="acc"><a class="tag t-prensa" href="https://www.elobservador.com.uy/ciencia-y-tecnologia/solo-el-6-los-ceos-uruguayos-reporta-ingresos-extra-ia-segun-una-encuesta-global-pwc-n6031911" target="_blank" rel="noopener">PwC vía El Observador</a> <a class="obj" href="/informe?aporte=ia&amp;tipo=correccion#aportes">⚑ Objetar</a></div></div>
+<div class="golpe"><b>90.000</b><span>administrativos trabajan en tareas que la IA puede hacer sola. Son la ocupación más expuesta a ser sustituida.</span><div class="acc"><a class="tag t-terceros" href="https://metropolitano.uy/uruguay-lidera-en-america-latina-el-uso-de-inteligencia-artificial-pero-enfrenta-el-desafio-de-convertirla-en-productividad/" target="_blank" rel="noopener">CERES</a> <a class="obj" href="/informe?aporte=ia&amp;tipo=correccion#aportes">⚑ Objetar</a></div></div>
+</div></div></header>
+<main class="wrap">
+
+<section id="numeros"><div class="num">01</div><h2>Cuánto se usa</h2>
+<p class="lead">Uruguay es el país de la región que más usa IA, en las personas y en las empresas. Pero casi siempre es uso por cuenta propia, gratis y sin reglas.</p>
+<div class="barras" role="img" aria-label="Porcentaje de grandes empresas que usan IA en 2025, por país">
+<div class="barra uy"><span>Uruguay</span><div class="b"><i style="width:100%"></i></div><span class="v">49,8 %</span></div>
+<div class="barra re"><span>Chile</span><div class="b"><i style="width:85%"></i></div><span class="v">42,1 %</span></div>
+<div class="barra re"><span>Brasil</span><div class="b"><i style="width:83%"></i></div><span class="v">41,4 %</span></div>
+<div class="barra re"><span>Promedio de la región</span><div class="b"><i style="width:55%"></i></div><span class="v">27,6 %</span></div>
+</div>
+<p class="nota">Grandes empresas que usan IA, estimación para 2025. Contando todas las empresas, Uruguay también va primero: <b>16,5 %</b>, contra 9,1 % de promedio regional. Entre las pequeñas, 12,2 %. Son estimaciones econométricas, no una encuesta a empresas uruguayas. <a class="tag t-terceros" href="https://www.eljaya.com/274506/adopcion-ia-empresas-america-latina-ilia-2026/" target="_blank" rel="noopener">CEPAL-CENIA, ILIA 2026</a> <a class="obj" href="/informe?aporte=ia&amp;tipo=correccion#aportes">⚑ Objetar</a></p>
+
+<h3>Las personas</h3>
+<div class="tabla"><table><thead><tr><th>Indicador</th><th class="n">Dato</th></tr></thead><tbody>
+<tr><td>Usa IA para cosas personales</td><td class="n">41,8 %</td></tr>
+<tr><td>De ellos, usa ChatGPT</td><td class="n">76,1 %</td></tr>
+<tr><td>Paga una suscripción</td><td class="n">2,4 %</td></tr>
+<tr><td>Usa IA en el trabajo</td><td class="n">20,6 %</td></tr>
+<tr><td>En el trabajo, usa una versión paga</td><td class="n">3,7 %</td></tr>
+<tr><td>Dice que su organización no tiene ninguna estrategia de IA</td><td class="n">59,3 %</td></tr>
+<tr><td>Recibió capacitación</td><td class="n">19,8 %</td></tr>
+</tbody></table></div>
+<p class="nota">Encuesta online de agosto y setiembre de 2025, a adultos con internet. La usa el 52,8 % de los ingresos altos y el 23,1 % de los bajos. <a class="tag t-terceros" href="https://repositorio.utdt.edu/bitstreams/6ad6641e-9223-46d9-a14b-641e09e76632/download" target="_blank" rel="noopener">CEPE-UTDT y Fundar</a> <a class="obj" href="/informe?aporte=ia&amp;tipo=correccion#aportes">⚑ Objetar</a></p>
+
+<h3>En el trabajo</h3>
+<div class="tabla"><table><thead><tr><th>Indicador</th><th class="n">Dato</th></tr></thead><tbody>
+<tr><td>La usa seguido (todos los días o todas las semanas)</td><td class="n">20 %</td></tr>
+<tr><td>Empezó a usarla por iniciativa propia</td><td class="n">66 %</td></tr>
+<tr><td>Se la exigió el empleador</td><td class="n">13 %</td></tr>
+<tr><td>Siente más exigencias sin más sueldo</td><td class="n">38 %</td></tr>
+<tr><td>Se siente vigilado por sistemas que no entiende</td><td class="n">30 %</td></tr>
+<tr><td>Cree que su empleo puede estar en riesgo</td><td class="n">22 %</td></tr>
+</tbody></table></div>
+<p class="nota">Encuesta telefónica a 702 ocupados, diciembre de 2025. El uso frecuente llega al 51 % en finanzas y servicios profesionales, y baja al 11 % en el comercio. <a class="tag t-oficial" href="https://cienciassociales.edu.uy/wp-content/uploads/2026/05/Reporte_Encuesta_SDA_Trabajo_Acosta_VF.pdf" target="_blank" rel="noopener">Udelar, Facultad de Ciencias Sociales</a> <a class="obj" href="/informe?aporte=ia&amp;tipo=correccion#aportes">⚑ Objetar</a></p>
+
+<div class="choque"><div class="c"><b>19 %</b><span>de los gerentes generales uruguayos bajó costos con IA</span></div><div class="vs">pero</div><div class="c"><b>6 %</b><span>ganó más plata con ella</span></div></div>
+<p class="nota">En el mundo, 26 % y 30 %. <a class="tag t-prensa" href="https://www.elobservador.com.uy/ciencia-y-tecnologia/solo-el-6-los-ceos-uruguayos-reporta-ingresos-extra-ia-segun-una-encuesta-global-pwc-n6031911" target="_blank" rel="noopener">PwC vía El Observador</a></p></section>
+
+<section id="que-hace"><div class="num">02</div><h2>Qué hace y qué no</h2>
+<p class="lead">ChatGPT, Gemini, Claude y Copilot predicen texto a partir de lo que aprendieron. Hacen muy rápido ciertas tareas, pero no saben lo que dicen ni responden por ello.</p>
+<div class="dos">
+<div class="lista"><h3>Lo que hace bien hoy</h3><ul>
+<li><b>Redactar y resumir:</b> mails, presupuestos, actas, respuestas a reclamos.</li>
+<li><b>Atención de primer nivel:</b> preguntas frecuentes por WhatsApp o en la web, a cualquier hora.</li>
+<li><b>Ordenar información:</b> resumir un contrato, sacar datos de facturas o planillas.</li>
+<li><b>Traducir</b> documentos para clientes del exterior.</li>
+<li><b>Programar</b> fórmulas, macros y pequeños sistemas internos.</li>
+<li><b>Analizar datos:</b> ventas por mes, gastos, comparar proveedores.</li></ul></div>
+<div class="lista"><h3>Lo que no hace, o hace mal</h3><ul>
+<li><b>Inventa con seguridad:</b> puede dar una cifra, una ley o un artículo que no existe. Lo importante hay que revisarlo.</li>
+<li><b>No conoce la empresa</b> si no se le conectan sus datos.</li>
+<li><b>No firma ni responde:</b> un error con un cliente o con la DGI es de la empresa.</li>
+<li><b>No hace trabajo físico:</b> no repara, no carga, no atiende un mostrador.</li>
+<li><b>No reemplaza el criterio:</b> negociar o contener a un cliente enojado sigue siendo humano.</li>
+<li><b>Tiene reglas con datos personales</b> (ver la sección 08).</li></ul></div>
+</div>
+<p class="nota"><b>Lo que dicen los estudios:</b> en un centro de atención al cliente de EE.UU., la IA subió la productividad 14 % en promedio y 34 % en los empleados nuevos. En tareas de redacción, el tiempo bajó cerca de 40 %. Son tareas puntuales: nadie ahorra el 40 % de su jornada. <a class="tag t-terceros" href="https://www.nber.org/papers/w31161" target="_blank" rel="noopener">Brynjolfsson, Li y Raymond</a> <a class="tag t-terceros" href="https://www.science.org/doi/10.1126/science.adh2586" target="_blank" rel="noopener">Noy y Zhang, Science</a></p>
+<h3>Cinco etapas de uso en una empresa</h3>
+<ol class="pasos">
+<li class="hecho"><b>Consulta</b>Redactar, traducir, preguntar. Es el uso extendido, casi siempre con cuentas personales.</li>
+<li class="ahora"><b>Asistente con los datos de la empresa</b>La IA lee documentos y sistemas internos. En expansión, sobre todo en grandes empresas.</li>
+<li class="ahora"><b>Automatización de procesos</b>Facturación, clasificación de documentos, atención comercial. Hay casos concretos.</li>
+<li class="falta"><b>Agentes que actúan solos</b>Hacen tareas y reportan. En marzo de 2026, Santander y Visa probaron en Uruguay compras reales hechas por agentes de IA: compraron libros. <a class="tag t-oficial" href="https://www.santander.com/es/sala-de-comunicacion/notas-de-prensa/2026/03/santander-y-visa-completan-en-latinoamerica-los-primeros-pagos-gestionados-integramente-por-agentes-de-ia" target="_blank" rel="noopener">Santander</a></li>
+<li class="falta"><b>Empresa coordinada por agentes</b>Agentes de varias áreas trabajan juntos bajo supervisión humana. Es un escenario futuro.</li>
+</ol>
+<p class="nota">Es una clasificación nuestra, no un indicador oficial. No existe un relevamiento de cuántas empresas uruguayas hay en cada etapa: en las estadísticas, la etapa 1 y la 4 cuentan igual.</p></section>
+
+<section id="empleo"><div class="num">03</div><h2>Qué empleos están expuestos</h2>
+<p class="lead">"Expuesto" no es "despedido": quiere decir que buena parte de las tareas puede hacerlas o ayudarlas una IA. En la mayoría de los casos, la IA ayuda más de lo que reemplaza.</p>
+<div class="obras">
+<div class="obra"><h3>Exposición media o alta</h3><div class="m">≈ 604.000</div><p>trabajadores (39,8 % de los analizados). En unos 406.000 predomina la colaboración: la IA ayuda, no reemplaza.</p></div>
+<div class="obra"><h3>Donde la IA puede sustituir</h3><div class="m">≈ 125.000</div><p>trabajadores en ocupaciones de exposición alta donde la IA puede hacer el trabajo.</p></div>
+<div class="obra"><h3>Administrativos</h3><div class="m">≈ 90.000</div><p>de los 176.000 de apoyo administrativo, con exposición alta y mayormente sustitutiva. Son los más expuestos.</p></div>
+<div class="obra"><h3>Exposición baja</h3><div class="m">≈ 915.000</div><p>trabajadores (60,2 %). Operarios y ocupaciones elementales: el 96 % casi no está expuesto.</p></div>
+</div>
+<p class="nota">Estudio sobre 1.518.442 trabajadores, presentado el 1/12/2026, con datos preliminares de McKinsey. Unos 182.000 trabajadores sin bachillerato completo están en exposición media o alta: son los que más dificultad tendrían para reconvertirse. <a class="tag t-terceros" href="https://metropolitano.uy/uruguay-lidera-en-america-latina-el-uso-de-inteligencia-artificial-pero-enfrenta-el-desafio-de-convertirla-en-productividad/" target="_blank" rel="noopener">CERES</a> <a class="obj" href="/informe?aporte=ia&amp;tipo=correccion#aportes">⚑ Objetar</a></p>
+<p class="nota"><b>Otros estudios dicen lo mismo.</b> El FMI concluyó en 2025 que en Uruguay los gerentes y profesionales se complementan con la IA y los administrativos son los más expuestos a la sustitución. Para toda la región, la OIT y el Banco Mundial estiman que entre el 26 % y el 38 % de los empleos está expuesto, pero solo del 2 % al 5 % podría automatizarse por completo. <a class="tag t-terceros" href="https://www.elobservador.com.uy/ciencia-y-tecnologia/ia-y-trabajo-uruguay-quienes-estan-mas-expuestos-y-quienes-pueden-complementarse-segun-informe-del-fmi-n6026645" target="_blank" rel="noopener">FMI</a> <a class="tag t-terceros" href="https://www.ilo.org/es/node/664436" target="_blank" rel="noopener">OIT y Banco Mundial</a></p></section>
+
+<section id="ventajas"><div class="num">04</div><h2>Ventajas y desventajas para una empresa</h2>
+<div class="dos">
+<div class="lista"><h3>Ventajas</h3><ul>
+<li><b>Barata frente al sueldo:</b> una licencia empresarial cuesta US$ 20 a 25 por mes; una hora de un administrativo, unos US$ 12. <span class="tag t-propio">cálculo propio</span></li>
+<li><b>Rápida de probar:</b> no requiere comprar equipos ni contratar programadores.</li>
+<li><b>Ayuda más a los nuevos:</b> son los que más mejoran, según los estudios.</li>
+<li><b>Atiende fuera de hora:</b> primera respuesta automática por WhatsApp.</li>
+<li><b>Iguala a las pymes:</b> traducción, diseño o análisis ya no requieren un especialista.</li>
+<li><b>Ahorros que no son de personal:</b> anticipar fallas de máquinas o filtrar falsas alarmas entre miles de cámaras.</li></ul></div>
+<div class="lista"><h3>Desventajas y riesgos</h3><ul>
+<li><b>Errores que parecen verdad:</b> una cifra inventada en un presupuesto cuesta plata y reputación.</li>
+<li><b>"IA en negro":</b> el 96 % la usa en el trabajo con cuentas gratuitas, y los datos de clientes pueden salir de la empresa sin control.</li>
+<li><b>Obligaciones legales nuevas</b> si un sistema evalúa a personas (sección 08).</li>
+<li><b>Costo en dólares</b> que decide el proveedor.</li>
+<li><b>Dependencia de un proveedor extranjero.</b></li>
+<li><b>El ahorro no es automático:</b> sin cambiar procesos, el tiempo liberado se diluye.</li>
+<li><b>Clima laboral:</b> 38 % siente más exigencias sin más sueldo.</li></ul></div>
+</div></section>
+
+<section id="caso-x"><div class="num">05</div><h2>Caso X: una pyme de oficina</h2>
+<p class="lead">Una empresa de servicios con 20 empleados de oficina (administración, atención al cliente y ventas) contrata IA para todos. ¿Cuánto ahorra?</p>
+<div class="tabla"><table><thead><tr><th>Supuestos (cambialos por los de tu empresa)</th><th class="n">Valor</th></tr></thead><tbody>
+<tr><td>Sueldo nominal de cada empleado</td><td class="n">$ 60.000 por mes</td></tr>
+<tr><td>Costo anual para la empresa (13,67 sueldos con aguinaldo y salario vacacional, más 12,625 % de aportes patronales): unos US$ 23.000</td><td class="n">≈ $ 924.000</td></tr>
+<tr><td>Costo por hora trabajada (1.936 horas al año)</td><td class="n">≈ $ 477</td></tr>
+<tr><td>Licencias: 20 × US$ 20 por mes, pago anual</td><td class="n">≈ $ 192.000 por año</td></tr>
+<tr><td>Capacitación: 8 horas por empleado, una sola vez</td><td class="n">≈ $ 76.000</td></tr>
+</tbody></table></div>
+<h3>Tres escenarios</h3>
+<div class="tabla"><table class="esc"><thead><tr><th>Escenario</th><th class="n">Horas por semana</th><th class="n">Neto 1.er año</th><th class="n">Puestos</th></tr></thead><tbody>
+<tr><td>Flojo</td><td class="n">1 h</td><td class="n">$ 152.000</td><td class="n">0,45</td></tr>
+<tr class="total"><td>Medio</td><td class="n">2,5 h</td><td class="n">$ 781.000</td><td class="n">1,1</td></tr>
+<tr><td>Bueno</td><td class="n">5 h</td><td class="n">$ 1.831.000</td><td class="n">2,3</td></tr>
+</tbody></table></div>
+<p class="nota">"Horas por semana" son las que ahorra cada empleado (1 h es el 2 % de la jornada; 5 h, el 11 %). "Neto" es el valor del tiempo liberado menos licencias y capacitación; en el escenario medio, el tiempo liberado vale $ 1.050.000 al año. "Puestos" es a cuántos empleados equivale ese tiempo. Tipo de cambio supuesto: $ 40 por dólar. No incluye el seguro del BSE ni el local o los equipos. Precio de la licencia según OpenAI (US$ 25 con pago mensual). Aportes según la tasa patronal vigente. <span class="tag t-propio">cálculo propio</span> <a class="tag t-oficial" href="https://help.openai.com/es-es/articles/8792828-chatgpt-business-overview" target="_blank" rel="noopener">OpenAI: precios</a> <a class="obj" href="/informe?aporte=ia&amp;tipo=correccion#aportes">⚑ Objetar</a></p>
+<div class="alerta"><h2>Horas ahorradas no son pesos ahorrados</h2><p>El tiempo liberado solo se vuelve plata por alguno de estos caminos:</p><ul>
+<li><strong>Crecer sin contratar:</strong> atender más clientes con la misma gente. Es el camino más común.</li>
+<li><strong>No reponer vacantes:</strong> cuando alguien se jubila o se va, no se lo reemplaza.</li>
+<li><strong>Recortar personal:</strong> el ahorro es inmediato, pero choca con el clima laboral y la negociación colectiva.</li>
+<li><strong>Ninguno:</strong> si no cambian los procesos, el tiempo se diluye y lo único seguro es el gasto en licencias.</li></ul>
+<p>Y un error caro (un presupuesto mal calculado, un dato de cliente filtrado) puede costar más que un año de licencias.</p></div></section>
+
+<section id="caso-y"><div class="num">06</div><h2>Caso Y: una gran empresa</h2>
+<p class="lead">Para una gran empresa no alcanza con licencias sueltas: hay que conectar la IA a la contabilidad, las ventas y el inventario, con permisos, controles y auditoría.</p>
+<p>Supuestos: <b>500 empleados</b> con un costo laboral de <b>US$ 1.925 por mes</b> cada uno (el del caso X) y <b>US$ 20.000 por mes</b> en IA (licencias, integración y nube).</p>
+<div class="tabla"><table><thead><tr><th>Si necesita…</th><th class="n">5 % menos de puestos</th><th class="n">10 % menos de puestos</th></tr></thead><tbody>
+<tr><td>Puestos que no se reponen</td><td class="n">25</td><td class="n">50</td></tr>
+<tr><td>Costo laboral evitado por mes</td><td class="n">US$ 48.000</td><td class="n">US$ 96.000</td></tr>
+<tr><td>Menos el gasto en IA</td><td class="n">−US$ 20.000</td><td class="n">−US$ 20.000</td></tr>
+<tr class="total"><td>Ahorro neto al año</td><td class="n">≈ US$ 340.000</td><td class="n">≈ US$ 915.000</td></tr>
+</tbody></table></div>
+<p class="nota">Simulación, no pronóstico. No incluye la inversión inicial ni el costo de los errores. Si en vez de no reponer se despide, hay que sumar las indemnizaciones: un sueldo por año trabajado, con tope de seis. <span class="tag t-propio">cálculo propio</span></p>
+<h3>Dónde podrían usarla las grandes empresas</h3>
+<div class="tabla"><table><thead><tr><th>Sector</th><th>Usos posibles</th></tr></thead><tbody>
+<tr><td>Supermercados</td><td>Reposición automática, predicción de ventas, menos desperdicio</td></tr>
+<tr><td>Bancos</td><td>Atención, análisis de documentos, detección de fraude</td></tr>
+<tr><td>Celulosa y forestación</td><td>Mantenimiento predictivo y logística</td></tr>
+<tr><td>Frigoríficos</td><td>Control de calidad, trazabilidad y consumo de energía</td></tr>
+<tr><td>Seguridad privada</td><td>Análisis de video y filtrado de falsas alarmas</td></tr>
+<tr><td>Telecomunicaciones</td><td>Soporte técnico y detección de fallas en la red</td></tr>
+<tr><td>Energía y agua (UTE, ANCAP, OSE)</td><td>Predicción de demanda, detección de fugas y anomalías</td></tr>
+</tbody></table></div>
+<p class="nota">Son usos posibles. No significa que las empresas de cada sector ya los tengan.</p></section>
+
+<section id="estado"><div class="num">07</div><h2>El Estado</h2>
+<p class="lead">Uruguay tiene una estrategia de IA, un decreto para probar proyectos y una regla nueva sobre datos personales. No tiene una ley de IA.</p>
+<div class="obras">
+<div class="obra"><h3>Funcionarios en tareas sustituibles</h3><div class="m">≈ 38.000</div><p>el 15 % del sector público, contra el 7 % en el privado.</p><div class="acc"><a class="tag t-terceros" href="https://metropolitano.uy/uruguay-lidera-en-america-latina-el-uso-de-inteligencia-artificial-pero-enfrenta-el-desafio-de-convertirla-en-productividad/" target="_blank" rel="noopener">CERES</a></div></div>
+<div class="obra"><h3>Salidas por año</h3><div class="m">≈ 13.000</div><p>funcionarios se jubilan o renuncian cada año.</p><div class="acc"><a class="tag t-terceros" href="https://metropolitano.uy/uruguay-lidera-en-america-latina-el-uso-de-inteligencia-artificial-pero-enfrenta-el-desafio-de-convertirla-en-productividad/" target="_blank" rel="noopener">CERES</a></div></div>
+<div class="obra"><h3>La propuesta</h3><div class="m">3 años</div><p>no reponer esos puestos y reasignar tareas, sin despidos. Es una propuesta de CERES, no un plan aprobado.</p></div>
+</div>
+<p class="nota"><b>¿Cuánto sería?</b> La prensa calculó unos US$ 900 M al año (38.000 puestos × US$ 2.000 × 12 meses, sin cargas). <b>No es una cifra del estudio:</b> el director de CERES la llamó "impactante", pero no la presentó como estimación propia. Falta saber cuántos de esos puestos están en organismos que de verdad pueden dejar de reponer. <a class="tag t-prensa" href="https://www.diariocambio.com.uy/estudio-estima-que-la-ia-podria-sustituir-unos-38000-puestos-de-trabajo-en-el-estado-y-el-ahorro-de" target="_blank" rel="noopener">Diario Cambio</a> <a class="obj" href="/informe?aporte=ia&amp;tipo=correccion#aportes">⚑ Objetar</a></p>
+<div class="tabla"><table><thead><tr><th>Qué hizo el Estado</th><th>Dato</th></tr></thead><tbody>
+<tr><td>Ley 20.212, artículo 74 (2023)</td><td>Encargó a Agesic una estrategia de IA y recomendaciones para regularla. <a class="tag t-oficial" href="https://impo.com.uy/bases/leyes/20212-2023/74" target="_blank" rel="noopener">IMPO</a></td></tr>
+<tr><td>Recomendaciones de regulación</td><td>Agesic las entregó al Parlamento el 28/6/2024. <a class="tag t-oficial" href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/informe-sobre-recomendaciones-para-regulacion-inteligencia-artificial" target="_blank" rel="noopener">Agesic</a></td></tr>
+<tr><td>Estrategia Nacional de IA 2024–2030</td><td>Aprobada el 21/11/2024. <a class="tag t-oficial" href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-inteligencia-artificial-2024-2030" target="_blank" rel="noopener">Agesic</a></td></tr>
+<tr><td>Espacios de prueba (decreto 276/025)</td><td>Proyectos con datos e IA, con autorización caso a caso (2/12/2025). <a class="tag t-oficial" href="https://impo.com.uy/bases/decretos/276-2025/1" target="_blank" rel="noopener">IMPO</a></td></tr>
+<tr><td>Antel</td><td>Centro de datos de IA en Pando (US$ 8 M) y nuevo data center en Las Piedras (US$ 70 M; obras desde julio de 2027, operación en 2029). <a class="tag t-oficial" href="https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/antel-construira-piedras-nuevo-data-center-inversion-us-70-millones" target="_blank" rel="noopener">MIEM</a></td></tr>
+<tr><td>Ley de IA</td><td>No hay. Un columnista afirma que en marzo de 2026 el gobierno dijo que no planea enviarla al Parlamento; no encontramos una confirmación oficial. <a class="tag t-prensa" href="https://www.montevideo.com.uy/Columnistas/Opinion--El-tiempo-pasa-la-IA-no--Escribe-Fernando-Brum-uc972388" target="_blank" rel="noopener">Montevideo Portal (opinión)</a></td></tr>
+<tr><td>Rankings</td><td>Puesto 22 del mundo en IA responsable (GIRAI 2026) y 3.º de América Latina en el índice de CEPAL-CENIA. <a class="tag t-oficial" href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/uruguay-lidera-region-su-gobernanza-ia-responsable" target="_blank" rel="noopener">Agesic</a></td></tr>
+</tbody></table></div></section>
+
+<section id="datos"><div class="num">08</div><h2>Datos personales: la regla nueva</h2>
+<p class="lead">Desde noviembre de 2026, quien use un sistema automático para evaluar a personas tiene que explicar cómo funciona. El plazo para adaptarse vence el 18 de mayo de 2027.</p>
+<ol class="pasos">
+<li><b>A quién se aplica</b>A todos los responsables de datos alcanzados por la ley uruguaya, incluso empresas del exterior que ofrecen servicios acá.</li>
+<li><b>Cuándo</b>Cuando un sistema automático, incluida la IA, evalúa a personas: rendimiento laboral, crédito, confiabilidad o conducta.</li>
+<li><b>Qué hay que explicar</b>Qué datos usa, de dónde salen, cuánto pesa cada uno, qué hace el sistema y qué programa es. Va en la política de privacidad, en lenguaje claro.</li>
+<li><b>Evaluación de impacto</b>Obligatoria antes de usar IA con datos personales.</li>
+<li><b>Una persona en el proceso</b>Tiene que haber alguien que explique, revise y atienda reclamos.</li>
+<li><b>Lo que está en internet no es "público"</b>La lista de fuentes públicas de la ley es cerrada. Lo que la IA deduce de una persona también es un dato protegido.</li>
+<li><b>Menores</b>Protección especial: no se los puede perfilar sin una causa justificada.</li>
+</ol>
+<p class="nota">Resolución 24/026 de la URCDP, "Sobre transparencia y responsabilidad proactiva" (publicada el 18/11/2026). El plazo es de seis meses desde la publicación; la fecha del 18/5/2027 es cuenta nuestra. Una resolución hermana, la 23/026, pide a quien publica datos personales en su web que evite que los recojan buscadores, chatbots y agentes de IA. <a class="tag t-oficial" href="https://www.gub.uy/unidad-reguladora-control-datos-personales/institucional/normativa/resolucion-n-24026-sobre-transparencia-responsabilidad-proactiva" target="_blank" rel="noopener">URCDP 24/026</a> <a class="tag t-oficial" href="https://www.gub.uy/unidad-reguladora-control-datos-personales/sites/unidad-reguladora-control-datos-personales/files/2026-11/resolucion%2023%2026%20%20urcdp.pdf" target="_blank" rel="noopener">URCDP 23/026</a></p></section>
+
+<section id="bps"><div class="num">09</div><h2>El problema que pocos miran: el BPS</h2>
+<p class="lead">Si la IA permite producir lo mismo con menos empleados, baja la base sobre la que se cobran los aportes.</p>
+<div class="choque"><div class="c"><b>US$ 6.600</b><span>cobra el BPS por año por un administrativo con sueldo de $ 60.000 (jubilación, FONASA y FRL, patronales y personales)</span></div><div class="vs">×</div><div class="c"><b>9.000</b><span>puestos: 1 de cada 10 de los 90.000 administrativos más expuestos</span></div></div>
+<p class="nota">Si esos puestos no se repusieran, el BPS dejaría de recibir unos <b>US$ 60 M por año</b>, Para comparar: las exoneraciones de aportes patronales le cuestan al BPS unos US$ 274 M por año. No es una consecuencia segura: la mayor productividad también puede generar nuevas actividades, mejores sueldos e inversión, que también aportan. Nadie publicó una estimación para Uruguay. <span class="tag t-propio">cálculo propio</span> <a href="/bps">Ver el caso del BPS</a></p></section>
+
+<section id="ver"><div class="alerta"><h2>¿Conviene?</h2><ul>
+<li><strong>Uruguay lidera la región en uso de IA,</strong> pero casi siempre con herramientas gratuitas y sin reglas.</li>
+<li><strong>Para una empresa de oficina, las cuentas cierran con poco:</strong> con 2,5 horas ahorradas por semana por persona, el tiempo liberado vale unas cuatro veces lo que se paga.</li>
+<li><strong>El empleo más expuesto es el administrativo:</strong> unos 90.000 en todo el país y unos 38.000 funcionarios públicos, según CERES.</li>
+<li><strong>El ahorro es potencial, no automático:</strong> casi ningún empresario uruguayo dice haberlo visto en sus ingresos.</li>
+<li><strong>Lo que dicen los números:</strong> <span class="ver-b">conviene, si se paga, se ordena y se decide qué hacer con el tiempo que libera</span>. Si se deja a que cada uno la use como pueda, lo único seguro es el riesgo.</li></ul></div></section>
+
+<section id="metodo"><div class="num">10</div><h2>Cómo se hizo</h2>
+<p class="lead">Se hizo con investigación y ayuda de la tecnología.</p></section>
+
+<section id="pendiente"><div class="pend"><strong>Lo que todavía estamos buscando</strong><ul>
+<li>El documento completo de CERES, para ver cómo se reparten los 38.000 puestos por organismo.</li>
+<li>Cuántos organismos públicos usan IA, con qué cuentas, con qué reglas y cuánto pagan.</li>
+<li>Una confirmación oficial sobre si el gobierno enviará o no una ley de IA.</li>
+<li>Una estimación seria del efecto de la IA en los aportes al BPS.</li>
+<li>Casos uruguayos con datos: empresas que ya usen IA en recursos humanos, atención al cliente, frigoríficos o el agro.</li>
+<li>El estudio de CERES y McKinsey sobre Uruguay previsto para el primer semestre de 2027.</li></ul></div></section>
+
+<section id="fuentes"><h2>De dónde sale cada número</h2>
+<p class="lead">Consultado el 09/12/2026.</p>
+<ul class="fuentes">
+<li><a href="https://www.gub.uy/unidad-reguladora-control-datos-personales/institucional/normativa/resolucion-n-24026-sobre-transparencia-responsabilidad-proactiva" target="_blank" rel="noopener">URCDP: Resolución 24/026, sobre transparencia y responsabilidad proactiva</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/unidad-reguladora-control-datos-personales/sites/unidad-reguladora-control-datos-personales/files/2026-11/resolucion%2023%2026%20%20urcdp.pdf" target="_blank" rel="noopener">URCDP: Resolución 23/026, datos personales en sitios web</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://impo.com.uy/bases/leyes/20212-2023/74" target="_blank" rel="noopener">IMPO: Ley 20.212, artículo 74</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://impo.com.uy/bases/decretos/276-2025/1" target="_blank" rel="noopener">IMPO: Decreto 276/025</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia-nacional-inteligencia-artificial-2024-2030" target="_blank" rel="noopener">Agesic: Estrategia Nacional de IA 2024–2030</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/informe-sobre-recomendaciones-para-regulacion-inteligencia-artificial" target="_blank" rel="noopener">Agesic: recomendaciones para regular la IA (2024)</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/uruguay-lidera-region-su-gobernanza-ia-responsable" target="_blank" rel="noopener">Agesic: Índice Global de IA Responsable 2026</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/antel-construira-piedras-nuevo-data-center-inversion-us-70-millones" target="_blank" rel="noopener">MIEM: data center de Antel en Las Piedras</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/antel-implementara-2026-nuevo-centro-datos-inteligencia-artificial" target="_blank" rel="noopener">Presidencia: centro de datos de IA de Antel en Pando</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://cienciassociales.edu.uy/wp-content/uploads/2026/05/Reporte_Encuesta_SDA_Trabajo_Acosta_VF.pdf" target="_blank" rel="noopener">Udelar: Encuesta Nacional sobre Sistemas Digitales Avanzados y Trabajo (2026)</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://help.openai.com/es-es/articles/8792828-chatgpt-business-overview" target="_blank" rel="noopener">OpenAI: precios de las licencias para empresas</a> <span class="tag t-oficial">oficial</span></li>
+<li><a href="https://www.santander.com/es/sala-de-comunicacion/notas-de-prensa/2026/03/santander-y-visa-completan-en-latinoamerica-los-primeros-pagos-gestionados-integramente-por-agentes-de-ia" target="_blank" rel="noopener">Santander: pagos hechos por agentes de IA (12/3/2026)</a> <span class="tag t-parte">parte</span></li>
+<li><a href="https://www.eljaya.com/274506/adopcion-ia-empresas-america-latina-ilia-2026/" target="_blank" rel="noopener">CEPAL-CENIA: Índice Latinoamericano de IA 2026, adopción en empresas</a> <span class="tag t-terceros">terceros</span></li>
+<li><a href="https://repositorio.utdt.edu/bitstreams/6ad6641e-9223-46d9-a14b-641e09e76632/download" target="_blank" rel="noopener">CEPE-UTDT y Fundar: Encuesta Nacional sobre Adopción de IA en Uruguay (2025)</a> <span class="tag t-terceros">terceros</span></li>
+<li><a href="https://metropolitano.uy/uruguay-lidera-en-america-latina-el-uso-de-inteligencia-artificial-pero-enfrenta-el-desafio-de-convertirla-en-productividad/" target="_blank" rel="noopener">CERES: exposición de las ocupaciones a la IA (1/12/2026)</a> <span class="tag t-terceros">terceros</span></li>
+<li><a href="https://www.elobservador.com.uy/ciencia-y-tecnologia/ia-y-trabajo-uruguay-quienes-estan-mas-expuestos-y-quienes-pueden-complementarse-segun-informe-del-fmi-n6026645" target="_blank" rel="noopener">FMI: exposición a la IA en Uruguay (2025)</a> <span class="tag t-terceros">terceros</span></li>
+<li><a href="https://www.ilo.org/es/node/664436" target="_blank" rel="noopener">OIT y Banco Mundial: la IA generativa y los empleos en América Latina</a> <span class="tag t-terceros">terceros</span></li>
+<li><a href="https://www.nber.org/papers/w31161" target="_blank" rel="noopener">Brynjolfsson, Li y Raymond: Generative AI at Work (NBER)</a> <span class="tag t-terceros">terceros</span></li>
+<li><a href="https://www.science.org/doi/10.1126/science.adh2586" target="_blank" rel="noopener">Noy y Zhang: la IA y la escritura profesional (Science, 2023)</a> <span class="tag t-terceros">terceros</span></li>
+<li><a href="https://www.elobservador.com.uy/ciencia-y-tecnologia/solo-el-6-los-ceos-uruguayos-reporta-ingresos-extra-ia-segun-una-encuesta-global-pwc-n6031911" target="_blank" rel="noopener">El Observador, 22/1/2026: encuesta de PwC a gerentes generales</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.diariocambio.com.uy/estudio-estima-que-la-ia-podria-sustituir-unos-38000-puestos-de-trabajo-en-el-estado-y-el-ahorro-de" target="_blank" rel="noopener">Diario Cambio: los 38.000 puestos públicos y el cálculo de US$ 900 M</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://www.montevideo.com.uy/Columnistas/Opinion--El-tiempo-pasa-la-IA-no--Escribe-Fernando-Brum-uc972388" target="_blank" rel="noopener">Montevideo Portal, 19/8/2026: columna de Fernando Brum</a> <span class="tag t-prensa">prensa</span></li>
+<li><a href="https://hacecuentas.com/uy/calculadora-aporte-patronal-uruguay" target="_blank" rel="noopener">Aportes patronales 2026 (jubilatorio 7,5 %, FONASA 5 %, FRL)</a> <span class="tag t-terceros">terceros</span></li>
+</ul></section>
+
+</main>
+<footer><div class="wrap">La verdad de la milanesa · verdadmilanesa.uy · Análisis independiente con información pública · <a href="./">Portada</a> · <a href="/informe#metodo">Método y fuentes</a></div></footer>
+  <script>
+    "use strict";
+    document.getElementById("compartir").addEventListener("click", async () => {
+      const share = { title: document.title, text: "La IA en Uruguay: cuánto ahorraría una empresa, qué empleos están expuestos y qué pasa con el Estado y el BPS, con fuente en cada número.", url: location.href };
+      try {
+        if (navigator.share) { await navigator.share(share); return; }
+        await navigator.clipboard.writeText(share.text + " " + share.url);
+        const toast = document.createElement("div");
+        toast.className = "toast";
+        toast.textContent = "Enlace copiado";
+        toast.setAttribute("role", "status");
+        document.body.append(toast);
+        setTimeout(() => toast.remove(), 2200);
+      } catch (error) { /* el usuario canceló */ }
+    });
+  </script>
+</body></html>
