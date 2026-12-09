@@ -228,12 +228,12 @@ BARRA_CSS = """
     .vm-menu{align-items:center;gap:.3rem;padding:.35rem 0}
     html{scroll-padding-top:4rem}
     /* Computadoras y tablets: si los botones no entran en una fila, pasan a una segunda en vez de quedar escondidos */
-    @media(min-width:761px){.vm-menu{flex-wrap:wrap;justify-content:flex-end;overflow:visible;row-gap:.35rem}.vm-esp{position:static;box-shadow:none}}
+    @media(min-width:761px){.vm-menu{flex-wrap:wrap;justify-content:flex-end;overflow:visible;row-gap:.35rem}}
     @media(min-width:761px) and (max-width:1340px){.vm-menu a{font-size:.8rem;padding:.35rem .55rem;min-height:2.2rem}.vm-menu a.vm-sec{padding:.35rem .25rem}.vm-esp summary{font-size:.8rem;min-height:2.2rem}.vm-logo{font-size:1.45rem}}
     /* Celulares: la fila se desliza; una sombra a la derecha avisa que hay más */
     @media(max-width:760px){.vm-barra{background:linear-gradient(to left,rgba(79,180,245,.18),transparent 2.5rem) #010c44}}
     header .top .logo,header .cabecera>a{display:none}header .top{justify-content:flex-start}
-    @media(max-width:760px){.vm-barra .vm-wrap{flex-wrap:wrap;gap:0;min-height:0;padding:.45rem 0 0}.vm-menu{margin:0 -1rem;padding:0 1rem .3rem;width:calc(100% + 2rem)}}
+    @media(max-width:760px){.vm-barra .vm-wrap{flex-wrap:wrap;gap:0;min-height:0;padding:.45rem 0 0}.vm-menu{margin:0 -1rem;padding:0 1rem .3rem;width:calc(100% + 2rem)}.vm-barra .vm-wrap{position:relative}.vm-esp{position:absolute;top:.35rem;right:0;z-index:2}.vm-logo{font-size:1.4rem;max-width:calc(100% - 7rem);overflow:hidden;text-overflow:ellipsis;padding:.4rem 0 .5rem}.vm-esp summary{min-height:2.1rem;padding:.25rem .7rem;font-size:.82rem}}
 """
 BARRA_LINKS = (
     ("informe.html#parlamento", "/informe#parlamento", "Parlamento", "#ffd23f"),
@@ -320,7 +320,7 @@ def grilla_especiales():
 
 
 ESPECIALES_CSS = """
-    .vm-esp{flex:none;position:sticky;left:0;right:0;z-index:1;background:#010c44;box-shadow:-10px 0 8px -2px #010c44,10px 0 8px -2px #010c44;border-radius:999px}
+    .vm-esp{flex:none}
     .vm-esp-panel a.vm-todos{border-left-color:#ffd23f;background:#2a2a2a}.vm-esp-panel a.vm-todos small{color:#ffd23f}
     .vm-esp summary{list-style:none;cursor:pointer;color:#111;background:#fff;font-size:.86rem;font-weight:800;padding:.4rem .8rem;border-radius:999px;min-height:2.4rem;box-sizing:border-box;display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap}
     .vm-esp summary::-webkit-details-marker{display:none}
@@ -371,12 +371,10 @@ def poner_barra(public, page):
             links.append(f'<a class="vm-sec" href="{href}"{current}>{text}</a>')
     html = (f'<header class="vm-barra"><div class="vm-wrap"><a class="vm-logo" href="./">La verdad de la <span>milanesa</span></a>'
             f'<nav class="vm-menu" aria-label="Casos">{"".join(links)}</nav></div></header>'
-            '<script>(function(){var a=document.querySelector(".vm-menu [aria-current]");'
-            'if(a){var m=a.closest(".vm-menu");var t=a.closest(".vm-esp")||a;'
-            # Especiales queda fijo (sticky), así que su posición natural se toma del elemento anterior.
-            'var r=m.getBoundingClientRect().left,p=t.previousElementSibling,'
-            'x=(p?p.getBoundingClientRect().right+6:t.getBoundingClientRect().left)-r+m.scrollLeft;'
-            'm.scrollLeft=x-(m.clientWidth-t.offsetWidth)/2;}})();</script>'
+            # En celulares, la fila de casos se desliza hasta dejar centrado el caso abierto.
+            '<script>(function(){var a=document.querySelector(".vm-menu > a[aria-current]");'
+            'if(a){var m=a.parentNode;'
+            'm.scrollLeft=a.offsetLeft-m.offsetLeft-(m.clientWidth-a.offsetWidth)/2;}})();</script>'
             + ESPECIALES_JS)
     path = public / page
     text = path.read_text(encoding="utf-8")
