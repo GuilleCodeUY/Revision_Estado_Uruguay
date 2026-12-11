@@ -1,4 +1,4 @@
-﻿id;unidad;fecha_envio;vencimiento;estado;fecha_respuesta
-11483;Cámara de Senadores;2026-11-12;2026-12-10;parcial;2026-12-03
-11484;Cámara de Representantes;2026-11-12;2026-12-10;parcial;2026-12-10
-11485;Comisión Administrativa del Poder Legislativo;2026-11-12;2026-12-10;parcial;2026-11-30
+﻿id;unidad;fecha_envio;vencimiento;estado;fecha_respuesta;nota
+11483;Cámara de Senadores;2026-11-12;2026-12-10;parcial;2026-12-03;
+11484;Cámara de Representantes;2026-11-12;2026-12-10;parcial;2026-12-10;No informaron la telefonía fija. El expediente tiene 134 páginas y nos mandaron solo partes de las páginas 33 a 130.
+11485;Comisión Administrativa del Poder Legislativo;2026-11-12;2026-12-10;parcial;2026-11-30;

@@ -661,6 +661,7 @@
         (request.fecha_respuesta ? " · Respondido " + shortDate(request.fecha_respuesta) : "");
       box.append(node("h4", request.unidad), node("div", "Pedido n.º " + request.id, "numero"),
         node("p", dates, "muted"), node("span", requestStates[request.estado], "estado estado-" + request.estado));
+      if (request.nota) box.append(node("p", request.nota, "muted"));
       el("pedidos-estado").append(box);
     }
     el("pedidos-nota").textContent = requests.nota;
