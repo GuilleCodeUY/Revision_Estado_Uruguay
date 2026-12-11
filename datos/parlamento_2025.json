@@ -60,7 +60,7 @@
     "nota":"Pedidos presentados en el SAIP al amparo de la Ley 18.381. El plazo legal es de 20 días hábiles, prorrogable por otros 20.",
     "pedidos": [
       {"id":11483,"unidad":"Cámara de Senadores","fecha_envio":"2026-11-12","vencimiento":"2026-12-10","estado":"parcial","fecha_respuesta":"2026-12-03","nota":""},
-      {"id":11484,"unidad":"Cámara de Representantes","fecha_envio":"2026-11-12","vencimiento":"2026-12-10","estado":"parcial","fecha_respuesta":"2026-12-10","nota":"No informaron la telefonía fija. El expediente tiene 134 páginas y nos mandaron solo partes de las páginas 33 a 130."},
+      {"id":11484,"unidad":"Cámara de Representantes","fecha_envio":"2026-11-12","vencimiento":"2026-12-10","estado":"parcial","fecha_respuesta":"2026-12-10","nota":"No informaron la telefonía fija. La Cámara mandó 4 archivos: el expediente está numerado hasta la página 134, pero la respuesta trae solo las páginas 33 a 130, con huecos."},
       {"id":11485,"unidad":"Comisión Administrativa del Poder Legislativo","fecha_envio":"2026-11-12","vencimiento":"2026-12-10","estado":"parcial","fecha_respuesta":"2026-11-30","nota":""}
     ],
     "temas": [
