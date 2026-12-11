@@ -8,11 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://verdadmilanesa.uy"
-<<<<<<< HEAD
-STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html")
-=======
-STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "ia.html")
->>>>>>> 3358c4942b7e3f8be85c91a990fb47043d4b973e
+STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "ia.html")
 COPY_FILES = ("404.html", "favicon.svg")
 
 
@@ -254,6 +250,9 @@ BARRA_LINKS = (
     ("contacto", "mailto:contacto@verdadmilanesa.uy", "Contacto", None),
 )
 
+# Los casos son los enlaces con color de la barra (Parlamento a OSE).
+CASOS = tuple(link for link in BARRA_LINKS if link[3])
+
 # Los informes especiales van en un desplegable para que la barra no se amontone.
 ESPECIALES = (
     ("movilidad.html", "Informe especial 1", "Auto eléctrico: ¿sí o no?", "#a78bfa"),
@@ -287,7 +286,7 @@ ESPECIALES_PORTADA = {
                     "Cuánto cuesta de verdad, qué pierden los productores, en qué está el trámite ambiental y qué alternativas hay.", "En debate"),
     "mercosur.html": ("c17", "Economía y comercio", "27 % → 20 %", "de lo que exporta Uruguay va al Mercosur",
                       "Qué nos da, qué nos cuesta, qué pasaría con los precios y las exportaciones si saliéramos y qué dicen los números sobre quedarse.", "En debate"),
-    "ia.html": ("c18", "Tecnología y trabajo", "49,8 %", "de las grandes empresas uruguayas ya usa IA",
+    "ia.html": ("c18", "Tecnología y trabajo", "49,8 %", "de las grandes empresas uruguayas usaba IA en 2025, según una estimación",
                 "Qué hace y qué no, cuánto ahorraría una empresa, qué empleos están expuestos y qué pasa con el Estado y el BPS.", None),
 }
 # El informe que va destacado arriba de la grilla de Especiales.
@@ -470,8 +469,8 @@ def build_portada(public, data):
         "ESTADO_PARLAMENTO": (f"Esperando {waiting} pedido" + ("s" if waiting > 1 else "")) if waiting else "Publicado",
         "ERRATAS_N": "1 objeción" if n_fix == 1 else f"{n_fix} objeciones",
         "ERRATAS_TABLA": erratas,
-        "CASOS_N": "7",
-        "CASOS_PAL": NUMEROS[7],
+        "CASOS_N": str(len(CASOS)),
+        "CASOS_PAL": NUMEROS[len(CASOS)],
         "ESP_N": str(len(ESPECIALES)),
         "ESP_PAL": NUMEROS[len(ESPECIALES)].lower(),
         "ESPECIALES_GRID": grilla_especiales(),
@@ -1146,11 +1145,8 @@ PAGINAS_SEO = {
     "ose.html": ("web/ose.html",),
     "casupa.html": ("web/casupa.html",),
     "mercosur.html": ("web/mercosur.html",),
-<<<<<<< HEAD
     "cerrolargo.html": ("web/cerrolargo.html",),
-=======
     "ia.html": ("web/ia.html",),
->>>>>>> 3358c4942b7e3f8be85c91a990fb47043d4b973e
 }
 
 
@@ -1285,11 +1281,7 @@ def main():
     build_patente(public)
     for name in COPY_FILES:
         (public / name).write_text((ROOT / "web" / name).read_text(encoding="utf-8"), encoding="utf-8")
-<<<<<<< HEAD
-    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html"):
-=======
-    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "ia.html"):
->>>>>>> 3358c4942b7e3f8be85c91a990fb47043d4b973e
+    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "ia.html"):
         poner_barra(public, page)
     (public / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     fechas = {page: fechas_git(fuentes, data["consultado"]) for page, fuentes in PAGINAS_SEO.items()}
@@ -1301,11 +1293,7 @@ def main():
     (public / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                         f"{urls}</urlset>\n", encoding="utf-8")
-<<<<<<< HEAD
-    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá y el Mercosur, el caso Cerro Largo y los CSV.")
-=======
-    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá, el Mercosur y la IA, y los CSV.")
->>>>>>> 3358c4942b7e3f8be85c91a990fb47043d4b973e
+    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá, el Mercosur y la IA, el caso Cerro Largo y los CSV.")
 
 
 if __name__ == "__main__":
