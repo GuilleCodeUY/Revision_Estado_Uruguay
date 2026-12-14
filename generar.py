@@ -335,7 +335,7 @@ ESPECIALES_CSS = """
     /* Con pantalla ancha, dos columnas para que entren todos sin desplazarse */
     @media(min-width:761px){.vm-esp-panel{display:grid;grid-template-columns:1fr 1fr;width:min(600px,calc(100vw - 2rem))}.vm-esp-panel a.vm-todos{grid-column:1/-1}}
 """
-ESPECIALES_JS = ('<script>document.querySelectorAll(".vm-esp").forEach(function(d){'
+ESPECIALES_JS = ('<script>document.querySelectorAll(".vm-esp,.vm-sub").forEach(function(d){'
                  'function pos(){var p=d.querySelector(".vm-esp-panel"),h=d.closest(".vm-barra").getBoundingClientRect(),'
                  's=d.querySelector("summary").getBoundingClientRect();p.style.top=(h.bottom+6)+"px";p.style.maxHeight=(innerHeight-h.bottom-18)+"px";'
                  'var w=p.offsetWidth,l=Math.min(Math.max(8,s.right-w),innerWidth-w-8);p.style.left=l+"px";p.style.right="auto";}'
@@ -351,8 +351,24 @@ ESPECIALES_JS = ('<script>document.querySelectorAll(".vm-esp").forEach(function(
                  '});</script>')
 
 
+# Casos a fondo de intendencias: van en el desplegable de Intendencias de la barra.
+# Para sumar uno nuevo alcanza con agregarlo acá (página, nombre, bajada y color del caso).
+CASOS_INTENDENCIAS = (
+    ("cerrolargo.html", "Caso Cerro Largo", "9 de cada 10 compras revisadas, sin competencia", "#3ddc97"),
+    ("salto.html", "Caso Salto", "US$ 60 millones para tapar deudas", "#ff8c1a"),
+)
+
 # Páginas de un caso que cuelgan de una sección de la barra (se marca esa sección).
-SECCION_DE = {"cerrolargo.html": "intendencias.html", "salto.html": "intendencias.html"}
+SECCION_DE = {p: "intendencias.html" for p, *_ in CASOS_INTENDENCIAS}
+
+INTENDENCIAS_CSS = """
+    .vm-sub{flex:none}.vm-sub summary{list-style:none;cursor:pointer;color:#fff;font-size:.86rem;font-weight:800;padding:.4rem .7rem;border-radius:999px;min-height:2.4rem;box-sizing:border-box;display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap;border:2px solid var(--c);background:var(--cs)}
+    .vm-sub summary::-webkit-details-marker{display:none}.vm-sub summary:hover{background:var(--ch)}.vm-sub summary[aria-current],.vm-sub[open] summary{background:var(--c);color:#111}
+    @media(min-width:761px){.vm-esp-panel.vm-int-panel{display:flex;width:min(380px,calc(100vw - 2rem))}}
+    @media(min-width:761px) and (max-width:1340px){.vm-sub summary{font-size:.8rem;padding:.35rem .55rem;min-height:2.2rem}}
+    .vm-int-panel .vm-tit{margin:.45rem .3rem .1rem;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:#9aa3c7;font-weight:800}
+    .vm-menu .vm-int-panel a[aria-current]{outline:2px solid var(--c)}
+"""
 
 
 def poner_barra(public, page):
@@ -361,6 +377,18 @@ def poner_barra(public, page):
     seccion = SECCION_DE.get(page, page)
     for key, href, text, color in BARRA_LINKS:
         current = ' aria-current="page"' if key == seccion else ""
+        if key == "intendencias.html":
+            r, g, b = (int(color[i:i + 2], 16) for i in (1, 3, 5))
+            estilo = f' style="--c:{color};--cs:rgba({r},{g},{b},.16);--ch:rgba({r},{g},{b},.32)"'
+            marca = ' aria-current="page"'
+            items = (f'<a class="vm-todos" href="{href}" style="--c:{color}"{marca if page == key else ""}>'
+                     '<small>Datos 2022, fichas y transparencia</small>Las 19 intendencias</a>'
+                     '<p class="vm-tit">Casos a fondo</p>'
+                     + "".join(f'<a href="{sin_html(p)}" style="--c:{c}"{marca if p == page else ""}><small>{n}</small>{t}</a>'
+                               for p, n, t, c in CASOS_INTENDENCIAS))
+            links.append(f'<details class="vm-sub"{estilo}><summary{current}>{text} '
+                         f'<span aria-hidden="true">▾</span></summary><div class="vm-esp-panel vm-int-panel">{items}</div></details>')
+            continue
         if key == "especiales":
             marca = ' aria-current="page"'
             dentro = marca if any(p == page for p, *_ in ESPECIALES) else ""
@@ -380,8 +408,8 @@ def poner_barra(public, page):
     html = (f'<header class="vm-barra"><div class="vm-wrap"><a class="vm-logo" href="./">La verdad de la <span>milanesa</span></a>'
             f'<nav class="vm-menu" aria-label="Casos">{"".join(links)}</nav></div></header>'
             # En celulares, la fila de casos se desliza hasta dejar centrado el caso abierto.
-            '<script>(function(){var a=document.querySelector(".vm-menu > a[aria-current]");'
-            'if(a){var m=a.parentNode;'
+            '<script>(function(){var a=document.querySelector(".vm-menu > a[aria-current], .vm-menu > .vm-sub > summary[aria-current]");'
+            'if(a){if(a.tagName==="SUMMARY")a=a.parentNode;var m=a.parentNode;'
             'm.scrollLeft=a.offsetLeft-m.offsetLeft-(m.clientWidth-a.offsetWidth)/2;}})();</script>'
             + ESPECIALES_JS)
     path = public / page
@@ -390,7 +418,7 @@ def poner_barra(public, page):
         return
     if text.count("</style>") < 1 or text.count("<body>") != 1:
         raise ValueError(f"No se pudo agregar la barra a {page}.")
-    text = text.replace("</style>", BARRA_CSS + ESPECIALES_CSS + "  </style>", 1)
+    text = text.replace("</style>", BARRA_CSS + ESPECIALES_CSS + INTENDENCIAS_CSS + "  </style>", 1)
     if "<!-- BARRA -->" in text:
         text = text.replace("<!-- BARRA -->", html, 1)
     else:
