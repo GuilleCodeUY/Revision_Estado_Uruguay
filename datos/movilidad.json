@@ -4,8 +4,7 @@
   "Cifra oficial de la DGI del IMESI que no se cobró por los eléctricos (hoy solo hay la estimación de Unvenu).",
   "Si el MEF posterga el IMESI a los eléctricos previsto para enero de 2027.",
   "Tasas de IMESI por cilindrada confirmadas en el decreto vigente.",
-  "Cotizaciones reales de seguro todo riesgo para el mismo modelo en versión eléctrica y a nafta, en varias aseguradoras.",
-  "Patente de los eléctricos usados empadronados desde 2026."
+  "Cotizaciones reales de seguro todo riesgo para el mismo modelo en versión eléctrica y a nafta, en varias aseguradoras."
  ],
  "costos": [
   {
@@ -229,6 +228,16 @@
    "Cálculo propio · 15.000 km por año, 7 L/100 km, 15 kWh/100 km, 2,31 kg de CO2 por litro",
    "movilidad.html#supuestos",
    "propio"
+  ],
+  [
+   "IMPO · Decreto 147/026, IMESI a vehículos eléctricos e híbridos desde 2027",
+   "https://www.impo.com.uy/bases/decretos/147-2026/1",
+   "oficial"
+  ],
+  [
+   "Congreso de Intendentes · Texto Ordenado del SUCIVE 2027 (09/12/2026)",
+   "https://www.gub.uy/congreso-intendentes/comunicacion/publicaciones/texto-ordenado-del-sucive-2027",
+   "oficial"
   ]
  ]
 }

@@ -11,7 +11,7 @@
   <meta property="og:locale" content="es_UY">
   <meta property="og:site_name" content="La verdad de la milanesa">
   <meta property="og:title" content="ANCAP en números">
-  <meta property="og:description" content="La nafta uruguaya es la más cara de América Latina y 4 de cada 10 pesos son impuesto. Sin IMESI ni CO2 el litro costaría cerca de US$ 1,31. Los números de ANCAP, con fuente.">
+  <meta property="og:description" content="La nafta uruguaya es la más cara de América Latina y 4 de cada 10 pesos son impuesto. En noviembre de 2026, sin IMESI ni CO2 el litro costaba cerca de US$ 1,31. Los números de ANCAP, con fuente.">
   <meta property="og:url" content="https://verdadmilanesa.uy/ancap">
   <meta property="og:image" content="https://verdadmilanesa.uy/og.png">
   <meta property="og:image:width" content="1200">
@@ -107,7 +107,10 @@
     <section id="litro">
       <div class="num">01</div>
       <h2>¿Qué pagás en un litro?</h2>
-      <p class="lead">El regulador (URSEA) calcula cada mes cuánto costaría traer el combustible importado, cuánto se lleva la distribución y cuánto se suma de impuestos. Así queda el precio "de referencia" para noviembre de 2026. Después el gobierno fija el precio real, que puede quedar por debajo. Desde fines de febrero de 2026 el petróleo subió fuerte en todo el mundo, y por eso el combustible importado pesa más que antes.</p>
+      <div class="obras" style="margin-bottom:1.2rem">
+        <div class="obra hoy"><h3>Precios vigentes desde el 1/12/2026</h3><div class="m">Súper 95: $ 87,01</div><p>Bajó desde $ 90,45 (−3,8 %). Gasoil 50-S: $ 62,79, sin cambios. La referencia de URSEA para diciembre es $ 90,30 la nafta y $ 79,50 el gasoil: el precio real queda $ 3,29 y $ 16,71 por litro por debajo. Esa diferencia es contra la referencia; no es una pérdida contable de ANCAP.</p><div class="acc"><a class="tag t-oficial" href="https://www.ancap.com.uy/10564/1/historico-precios-combustibles.html" target="_blank" rel="noopener">ANCAP</a> <a class="tag t-oficial" href="https://www.gub.uy/unidad-reguladora-servicios-energia-agua/comunicacion/publicaciones/precios-venta-publico-referencia-para-gasolinas-gasoil-50-s-5" target="_blank" rel="noopener">URSEA</a> <span class="tag t-propio">cálculo propio</span></div></div>
+      </div>
+      <p class="lead">El regulador (URSEA) calcula cada mes cuánto costaría traer el combustible importado, cuánto se lleva la distribución y cuánto se suma de impuestos. Abajo está el desglose de la referencia de noviembre de 2026, con el precio real y el tipo de cambio de ese mes; no se mezcla con los precios de diciembre. Después de la referencia, el gobierno fija el precio real, que puede quedar por debajo. Desde fines de febrero de 2026 el petróleo subió fuerte en todo el mundo, y por eso el combustible importado pesa más que antes.</p>
       {{LITROS}}
       <p class="nota"><b>La nafta no lleva IVA:</b> lleva IMESI y el impuesto al CO2, que son montos fijos por litro. <b>El gasoil no lleva IMESI:</b> lleva IVA (las empresas lo descuentan; los hogares no) y $ 3 por litro para el fideicomiso del boleto. "Distribución y estaciones" son los márgenes fijados de fletes, distribuidoras y estaciones. En febrero de 2026, antes de la suba del petróleo, los impuestos eran el 48 % del precio de la nafta. <a class="tag t-oficial" href="{{URSEA_URL}}" target="_blank" rel="noopener">oficial</a> URSEA, informe PPI INF-00655-2026 · <a class="tag t-oficial" href="{{PVP_URL}}" target="_blank" rel="noopener">oficial</a> precios de referencia · <a class="tag t-oficial" href="{{DECRETO_URL}}" target="_blank" rel="noopener">oficial</a> precios reales · <span class="tag t-propio">cálculo propio</span> porcentajes. {{OBJ}}</p>
     </section>
@@ -115,7 +118,7 @@
     <section id="sin">
       <div class="num">02</div>
       <h2>¿Cuánto saldría sin los costos extra?</h2>
-      <p class="lead">Escenarios sobre el precio real de noviembre de 2026. No son una tarifa oficial: muestran cuánto pesa cada decisión del Estado en el precio. Tipo de cambio del informe de URSEA: $ {{TC}} por dólar.</p>
+      <p class="lead">Escenarios sobre el precio real de noviembre de 2026 (desde el 1/12 la Súper está en $ 87,01 y el gasoil sigue en $ 62,79). No son una tarifa oficial: muestran cuánto pesa cada decisión del Estado en el precio. Tipo de cambio del informe de URSEA: $ {{TC}} por dólar.</p>
       <div class="obras">{{ESCENARIOS}}</div>
       <p class="nota"><b>Lectura:</b> lo que hace cara a la nafta uruguaya es, sobre todo, el impuesto: cuatro de cada diez pesos del litro. La mezcla con etanol y el subsidio al supergás suman unos pesos. Los impuestos los fijan la ley y el Poder Ejecutivo, no ANCAP. {{OBJ}}</p>
     </section>
@@ -123,12 +126,12 @@
     <section id="region">
       <div class="num">03</div>
       <h2>Contra la región</h2>
-      <p class="lead">Precio en dólares por litro, con los impuestos de cada país, el mismo día y con la misma fuente: GlobalPetrolPrices al 9 de noviembre de 2026.</p>
+      <p class="lead">Precio en dólares por litro, con los impuestos de cada país, el mismo día y con la misma fuente: GlobalPetrolPrices al 9 de noviembre de 2026. Es una foto de noviembre, no la comparación de hoy: desde el 1/12 la Súper uruguaya bajó 3,8 %.</p>
       <div class="grid2">
         <div class="barras"><h3>Nafta</h3>{{NAFTA_REGION}}<p class="nota"><a class="tag t-terceros" href="{{GPPG_URL}}" target="_blank" rel="noopener">terceros</a> Bolivia y Venezuela subsidian el combustible.</p></div>
-        <div class="barras"><h3>Gasoil</h3>{{GASOIL_REGION}}<p class="nota"><a class="tag t-terceros" href="{{GPPD_URL}}" target="_blank" rel="noopener">terceros</a> El gasoil uruguayo hoy se vende por debajo de su referencia (ver arriba).</p></div>
+        <div class="barras"><h3>Gasoil</h3>{{GASOIL_REGION}}<p class="nota"><a class="tag t-terceros" href="{{GPPD_URL}}" target="_blank" rel="noopener">terceros</a> En noviembre el gasoil uruguayo se vendía por debajo de su referencia; en diciembre también ($ 62,79 contra $ 79,50).</p></div>
       </div>
-      <p class="nota"><b>Lectura:</b> el problema es la nafta. Uruguay está primero en América Latina, 43 % por encima del promedio mundial y en el puesto 17 de 170 países. En gasoil está cerca del promedio de la región y por debajo del mundial, en parte porque hoy se vende con subsidio. {{OBJ}}</p>
+      <p class="nota"><b>Lectura (9/11/2026):</b> el problema es la nafta. Uruguay estaba primero en América Latina, 43 % por encima del promedio mundial y en el puesto 17 de 170 países. En gasoil estaba cerca del promedio de la región y por debajo del mundial, en parte porque se vendía por debajo de su referencia. {{OBJ}}</p>
     </section>
 
     <section id="resultados">
@@ -160,14 +163,15 @@
         <div class="hito menos"><div class="f">2023</div><p>ANCAP resignó US$ 67 M vendiendo por debajo del precio de mercado.</p><a class="tag t-parte" href="https://www.gub.uy/presidencia/comunicacion/noticias/grupo-ancap-registro-ganancias-85000000-dolares-2023" target="_blank" rel="noopener">ANCAP, fuente de parte</a></div>
         <div class="hito"><div class="f">Marzo a diciembre de 2025</div><p>Con la nueva metodología de precios, US$ 88 M por encima de la paridad en nafta y gasoil.</p><a class="tag t-terceros" href="https://www.montevideo.com.uy/Noticias/Hubo-US-88-millones-de-sobreprecio-en-combustibles-de-marzo-a-diciembre-segun-consultora-uc949825" target="_blank" rel="noopener">CEPP</a></div>
         <div class="hito"><div class="f">Mayo de 2025 a abril de 2026</div><p>US$ 81 M netos por encima de la paridad. En abril de 2026, con la suba del petróleo, se vendió $ 2,05 por litro por debajo.</p><a class="tag t-terceros" href="{{CEPP_URL}}" target="_blank" rel="noopener">CEPP</a></div>
-        <div class="hito menos"><div class="f">Noviembre de 2026</div><p>Por debajo: la nafta $ 3,03 por litro y el gasoil $ 19,68 por litro menos que la referencia de URSEA. La diferencia la pone ANCAP.</p><a class="tag t-oficial" href="{{PVP_URL}}" target="_blank" rel="noopener">oficial</a> <span class="tag t-propio">cálculo propio</span></div>
+        <div class="hito menos"><div class="f">Noviembre de 2026</div><p>Por debajo: la nafta $ 3,03 por litro y el gasoil $ 19,68 por litro menos que la referencia de URSEA.</p><a class="tag t-oficial" href="{{PVP_URL}}" target="_blank" rel="noopener">oficial</a> <span class="tag t-propio">cálculo propio</span></div>
+        <div class="hito menos"><div class="f">Diciembre de 2026</div><p>Por debajo: la nafta $ 3,29 por litro ($ 87,01 contra $ 90,30) y el gasoil $ 16,71 por litro ($ 62,79 contra $ 79,50) menos que la referencia de URSEA. Es una diferencia contra la referencia, no una pérdida contable de ANCAP.</p><a class="tag t-oficial" href="https://www.gub.uy/unidad-reguladora-servicios-energia-agua/comunicacion/publicaciones/precios-venta-publico-referencia-para-gasolinas-gasoil-50-s-5" target="_blank" rel="noopener">URSEA</a> <a class="tag t-oficial" href="https://www.ancap.com.uy/10564/1/historico-precios-combustibles.html" target="_blank" rel="noopener">ANCAP</a> <span class="tag t-propio">cálculo propio</span></div>
       </div>
       <h3 style="margin:1.6rem 0 .6rem">2026, mes a mes: precio de referencia contra precio real ($ por litro)</h3>
       <div class="tabla" tabindex="0" role="region" aria-label="Precio de referencia y precio real 2026"><table>
         <thead><tr><th>Mes</th><th class="n">Nafta: referencia</th><th class="n">Nafta: real</th><th class="n">Diferencia</th><th class="n">Gasoil: referencia</th><th class="n">Gasoil: real</th><th class="n">Diferencia</th><th>Fuente</th></tr></thead>
         <tbody>{{BRECHA}}</tbody>
       </table></div>
-      <p class="nota">Referencia: el precio que calcula URSEA a partir de lo que costaría importar, con márgenes, el factor de $ 1,20 del supergás e impuestos. Real: el precio máximo que aprobó el Poder Ejecutivo. En rojo, se pagó más que la referencia; en verde, menos. De enero a marzo, con la metodología normal, los dos coinciden. Desde abril el gobierno aplica la excepción del Decreto 130/025 por la suba del petróleo. Setiembre: el precio real sale de El Observador (etiqueta de prensa en esa fila), que informó que en octubre la nafta subió desde $ 88,67 y el gasoil desde $ 58,68.</p>
+      <p class="nota">Referencia: el precio que calcula URSEA a partir de lo que costaría importar, con márgenes, el factor de $ 1,20 del supergás e impuestos. Real: el precio máximo que aprobó el Poder Ejecutivo. En rojo, se pagó más que la referencia; en verde, menos. De enero a marzo, con la metodología normal, los dos coinciden. Desde abril el gobierno aplica la excepción del Decreto 130/025 por la suba del petróleo. Setiembre: el precio real sale de El Observador (etiqueta de prensa en esa fila), que informó que en octubre la nafta subió desde $ 88,67 y el gasoil desde $ 58,68. Diciembre: referencia de URSEA publicada el 27/11/2026 y precio real del <a href="https://www.ancap.com.uy/10564/1/historico-precios-combustibles.html" target="_blank" rel="noopener">histórico de precios de ANCAP</a>.</p>
       <div class="obras" style="margin-top:1.2rem">
         <div class="obra"><h3>Lo que resignó ANCAP</h3><div class="m">US$ 80 M</div><p>En los tres primeros meses de la suba (abril a junio de 2026), según la presidenta de ANCAP. No hay cifra pública desde julio. En abril el gobierno había estimado un costo de unos US$ 30 M por mes.</p><div class="acc"><a class="tag t-prensa" href="https://www.subrayado.com.uy/ancap-a117" target="_blank" rel="noopener">prensa</a> <a class="tag t-oficial" href="https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/gobierno-anuncio-medidas-para-sector-productivo-ajuste-tarifas-combustibles" target="_blank" rel="noopener">oficial</a></div></div>
         <div class="obra"><h3>Cómo se financia</h3><div class="m">Hasta US$ 100 M</div><p>En abril de 2026 el Ministerio de Economía autorizó a ANCAP una línea de crédito de liquidez por hasta US$ 100 M. ANCAP sostiene que tiene "robustez" para absorber la diferencia con su caja.</p><div class="acc"><a class="tag t-oficial" href="https://medios.presidencia.gub.uy/legal/2026/resoluciones/04/mef_342.pdf" target="_blank" rel="noopener">oficial</a> <a class="tag t-prensa" href="https://www.ambito.com/uruguay/ancap-acude-la-robustez-la-empresa-el-posible-aumento-precios-los-combustibles-n6304528" target="_blank" rel="noopener">prensa</a></div></div>
@@ -206,7 +210,7 @@
 
     <section id="fuentes">
       <h2>De dónde sale cada número</h2>
-      <p class="lead">Consultado el {{CONSULTADO}}. Los datos se pueden descargar en <a href="ancap_resultados_2012_2025.csv">CSV de resultados 2012-2025</a>, <a href="ancap_estado_2021_2025.csv">CSV de impuestos 2021-2025</a>, <a href="ancap_litro_2026.csv">CSV del litro</a> y <a href="ancap_fuentes.csv">CSV de fuentes</a>. La investigación completa y su verificación están en el repositorio.</p>
+      <p class="lead">Consultado el {{CONSULTADO}}; los precios de diciembre se agregaron el 18/12/2026. Los datos se pueden descargar en <a href="ancap_resultados_2012_2025.csv">CSV de resultados 2012-2025</a>, <a href="ancap_estado_2021_2025.csv">CSV de impuestos 2021-2025</a>, <a href="ancap_litro_2026.csv">CSV del litro</a> y <a href="ancap_fuentes.csv">CSV de fuentes</a>. La investigación completa y su verificación están en el repositorio.</p>
       <ul class="fuentes">{{FUENTES}}</ul>
     </section>
   </main>
@@ -214,7 +218,7 @@
   <script>
     "use strict";
     document.getElementById("compartir").addEventListener("click", async () => {
-      const share = { title: document.title, text: "La nafta uruguaya es la más cara de América Latina y 4 de cada 10 pesos son impuesto. Sin IMESI ni CO2 el litro costaría cerca de US$ 1,31. Los números de ANCAP, con fuente.", url: location.href };
+      const share = { title: document.title, text: "La nafta uruguaya es la más cara de América Latina y 4 de cada 10 pesos son impuesto. En noviembre de 2026, sin IMESI ni CO2 el litro costaba cerca de US$ 1,31. Los números de ANCAP, con fuente.", url: location.href };
       try {
         if (navigator.share) { await navigator.share(share); return; }
         await navigator.clipboard.writeText(share.text + " " + share.url);
