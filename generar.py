@@ -919,8 +919,8 @@ def build_ancap(public):
         real = litro["real"]
         litros.append(f'<div class="litro"><div class="tit"><span>{escape(litro["nombre"])}</span><span>$ {pesos(total)}</span></div>'
                       f'<div class="pila" role="img" aria-label="Composición del precio de {escape(litro["nombre"])}">{seg}</div><div class="ref">{ref}</div>'
-                      f'<p class="real">Precio real en el surtidor: <b>$ {pesos(real)}</b>, $ {pesos(total - real)} menos que la referencia. '
-                      f'La diferencia la pone ANCAP. Los impuestos son el {impuestos(litro) / real * 100:.0f} % de lo que pagás.</p></div>')
+                      f'<p class="real">Precio real en el surtidor en noviembre de 2026: <b>$ {pesos(real)}</b>, $ {pesos(total - real)} menos que la referencia. '
+                      f'Los impuestos eran el {impuestos(litro) / real * 100:.0f} % de lo que se pagaba.</p></div>')
 
     escenarios = "".join(
         f'<div class="obra esc{" hoy" if e.get("hoy") else ""}"><h3>{escape(e["nombre"])}</h3><div class="m">{escape(e["monto"])}</div>'

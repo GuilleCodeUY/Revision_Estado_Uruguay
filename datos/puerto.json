@@ -440,6 +440,14 @@
    "url": "https://www.ambito.com/uruguay/el-conflicto-tcp-obligo-desviar-buques-y-las-navieras-omitieron-la-escala-montevideo-n6299539",
    "tipo": "prensa",
    "pendiente": ""
+  },
+  {
+   "nombre": "Puerto oceánico en Rocha: solo un estudio",
+   "monto": "Sin obra aprobada",
+   "texto": "El 17/12/2026 Gerardo Rey asumió la presidencia de la ANP en lugar de Pablo Genta. Genta pasa a dirigir un equipo que estudiará la viabilidad económica de un eventual puerto oceánico en Rocha, entre las playas San Antonio y Oceanía, y qué cargas lo justificarían. Esa etapa terminaría entre mediados y fines de 2027. No es una obra aprobada ni tiene presupuesto publicado.",
+   "url": "https://www.gub.uy/presidencia/comunicacion/noticias/puerto-uruguay-anp-paraguay-bolivia-asuncion-rey",
+   "tipo": "oficial",
+   "pendiente": "costo y resultado del estudio de factibilidad"
   }
  ],
  "fuentes": [
@@ -577,6 +585,11 @@
    "El Observador: paro de agosto de 2024",
    "https://www.elobservador.com.uy/nacional/sindicato-portuario-operativa-del-puerto-montevideo-24-horas-despido-un-trabajador-n5955267",
    "prensa"
+  ],
+  [
+   "Presidencia: asume Gerardo Rey en la ANP y estudio de un puerto oceánico (17/12/2026)",
+   "https://www.gub.uy/presidencia/comunicacion/noticias/puerto-uruguay-anp-paraguay-bolivia-asuncion-rey",
+   "oficial"
   ]
  ],
  "pendientes": [
