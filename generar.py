@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://verdadmilanesa.uy"
-STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "ia.html")
+STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "sanjose.html", "ia.html")
 COPY_FILES = ("404.html", "favicon.svg")
 
 
@@ -201,7 +201,8 @@ def validate(data):
 PEDIDO_ESTADOS = {"por_enviar": "Por enviar", "esperando": "Esperando", "prorroga": "Prórroga",
                   "respondido": "Respondido", "incompleto": "Respuesta incompleta", "vencido": "Vencido sin respuesta"}
 ETIQUETAS = {"tcr": "Tribunal de Cuentas", "finanzas": "Finanzas", "promesa": "Promesa pendiente",
-             "vigilar": "Promesa a vigilar", "auditoria": "Auditoría", "pedido": "Pedido de auditoría"}
+             "vigilar": "Promesa a vigilar", "auditoria": "Auditoría", "pedido": "Pedido de auditoría",
+             "denuncia": "Denuncia sin respuesta"}
 
 
 def slug(text):
@@ -356,6 +357,7 @@ ESPECIALES_JS = ('<script>document.querySelectorAll(".vm-esp,.vm-sub").forEach(f
 CASOS_INTENDENCIAS = (
     ("cerrolargo.html", "Caso Cerro Largo", "9 de cada 10 compras revisadas, sin competencia", "#3ddc97"),
     ("salto.html", "Caso Salto", "US$ 60 millones para tapar deudas", "#ff8c1a"),
+    ("sanjose.html", "Caso San José", "70 contratos sin concurso", "#ff4f7b"),
 )
 
 # Páginas de un caso que cuelgan de una sección de la barra (se marca esa sección).
@@ -1175,6 +1177,7 @@ PAGINAS_SEO = {
     "mercosur.html": ("web/mercosur.html",),
     "cerrolargo.html": ("web/cerrolargo.html",),
     "salto.html": ("web/salto.html",),
+    "sanjose.html": ("web/sanjose.html",),
     "ia.html": ("web/ia.html",),
 }
 
@@ -1310,7 +1313,7 @@ def main():
     build_patente(public)
     for name in COPY_FILES:
         (public / name).write_text((ROOT / "web" / name).read_text(encoding="utf-8"), encoding="utf-8")
-    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "ia.html"):
+    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "sanjose.html", "ia.html"):
         poner_barra(public, page)
     (public / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     fechas = {page: fechas_git(fuentes, data["consultado"]) for page, fuentes in PAGINAS_SEO.items()}
@@ -1322,7 +1325,7 @@ def main():
     (public / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                         f"{urls}</urlset>\n", encoding="utf-8")
-    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá, el Mercosur y la IA, los casos Cerro Largo y Salto y los CSV.")
+    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá, el Mercosur y la IA, los casos Cerro Largo, Salto y San José y los CSV.")
 
 
 if __name__ == "__main__":

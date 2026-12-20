@@ -502,8 +502,17 @@
    "pct_ingreso_nacional": 38.7,
    "gasto_por_habitante_uyu": 21628,
    "diferencia_ingreso_gasto_2022_miles_uyu": 32534,
-   "hallazgos": [],
-   "estado": "en relevamiento"
+   "hallazgos": [
+    {
+     "tipo": "denuncia",
+     "texto": "Un edil denuncia 70 contratos sin concurso ni sorteo vigentes en 2026 (39 con profesionales y 31 con unipersonales), por $ 36,4 millones. La Intendencia no respondió en público.",
+     "fuente": "Primera Hora, 13/12/2026",
+     "url": "https://primerahora.com.uy/politica/urreta-cuestiono-70-contrataciones-directas-de-la-intendencia-por-casi-us-900-000",
+     "solidez": "denuncia de un edil"
+    }
+   ],
+   "caso": "/sanjose",
+   "estado": "con hallazgos"
   },
   {
    "departamento": "Soriano",
