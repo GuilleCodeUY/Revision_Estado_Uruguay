@@ -303,7 +303,8 @@ def grilla_especiales():
     """Arma la grilla de Especiales de la portada a partir de ESPECIALES y ESPECIALES_PORTADA."""
     from html import escape
     tarjetas = []
-    for pagina, numero, titulo_corto, _ in ESPECIALES:
+    # Del más nuevo al más viejo; el destacado va primero.
+    for pagina, numero, titulo_corto, _ in reversed(ESPECIALES):
         clase, tema, n, que, bajada, estado = ESPECIALES_PORTADA[pagina]
         titulo = {"transporte.html": "La reforma del transporte, en números",
                   "justicia.html": "Justicia penal y seguridad, en números"}.get(pagina, titulo_corto)
@@ -324,6 +325,16 @@ def grilla_especiales():
                 f'<a class="caso {clase}" href="{sin_html(pagina)}">{top}<h3>{escape(titulo)}</h3>'
                 f'{dato}{chip}{pie}</a>')
     return '<div class="esp">' + "".join(tarjetas) + "</div>"
+
+
+def franja_ultimo_especial():
+    """Franja de arriba de la portada: el último informe de ESPECIALES."""
+    from html import escape
+    pagina, _, titulo, _ = ESPECIALES[-1]
+    tema = ESPECIALES_PORTADA[pagina][1]
+    return (f'<a class="ultimo" href="{sin_html(pagina)}"><div class="wrap"><span class="eti">Último informe especial</span>'
+            f'<span class="tit">{escape(titulo)}</span><span class="tem">{escape(tema)}</span>'
+            '<span class="ir">Leer →</span></div></a>')
 
 
 ESPECIALES_CSS = """
@@ -507,6 +518,7 @@ def build_portada(public, data):
         "ESP_N": str(len(ESPECIALES)),
         "ESP_PAL": NUMEROS[len(ESPECIALES)].lower(),
         "ESPECIALES_GRID": grilla_especiales(),
+        "ULTIMO_ESPECIAL": franja_ultimo_especial(),
         "PENDIENTES_N": str(pending),
         "ACTUALIZADO": datetime.date.today().strftime("%d/%m/%Y"),
     }

@@ -6,7 +6,7 @@ Análisis independiente del gasto del Estado uruguayo con información pública.
 
 Abrí `publico/index.html` en el navegador. Las páginas y sus filtros funcionan localmente. `Analisis_2025.md` reúne los hallazgos, escenarios y propuestas.
 
-- `publico/index.html` es la portada: el costo del Palacio Legislativo, tres datos de impacto con su fuente y un botón para objetarlos, los casos y la fe de erratas pública.
+- `publico/index.html` es la portada: arriba, una franja con el último informe especial (sale sola del último de `ESPECIALES` en `generar.py`); después los informes especiales, del más nuevo al más viejo; y abajo los casos, con el costo del Palacio Legislativo, tres datos de impacto con su fuente y un botón para objetarlos, y la fe de erratas pública.
 - `publico/intendencias.html` es el caso de las 19 intendencias: gasto 2022 de OPP, ranking por habitante, fichas por departamento con lo observado por el Tribunal de Cuentas y las promesas, y el seguimiento de los pedidos de acceso. Se genera desde `datos/intendencias_2022.json`. El texto del pedido está en `pedidos/pedido_ley_18381_intendencias.md`.
 - `publico/puerto.html` es el caso del puerto de Montevideo: serie de la ANP 2015-2025, concesiones, paros, comparación con seis puertos de la región y obras. Se genera desde `datos/puerto.json`. La investigación y su verificación están en `investigacion_puerto/`.
 - `publico/ute.html` es el caso de UTE: serie 2015-2025 de resultados, inversiones y pagos a Rentas Generales, el fondo de estabilización, la tarifa 2026 con facturas tipo, costos, pérdidas de energía, escenarios de cuánto podría costar y lo cuestionado (Gas Sayago, energía no usada). Se genera desde `datos/ute.json`. La investigación y su verificación están en `investigacion_ute/`.
