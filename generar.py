@@ -294,7 +294,7 @@ ESPECIALES_PORTADA = {
     "seguridadvial.html": ("c19", "Seguridad vial", "180 → 2.653 días", "lo que daba la ley para reglamentar la seguridad de los 0 km y lo que va al 23/12/2026",
                            "Una ley de 2019 pide control de estabilidad en los autos nuevos y sigue sin reglamentar. Las fechas que pasaron, las motos, los vecinos y el apuro con la conducción automatizada.", "Ya van 7 años"),
     "bolsillo.html": ("c20", "Tarifas y sueldos", "$ 29 de cada $ 100", "del aumento de enero del salario mínimo se irían en la suba de luz, fibra y celular",
-                      "UTE, Antel y OSE ya tienen fecha para subir. Cuánto suben los sueldos y las jubilaciones, qué pasó en cinco años y una calculadora para tu bolsillo.", "Enero 2027"),
+                      "El sueldo sube en cuotas y las cuentas, todas juntas. Cuánto se llevan en pesos, qué pasó desde 2019 y una calculadora para tu bolsillo.", "Enero 2027"),
 }
 # El informe que va destacado arriba de la grilla de Especiales.
 ESPECIAL_DESTACADO = "bolsillo.html"
