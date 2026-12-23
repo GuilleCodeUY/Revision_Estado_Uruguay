@@ -20,3 +20,11 @@
 - Corregido en el primer boceto de Claude: el gasoil del 1/1/2026 fue $ 48,90, no $ 49,77 (ese era el de diciembre de 2025). Ahora se compara diciembre contra diciembre.
 - UTE 2024: Ámbito publicó 2,5 %; LARED21 y el informe de URSEA dan 3,5 %. Se usó 3,5 %.
 - Falta: cifra de OSE 2027, decretos de tarifas, decreto de salarios públicos, ajuste definitivo de jubilaciones, combustibles de enero.
+
+## Lo que falta confirmar para 2027 (agregado el 23/12/2026)
+
+- Maldonado: tributos +5,04 % desde el 1/1/2027 (Resolución 12487/2026, según Cadena del Mar). Montevideo y Canelones: no se encontró el porcentaje.
+- Patente: sin suba para autos a combustión ya empadronados (Congreso de Intendentes).
+- BPC: valor 2027 sin publicar. 2026: de $ 6.576 a $ 6.864 (+4,38 %).
+- Combustibles, supergás y gas por cañería: sin decisión encontrada para enero.
+- Alimentos: el informe del INE de noviembre solo trae el dato mensual (+0,26 %). El de doce meses por rubro es de setiembre, del Instituto Cuesta Duarte con datos del INE. No se usó la canasta de Prensa Mercosur porque es de Argentina.
