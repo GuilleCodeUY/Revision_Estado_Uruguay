@@ -7,7 +7,8 @@
 ## Cuentas propias
 
 - Enero de 2027: (3.586 × 4,2 % + 79 + 32) / (26.300 − 25.383) = 262 / 917 = 28,5 %. Con 200 kWh ($ 2.554): 24 %. Con OSE a 8,5 % (supuesto) sobre $ 881: 337 / 917 = 37 %.
-- 2026, por mes: luz 102, Antel 80 (55 + 25), agua 69, garrafa 66, 40 litros de Súper 360 = 677, sobre 1.779 (25.383 − 23.604) = 38 %. Sin nafta, 317 = 18 %.
+- 2026, por mes: luz 102, Antel 80 (55 + 25), agua 69, garrafa 66, 40 litros de Súper 360, 44 boletos 88 = 765, sobre 1.779 (25.383 − 23.604) = 43 %. Sin nafta, 405 = 23 %.
+- Boleto urbano de 1 hora con STM: $ 31 a fines de 2019 ($ 33 desde enero de 2020, con suba de $ 2) a $ 52 en 2026 = +67,7 %. No hay anuncio para 2027 al 23/12/2026.
 - Agua, 15 m³: 327,50 + 15 × 36,91 = $ 881. Coincide con los unos $ 70 de suba que informó OSE para 2026.
 - Dic. 2019 a oct. 2026: UTE +37,8 %, OSE +63,3 %, Antel +30,8 % (29,6 % con el Decreto 96/020), IPC +54,1 %, IMS 533,71 / (353,42 / 1,0775) = +62,7 %, salario mínimo +62,2 %.
 - Peso en el salario mínimo: 7.968 / 25.383 = 31,4 % en 2026; 5.499 / 15.650 = 35,1 % en 2019 (llevado hacia atrás con ajustes promedio; no son facturas reales).
