@@ -28,3 +28,10 @@
 - BPC: valor 2027 sin publicar. 2026: de $ 6.576 a $ 6.864 (+4,38 %).
 - Combustibles, supergás y gas por cañería: sin decisión encontrada para enero.
 - Alimentos: el informe del INE de noviembre solo trae el dato mensual (+0,26 %). El de doce meses por rubro es de setiembre, del Instituto Cuesta Duarte con datos del INE. No se usó la canasta de Prensa Mercosur porque es de Argentina.
+
+## Correcciones del 24/12/2026
+
+- Se quitó código suelto que se veía en la nota de “dos veces por año” y en “Cómo se hizo”.
+- La pauta privada se enlaza al documento del MTSS (3/7/2025). Sueldos altos: 1,017 × 1,027 = +4,4 %, no 4,5 %.
+- Los acumulados son de períodos distintos: salario mínimo, enero y julio de 2027; privados, julio de 2026 y enero de 2027.
+- OSE 2027: sigue sin porcentaje confirmado.
