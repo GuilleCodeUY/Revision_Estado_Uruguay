@@ -231,6 +231,8 @@ BARRA_CSS = """
     /* Computadoras y tablets: si los botones no entran en una fila, pasan a una segunda en vez de quedar escondidos */
     @media(min-width:761px){.vm-menu{flex-wrap:wrap;justify-content:flex-end;overflow:visible;row-gap:.35rem}}
     @media(min-width:761px) and (max-width:1340px){.vm-menu a{font-size:.8rem;padding:.35rem .55rem;min-height:2.2rem}.vm-menu a.vm-sec{padding:.35rem .25rem}.vm-esp summary{font-size:.8rem;min-height:2.2rem}.vm-logo{font-size:1.45rem}}
+    /* Notebooks: botones un poco más angostos para que el menú entre en una sola fila */
+    @media(min-width:1341px) and (max-width:1535px){.vm-menu{gap:.2rem}.vm-menu>a,.vm-menu>details>summary{padding-left:.5rem;padding-right:.5rem}.vm-menu>a.vm-sec{padding-left:.3rem;padding-right:.3rem}}
     /* Celulares: la fila se desliza; una sombra a la derecha avisa que hay más */
     @media(max-width:760px){.vm-barra{background:linear-gradient(to left,rgba(79,180,245,.18),transparent 2.5rem) #010c44}}
     header .top .logo,header .cabecera>a{display:none}header .top{justify-content:flex-start}
@@ -246,7 +248,7 @@ BARRA_LINKS = (
     ("bps.html", "/bps", "BPS", "#f5b942"),
     ("ose.html", "/ose", "OSE", "#38bdf8"),
     ("especiales", None, "Especiales", None),
-    ("informe.html", "/informe", "Informe 2025", None),
+    ("informe.html", "/informe", "Gasto del Estado 2025", None),
     ("correcciones", "./#correcciones", "Correcciones", None),
     ("contacto", "mailto:contacto@verdadmilanesa.uy", "Contacto", None),
 )
