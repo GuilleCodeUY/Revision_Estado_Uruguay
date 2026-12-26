@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://verdadmilanesa.uy"
-STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "sanjose.html", "ia.html", "seguridadvial.html", "bolsillo.html", "correo.html", "ciberseguridad.html")
+STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "sanjose.html", "ia.html", "seguridadvial.html", "bolsillo.html", "correo.html", "ciberseguridad.html", "playas.html")
 COPY_FILES = ("404.html", "favicon.svg")
 
 
@@ -270,6 +270,7 @@ ESPECIALES = (
     ("bolsillo.html", "Informe especial 12", "¿Y el bolsillo pa’ cuándo?", "#ffc94d"),
     ("correo.html", "Informe especial 13", "El Correo: la estampilla la pagás vos", "#ffd9a0"),
     ("ciberseguridad.html", "Informe especial 14", "Hackers con IA: ¿el Estado está preparado?", "#7cf29c"),
+    ("playas.html", "Informe especial 15", "¿Me puedo bañar?", "#f6dfa6"),
 )
 # Tarjetas de la portada: tema, título, dato y bajada. El estado solo va cuando suma contexto.
 ESPECIALES_PORTADA = {
@@ -301,11 +302,13 @@ ESPECIALES_PORTADA = {
                     "Quién lo paga, la promesa de no necesitar plata del Estado hacia 2020 y lo que salió mal: la planta que esperó, las encomiendas trancadas y los clientes perdidos.", None),
     "ciberseguridad.html": ("c22", "Ciberseguridad", "10 de 244", "organismos públicos informaron que cumplían del todo con el doble factor de acceso",
                             "Empresa por empresa: a quién atacaron, qué mostró cada una y qué no se sabe. El caso del Banco Hipotecario, la plata y lo que cambia con la IA.", "Datos de junio de 2026"),
+    "playas.html": ("c23", "Playas de Montevideo y zona metropolitana", "10 de 19", "playas habilitadas de Montevideo tuvieron alguna muestra arriba del límite de bacterias fecales",
+                    "Qué dan las mediciones playa por playa, qué pasa con el caño de Punta Carretas, que pierde desde 2003, y qué se está haciendo.", "Del 15/11 al 21/12/2026"),
 }
 # El informe que va destacado arriba de la grilla de Especiales.
-ESPECIAL_DESTACADO = "ciberseguridad.html"
+ESPECIAL_DESTACADO = "playas.html"
 NUMEROS = {1: "Un", 2: "Dos", 3: "Tres", 4: "Cuatro", 5: "Cinco", 6: "Seis", 7: "Siete", 8: "Ocho",
-           9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce", 13: "Trece", 14: "Catorce"}
+           9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce", 13: "Trece", 14: "Catorce", 15: "Quince"}
 
 
 def grilla_especiales():
@@ -1207,6 +1210,7 @@ PAGINAS_SEO = {
     "bolsillo.html": ("web/bolsillo.html",),
     "correo.html": ("web/correo.html",),
     "ciberseguridad.html": ("web/ciberseguridad.html",),
+    "playas.html": ("web/playas.html",),
 }
 
 
@@ -1341,7 +1345,7 @@ def main():
     build_patente(public)
     for name in COPY_FILES:
         (public / name).write_text((ROOT / "web" / name).read_text(encoding="utf-8"), encoding="utf-8")
-    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "sanjose.html", "ia.html", "seguridadvial.html", "bolsillo.html", "correo.html", "ciberseguridad.html"):
+    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "sanjose.html", "ia.html", "seguridadvial.html", "bolsillo.html", "correo.html", "ciberseguridad.html", "playas.html"):
         poner_barra(public, page)
     (public / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     fechas = {page: fechas_git(fuentes, data["consultado"]) for page, fuentes in PAGINAS_SEO.items()}
@@ -1353,7 +1357,7 @@ def main():
     (public / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                         f"{urls}</urlset>\n", encoding="utf-8")
-    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá, el Mercosur, la IA, la seguridad vial, las tarifas contra los sueldos, el Correo y la ciberseguridad, los casos Cerro Largo, Salto y San José y los CSV.")
+    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá, el Mercosur, la IA, la seguridad vial, las tarifas contra los sueldos, el Correo, la ciberseguridad y las playas, los casos Cerro Largo, Salto y San José y los CSV.")
 
 
 if __name__ == "__main__":
