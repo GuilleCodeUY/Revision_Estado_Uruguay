@@ -11,11 +11,16 @@
 - El cuadro semanal muestra el máximo mayor a 500 de cada playa. Las muestras "No representativo" van aparte. "Auto" es el exceso de Pocitos del 29/11 y 2/12, tomado del comunicado de la IM.
 - Verano pasado, 15/11/2025 a 15/1/2026: seis playas habilitadas con una muestra mayor a 500 (Santa Catalina, La Mulata, Verde, De los Ingleses, Del Nacional y Cerro).
 
+## Canelones
+
+- Fuente: descarga del [portal SIMAS](https://simascalidad.imcanelones.gub.uy/) hecha por Guille el 26/12/2026. Costa: Cuenca16.xls, 30 puntos de tipo "Playa". Río Santa Lucía: Cuenca10.xls.
+- Se usa la estación "VERANO 2026-2027". Si una fecha está repetida, vale la fila con estado cargado. Los números coinciden con los del informe de ChatGPT.
+- En la costa casi no hay valores de muestras individuales: se publica la media geométrica y el estado.
+
 ## Sin verificar y fuera del informe
 
-- Canelones: el portal SIMAS no respondió. Los números del informe de ChatGPT no se cotejaron.
 - Obra del emisario en 2029 (El País, 12/5/2026) y Plan Director de 2019, tomo XV, págs. 248-249: no se pudieron abrir.
 
 ## Actualizar cuando salga
 
-- Mediciones nuevas, números de Canelones, adjudicación del estudio del emisario y aprobación del préstamo del BID. El aviso de guardavidas se apaga solo al terminar el 27/12/2026.
+- Mediciones nuevas, adjudicación del estudio del emisario y aprobación del préstamo del BID. El aviso de guardavidas se apaga solo al terminar el 27/12/2026.
