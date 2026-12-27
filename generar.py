@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://verdadmilanesa.uy"
-STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "sanjose.html", "ia.html", "seguridadvial.html", "bolsillo.html", "correo.html", "ciberseguridad.html", "playas.html")
+STATIC_PAGES = ("solaria.html", "hif.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "sanjose.html", "ia.html", "seguridadvial.html", "bolsillo.html", "correo.html", "ciberseguridad.html", "playas.html", "asse.html")
 COPY_FILES = ("404.html", "favicon.svg")
 
 
@@ -247,13 +247,14 @@ BARRA_LINKS = (
     ("ancap.html", "/ancap", "ANCAP", "#ff4b2b"),
     ("bps.html", "/bps", "BPS", "#f5b942"),
     ("ose.html", "/ose", "OSE", "#38bdf8"),
+    ("asse.html", "/asse", "ASSE", "#2fd9a0"),
     ("especiales", None, "Especiales", None),
     ("informe.html", "/informe", "Gasto del Estado 2025", None),
     ("correcciones", "./#correcciones", "Correcciones", None),
     ("contacto", "mailto:contacto@verdadmilanesa.uy", "Contacto", None),
 )
 
-# Los casos son los enlaces con color de la barra (Parlamento a OSE).
+# Los casos son los enlaces con color de la barra (Parlamento a ASSE).
 CASOS = tuple(link for link in BARRA_LINKS if link[3])
 
 # Los informes especiales van en un desplegable para que la barra no se amontone.
@@ -1213,6 +1214,7 @@ PAGINAS_SEO = {
     "correo.html": ("web/correo.html",),
     "ciberseguridad.html": ("web/ciberseguridad.html",),
     "playas.html": ("web/playas.html",),
+    "asse.html": ("web/asse.html",),
 }
 
 
@@ -1347,7 +1349,7 @@ def main():
     build_patente(public)
     for name in COPY_FILES:
         (public / name).write_text((ROOT / "web" / name).read_text(encoding="utf-8"), encoding="utf-8")
-    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "sanjose.html", "ia.html", "seguridadvial.html", "bolsillo.html", "correo.html", "ciberseguridad.html", "playas.html"):
+    for page in ("index.html", "informe.html", "intendencias.html", "solaria.html", "puerto.html", "ute.html", "ancap.html", "transporte.html", "movilidad.html", "justicia.html", "estado.html", "hif.html", "patente.html", "basura.html", "bps.html", "ose.html", "casupa.html", "mercosur.html", "cerrolargo.html", "salto.html", "sanjose.html", "ia.html", "seguridadvial.html", "bolsillo.html", "correo.html", "ciberseguridad.html", "playas.html", "asse.html"):
         poner_barra(public, page)
     (public / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     fechas = {page: fechas_git(fuentes, data["consultado"]) for page, fuentes in PAGINAS_SEO.items()}
@@ -1359,7 +1361,7 @@ def main():
     (public / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                         f"{urls}</urlset>\n", encoding="utf-8")
-    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá, el Mercosur, la IA, la seguridad vial, las tarifas contra los sueldos, el Correo, la ciberseguridad y las playas, los casos Cerro Largo, Salto y San José y los CSV.")
+    print("Validados 33 incisos y rubros, 84 organismos y 270 unidades. Generados la portada, el informe, las 19 intendencias, el puerto, UTE, ANCAP, el transporte, el BPS, OSE, los informes especiales de movilidad eléctrica, justicia, Estado optimizado, HIF, patente de rodados, basura en Montevideo, la represa de Casupá, el Mercosur, la IA, la seguridad vial, las tarifas contra los sueldos, el Correo, la ciberseguridad y las playas, los casos Cerro Largo, Salto, San José y ASSE y los CSV.")
 
 
 if __name__ == "__main__":
