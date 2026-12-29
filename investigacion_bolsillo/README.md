@@ -35,3 +35,12 @@
 - La pauta privada se enlaza al documento del MTSS (3/7/2025). Sueldos altos: 1,017 × 1,027 = +4,4 %, no 4,5 %.
 - Los acumulados son de períodos distintos: salario mínimo, enero y julio de 2027; privados, julio de 2026 y enero de 2027.
 - OSE 2027: sigue sin porcentaje confirmado.
+
+## Tarifas de enero, revisadas el 29/12/2026
+
+- OSE: el directorio aprobó el 24/12 proponer 6,5 % para quien gasta hasta 15 m³ (9 de cada 10 hogares, unos $ 43 más por mes en promedio); los tramos más altos suben más, sin cifra publicada. Falta el Poder Ejecutivo (El Observador, 24/12/2026).
+- Agua, 15 m³: 881 × 1,065 = $ 938 (+57). Enero: (262 + 57) / 917 = 319 / 917 = 34,8 %. Con 200 kWh: (107 + 79 + 32 + 57) / 917 = 30 %.
+- UTE 4,6 % y Antel 4,2 %: sin cambios. Sin decretos en IMPO al 29/12/2026.
+- Combustibles: URSEA publicó el 28/12/2026 la referencia de enero (página oficial): Súper 95 $ 88,69 (+1,93 %), Premium 97 $ 91,30 (+2,02 %), gasoil 50-S $ 71,63 (+14,08 %), contra 87,01, 89,49 y 62,79. Ámbito, Telenoche y la diaria publicaron otros números (88,49, 91,10 y 66,69); se usó la página de URSEA. El precio final lo fija el Poder Ejecutivo: no estaba decidido al 29/12/2026.
+- Supergás: sin suba anunciada; el descuento de 50 % en la garrafa de 13 kg para beneficiarios del Mides sigue hasta el 31/12/2027 (Ámbito, 26/12/2026).
+- Boleto de Montevideo: la página de tarifas de la Intendencia sigue con $ 52 (STM, 1 hora) desde el 5/1/2026. Sin anuncio para 2027.
