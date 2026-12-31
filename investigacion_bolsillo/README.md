@@ -44,3 +44,15 @@
 - Combustibles: URSEA publicó el 28/12/2026 la referencia de enero (página oficial): Súper 95 $ 88,69 (+1,93 %), Premium 97 $ 91,30 (+2,02 %), gasoil 50-S $ 71,63 (+14,08 %), contra 87,01, 89,49 y 62,79. Ámbito, Telenoche y la diaria publicaron otros números (88,49, 91,10 y 66,69); se usó la página de URSEA. El precio final lo fija el Poder Ejecutivo: no estaba decidido al 29/12/2026.
 - Supergás: sin suba anunciada; el descuento de 50 % en la garrafa de 13 kg para beneficiarios del Mides sigue hasta el 31/12/2027 (Ámbito, 26/12/2026).
 - Boleto de Montevideo: la página de tarifas de la Intendencia sigue con $ 52 (STM, 1 hora) desde el 5/1/2026. Sin anuncio para 2027.
+
+## OSE y UTE con los decretos de 2027 (31/12/2026)
+
+- Decreto de OSE del 24/12/2026 (PDF en media.ose.com.uy, leído y cotejado) y comunicado de OSE del 30/12/2026: 6,5 % promedio hasta 15 m³, $ 43 de agua o $ 68 con saneamiento; tarifa social 5,7 %, $ 10. Ajuste global 8,5 %.
+- Residencial, conexión de 12,5/13 mm, fuera de zona balnearia. 2026 → 2027: fijo 327,50 → 358,61; hasta 5 m³ 184,43 → 190,89; 10 m³ 368,91 → 381,82; m³ de 10 a 15, 36,91 → 38,20; de 15 a 20, 105,17 → 118,84; de 20 a 25, 139,63 → 157,78; adicional por promedio mayor a 15 m³, 101,45 → 111,09. Saneamiento: variable igual al del agua, fijo 137,05 → 150,07, adicional 87,22 → 95,51.
+- Los importes de 0 a 5 y de 5 a 10 m³ se leen como total del bloque, no sumados: 368,91 es 10 × 36,89, el mismo precio por m³.
+- Agua: 5 m³ 511,93 → 549,50 (+37,57); 10 m³ 696,41 → 740,43 (+44,02); 15 m³ 880,96 → 931,43 (+50,47); 20 m³ 1.508,26 → 1.636,72 (+128,46); 25 m³ 2.378,71 → 2.620,32 (+241,61).
+- Con saneamiento: +57,05; +69,95; +82,85; +237,48; +463,78.
+- Tarifa social: 175,78 → 185,80 y 281,29 → 297,32 (+5,7 %).
+- UTE simple, 300 kWh y 3,7 kW, con IVA salvo el cargo fijo: 3.585,52 → 3.734,31. Decreto miem_268.pdf.
+- Enero: (148 + 79 + 32 + 50) / 917 = 309 / 917 = 33,7 %. Con 200 kWh: 268 / 917 = 29 %. Con saneamiento: 342 / 917 = 37 %.
+- Reemplaza el supuesto del 29/12 (881 × 1,065).
