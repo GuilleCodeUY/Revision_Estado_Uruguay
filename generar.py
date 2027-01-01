@@ -301,7 +301,7 @@ ESPECIALES_PORTADA = {
     "seguridadvial.html": ("c19", "Seguridad vial", "180 → 2.653 días", "lo que daba la ley para reglamentar la seguridad de los 0 km y lo que va al 23/12/2026",
                            "Una ley de 2019 pide control de estabilidad en los autos nuevos y sigue sin reglamentar. Las fechas que pasaron, las motos, los vecinos y el apuro con la conducción automatizada.", "Ya van 7 años"),
     "bolsillo.html": ("c20", "Tarifas y sueldos", "$ 34 de cada $ 100", "del aumento de enero del salario mínimo se irían en la suba de luz, agua, fibra y celular",
-                      "El sueldo sube en cuotas y las cuentas, todas juntas. Cuánto se llevan en pesos, qué pasó desde 2019 y una calculadora para tu bolsillo.", "Enero 2027"),
+                      "El sueldo sube en cuotas y las cuentas, todas juntas, ahora con el boleto. Cuánto se llevan en pesos, qué pasó desde 2019 y una calculadora para tu bolsillo.", "Enero 2027"),
     "correo.html": ("c21", "Correo Uruguayo", "$ 4 millones por día", "perdió el Correo en 2025",
                     "Quién lo paga, la promesa de no necesitar plata del Estado hacia 2020 y lo que salió mal: la planta que esperó, las encomiendas trancadas y los clientes perdidos.", None),
     "ciberseguridad.html": ("c22", "Ciberseguridad", "10 de 244", "organismos públicos informaron que cumplían del todo con el doble factor de acceso",

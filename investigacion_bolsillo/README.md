@@ -56,3 +56,11 @@
 - UTE simple, 300 kWh y 3,7 kW, con IVA salvo el cargo fijo: 3.585,52 → 3.734,31. Decreto miem_268.pdf.
 - Enero: (148 + 79 + 32 + 50) / 917 = 309 / 917 = 33,7 %. Con 200 kWh: 268 / 917 = 29 %. Con saneamiento: 342 / 917 = 37 %.
 - Reemplaza el supuesto del 29/12 (881 × 1,065).
+
+## Boleto y combustibles de enero (1/1/2027)
+
+- Boleto de Montevideo desde el 1/1/2027 (Intendencia, citada por El Observador y Subrayado del 30/12/2026; la web de la Intendencia no se pudo abrir desde donde se hizo): 1 hora STM 52 → 54,50 (+4,8 %); efectivo común y 1 hora 64 → 68 (+6,3 %); 2 horas y diferencial 78 → 83; céntrico 38 → 40; zonal 27 → 28; combinación metropolitana 80 → 82; jubilados A 14 → 15, B 23 → 25; estudiantes A 28,50 → 29,90, B 39,90 → 41,90. Devoluciones: $ 2 usuario frecuente, $ 16 TUS Mides.
+- 44 viajes: 44 × 52 = 2.288 → 44 × 54,50 = 2.398 (+110). Con las cuatro cuentas: 309 + 110 = 419; 419 / 917 = 45,7 %. Tira: 16,1 + 8,6 + 3,5 + 5,5 + 12,0 + 54,3 = 100.
+- Desde fines de 2019: 54,50 / 31 = 1,758 (+75,8 %).
+- Combustibles: el Poder Ejecutivo resolvió el 30/12/2026 que no cambian en enero (Súper 87,01, gasoil 62,79, supergás 93,56; Montevideo Portal y El Observador). El IMESI de la nafta pasa de 22,92 a 24,10 por litro (El Observador).
+- La tarjeta de la portada sigue en "$ 34 de cada $ 100" (cuatro cuentas); el boleto va aparte.
